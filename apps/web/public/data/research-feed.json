@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T16:07:44.930Z",
+  "generated_at": "2026-11-29T15:03:22.001Z",
   "total": 209,
   "sources": {
     "arxiv_llm": 12,
@@ -34,13 +34,13 @@
     "Machine Learning"
   ],
   "topic_counts": {
-    "LLM": 34,
-    "AI": 94,
+    "LLM": 33,
+    "AI": 96,
     "World Models": 14,
     "Agents": 19,
     "Multimodal": 19,
-    "Computer Vision": 10,
-    "NLP": 9,
+    "Computer Vision": 9,
+    "NLP": 10,
     "Reinforcement Learning": 21,
     "Robotics": 20,
     "Quantum": 14,
@@ -876,6 +876,28 @@
       "published_at": "2027-11-07T00:00:00.000Z",
       "source": "OpenAlex",
       "venue": "Records of Natural Products",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "6bd4e75ca436",
+      "title": "Mn-Based Antiferromagnetic Thin Films: Diffusion-Controlled Ordering, Thermal Stability, and Exchange Coupling in Multilayer Systems",
+      "slug": "mn-based-antiferromagnetic-thin-films-diffusion-controlled-ordering-thermal-stability-and-",
+      "abstract": "This review examines the role of thin-film antiferromagnetic (AFM) materials and AFM/FM compositions in the development of modern antiferromagnetic-spintronics technologies. Information regarding the crystalline and electronic structures, as well as the magnetic ordering of L 1 0 - and L 1 2 -type Mn– Me intermetallic phases, is systematized. The specific features of forming Mn-containing AFM films via magnetron sputtering and molecular-beam epitaxy are described, along with the influence of various deposition parameters on microstructure and magnetic properties. The problems related to diffusion, phase metastability, and microstructure control in thin films of Mn-based (Mn–Pd, Mn–Pt, Mn–Ir)",
+      "summary": "This review examines the role of thin-film antiferromagnetic (AFM) materials and AFM/FM compositions in the development of modern antiferromagnetic-spintronics technologies. Information regarding the crystalline and electronic structures, as well as the magnetic ordering of L 1 0",
+      "authors": [
+        "T.I. Verbytska and Yu.M. Makogon"
+      ],
+      "author_line": "T.I. Verbytska and Yu.M. Makogon",
+      "url": "https://doi.org/10.15407/ufm.27.04.698",
+      "pdf_url": "https://ufm.imp.kiev.ua/article/v27/i04/Usp.Fiz.Met.27.698.pdf",
+      "category": "Magnetic properties of thin films",
+      "published_at": "2027-11-01T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Progress in Physics of Metals",
       "topic": "AI",
       "topics": [
         "AI"
@@ -2206,31 +2228,6 @@
       "url": "https://doi.org/10.1007/978-3-032-31709-4_23",
       "pdf_url": "https://arxiv.org/pdf/2410.18698",
       "category": "Brain Tumor Detection and Classification",
-      "published_at": "2027-02-02T00:00:00.000Z",
-      "source": "OpenAlex",
-      "venue": "Lecture notes in computer science",
-      "topic": "AI",
-      "topics": [
-        "AI"
-      ],
-      "topic_key": "ai"
-    },
-    {
-      "id": "3b95be7cfd3a",
-      "title": "cWDM: Conditional Wavelet Diffusion Models for Cross-Modality 3D Medical Image Synthesis",
-      "slug": "cwdm-conditional-wavelet-diffusion-models-for-cross-modality-3d-medical-image-synthesis",
-      "abstract": "",
-      "summary": "",
-      "authors": [
-        "Paul Friedrich",
-        "Alicia Durrer",
-        "Julia Wolleb",
-        "Philippe Claude Cattin"
-      ],
-      "author_line": "Paul Friedrich, Alicia Durrer, Julia Wolleb, Philippe Claude Cattin",
-      "url": "https://doi.org/10.1007/978-3-032-31709-4_45",
-      "pdf_url": "https://arxiv.org/pdf/2411.17203",
-      "category": "Generative Adversarial Networks and Image Synthesis",
       "published_at": "2027-02-02T00:00:00.000Z",
       "source": "OpenAlex",
       "venue": "Lecture notes in computer science",
@@ -4748,6 +4745,33 @@
       "topic_key": "world-models"
     },
     {
+      "id": "da58c187100d",
+      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+      "slug": "layoutrecall-preserving-appearance-in-multi-round-3d-layout-controlled-image-editing",
+      "abstract": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must be recovered from earlier observations. We introduce LayoutRecall, a multi-round editor that stores and reuses appearance in the local coordinate systems of 3D boxes. Box-Surface Latent Memory retains image latents on box faces and retrieves them along rays in the target view. Geometry-Aligned Memory Conditioning supplies the retrieved tokens to a FLUX.2 editor using target-view",
+      "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object shou",
+      "authors": [
+        "Yankuan Chi",
+        "Xin Lin",
+        "Baihan Yang",
+        "Yuheng Liu",
+        "Jason Li",
+        "Truong Nguyen"
+      ],
+      "author_line": "Yankuan Chi, Xin Lin, Baihan Yang, Yuheng Liu et al.",
+      "url": "https://huggingface.co/papers/2611.33885",
+      "pdf_url": "https://arxiv.org/pdf/2611.33885.pdf",
+      "category": null,
+      "published_at": "2026-11-24T19:00:00.000Z",
+      "source": "Hugging Face",
+      "venue": "Hugging Face Papers",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
       "id": "025ef5ed1802",
       "title": "Generation as Reverse Encoding",
       "slug": "generation-as-reverse-encoding",
@@ -5141,36 +5165,6 @@
       "topic_key": "robotics"
     },
     {
-      "id": "9330b67a1e1f",
-      "title": "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation",
-      "slug": "worldbridge-bridging-scattered-views-for-coherent-3d-world-generation",
-      "abstract": "Generating coherent and explorable 3D worlds from scattered images with little or no visual overlap is a fundamental and long-standing challenge in computer vision, which existing geometry-aware methods fail to address. Meanwhile, existing image- and video-based methods may generate unseen regions but produce inconsistent geometry across views. To bridge this gap, we present WorldBridge, a framework for coherent and controllable 3D world generation under scattered images with little or no visual overlap. WorldBridge encodes scattered references into a global scene context to guide geometry and appearance generation across views. Our temporal and spatial reference attention mechanism further ",
-      "summary": "Generating coherent and explorable 3D worlds from scattered images with little or no visual overlap is a fundamental and long-standing challenge in computer vision, which existing geometry-aware methods fail to address. Meanwhile, existing image- and video-based methods may gener",
-      "authors": [
-        "Weilong Yan",
-        "Jingyu Hu",
-        "Hongli Xu",
-        "Yifan Zhan",
-        "Beibei Lin",
-        "Anbang Wang",
-        "Qinqian Lei",
-        "Jingwei Huang",
-        "Robby T. Tan"
-      ],
-      "author_line": "Weilong Yan, Jingyu Hu, Hongli Xu, Yifan Zhan et al.",
-      "url": "https://huggingface.co/papers/2611.34079",
-      "pdf_url": "https://arxiv.org/pdf/2611.34079.pdf",
-      "category": null,
-      "published_at": "2026-11-24T19:00:00.000Z",
-      "source": "Hugging Face",
-      "venue": "Hugging Face Papers",
-      "topic": "Computer Vision",
-      "topics": [
-        "Computer Vision"
-      ],
-      "topic_key": "computer-vision"
-    },
-    {
       "id": "3742e93d5903",
       "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
       "slug": "boundary-aware-policy-learning-for-agent-orchestrated-robot-manipulation",
@@ -5260,6 +5254,54 @@
         "AI"
       ],
       "topic_key": "llm"
+    },
+    {
+      "id": "7536be49ca51",
+      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+      "slug": "damped-atomic-wave-integration-neurons-dawin-a-universal-primitive-for-continuous-time-spa",
+      "abstract": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks. DAWIN couples spatial projection with elapsed-time-dependent wave excitation and integrates it into a local complex state through closed-form damped evolution, avoiding numerical differential equation solvers. We show that DAWIN generalizes static sinusoidal and memoryless wave neurons on interval-augmented inputs, derive closed-form gradients, and establish boun",
+      "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural la",
+      "authors": [
+        "Byunggu Yu",
+        "Justin Kim"
+      ],
+      "author_line": "Byunggu Yu, Justin Kim",
+      "url": "https://huggingface.co/papers/2611.30025",
+      "pdf_url": "https://arxiv.org/pdf/2611.30025.pdf",
+      "category": null,
+      "published_at": "2026-11-22T19:00:00.000Z",
+      "source": "Hugging Face",
+      "venue": "Hugging Face Papers",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "b243938d563d",
+      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+      "slug": "bisat-bidirectionally-aligned-semantic-acoustic-tokenization-for-speech-language-models",
+      "abstract": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language modeling harder. Unified tokenizers combine both, but representing acoustic detail and linguistic content within a single feature space can cause interference between the two objectives, and existing approaches typically align acoustic representations to fixed semantic targets from a frozen teacher. We propose Bidirectionally Aligned Semantic-Acoustic Tokenization (BiSAT), a unif",
+      "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain a",
+      "authors": [
+        "Y. Lu",
+        "L. Wang",
+        "S. Okada"
+      ],
+      "author_line": "Y. Lu, L. Wang, S. Okada",
+      "url": "https://huggingface.co/papers/2611.30723",
+      "pdf_url": "https://arxiv.org/pdf/2611.30723.pdf",
+      "category": null,
+      "published_at": "2026-11-22T19:00:00.000Z",
+      "source": "Hugging Face",
+      "venue": "Hugging Face Papers",
+      "topic": "NLP",
+      "topics": [
+        "NLP",
+        "Reinforcement Learning"
+      ],
+      "topic_key": "nlp"
     },
     {
       "id": "bc4bd4b140cd",
@@ -5438,30 +5480,6 @@
       "topic_key": "agents"
     },
     {
-      "id": "170082062ebb",
-      "title": "When Does Reasoning Help Entity Disambiguation? Small LLMs In-Domain and Under Shift",
-      "slug": "when-does-reasoning-help-entity-disambiguation-small-llms-in-domain-and-under-shift",
-      "abstract": "Entity disambiguation (mapping ambiguous mentions in text to entities in a knowledge base) is a foundational step in tasks such as knowledge graph construction, question answering, and information extraction. Recent work has applied LLMs to this problem, achieving stateof-the-art performance. Notably, reasoning LLMs have been shown to perform entity disambiguation in a true zero-shot fashion, generalizing across knowledge bases and domains. However, it is unclear whether this capability survives, or remains competitive, with smaller LLMs, where entity disambiguation has typically relied on reranking rather than reasoning. We ask when reasoning is worth its cost at small scale. We compare poi",
-      "summary": "Entity disambiguation (mapping ambiguous mentions in text to entities in a knowledge base) is a foundational step in tasks such as knowledge graph construction, question answering, and information extraction. Recent work has applied LLMs to this problem, achieving stateof-the-art",
-      "authors": [
-        "Samy Haffoudhi",
-        "Fabian M Suchanek",
-        "Nils Holzenberger"
-      ],
-      "author_line": "Samy Haffoudhi, Fabian M Suchanek, Nils Holzenberger",
-      "url": "https://huggingface.co/papers/2611.30334",
-      "pdf_url": "https://arxiv.org/pdf/2611.30334.pdf",
-      "category": null,
-      "published_at": "2026-11-22T19:00:00.000Z",
-      "source": "Hugging Face",
-      "venue": "Hugging Face Papers",
-      "topic": "Reinforcement Learning",
-      "topics": [
-        "Reinforcement Learning"
-      ],
-      "topic_key": "reinforcement-learning"
-    },
-    {
       "id": "4db26676d1c3",
       "title": "Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring",
       "slug": "who-makes-the-decision-auditing-an-agentic-llm-pipeline-for-illicit-cryptocurrency-transac",
@@ -5628,28 +5646,6 @@
         "AI"
       ],
       "topic_key": "ai"
-    },
-    {
-      "id": "20324dcf5f82",
-      "title": "Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?",
-      "slug": "edit-recommendation-can-llms-anticipate-edit-requests-from-users-and-when",
-      "abstract": "After a large language model (LLM) agent generates an artifact, users often send edit requests for it. This paper studies whether an LLM can anticipate these requests before they are sent. Such anticipation is useful in practice because it reduces the effort of user review and feedback. We formalize this task as edit recommendation and build EditRecBench, a benchmark for evaluating the performance of LLMs on this task, from real-world conversation logs in WildChat-4.8M. Through benchmarking and failure analysis, we identify a practical challenge that some cases are inherently difficult to predict in real-world settings. To address this, we introduce decision model-based gating to filter out ",
-      "summary": "After a large language model (LLM) agent generates an artifact, users often send edit requests for it. This paper studies whether an LLM can anticipate these requests before they are sent. Such anticipation is useful in practice because it reduces the effort of user review and fe",
-      "authors": [
-        "Daisuke Kikuta"
-      ],
-      "author_line": "Daisuke Kikuta",
-      "url": "https://huggingface.co/papers/2611.21155",
-      "pdf_url": "https://arxiv.org/pdf/2611.21155.pdf",
-      "category": null,
-      "published_at": "2026-11-15T19:00:00.000Z",
-      "source": "Hugging Face",
-      "venue": "Hugging Face Papers",
-      "topic": "LLM",
-      "topics": [
-        "LLM"
-      ],
-      "topic_key": "llm"
     }
   ]
 }
