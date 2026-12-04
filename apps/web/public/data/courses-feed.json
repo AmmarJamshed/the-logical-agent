@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T01:10:27.772Z",
-  "total": 54,
+  "generated_at": "2026-12-04T06:39:54.346Z",
+  "total": 53,
   "sources": {
     "curated_popular": 15,
     "coursera_new": 33,
     "edx": 0,
-    "newsapi": 7
+    "newsapi": 6
   },
   "topics": [
     "LLM",
@@ -23,7 +23,7 @@
   ],
   "topic_counts": {
     "LLM": 10,
-    "AI": 46,
+    "AI": 45,
     "World Models": 0,
     "Agents": 5,
     "Multimodal": 0,
@@ -457,6 +457,33 @@
   ],
   "newly_launched": [
     {
+      "id": "ece60fab1695",
+      "name": "Secure, Repeatable Delivery with Terraform and Vault",
+      "slug": "secure-repeatable-delivery-with-terraform-and-vault",
+      "provider": "Coursera",
+      "country_code": "US",
+      "modality": "online",
+      "difficulty": "beginner",
+      "is_free": true,
+      "technologies": [
+        "ai"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "topic": "AI",
+      "ai_summary": "A deployment that only works when someone builds it by hand isn't ready for real use. In this course, you learn infrastructure as code with HashiCorp Terraform and secrets management with HashiCorp Vault, from the ground up. No prior Terraform or Vault experience is needed. You w",
+      "is_promoted": false,
+      "category": "newly_launched",
+      "rating": null,
+      "review_count": null,
+      "url": "https://www.coursera.org/learn/secure-repeatable-delivery-with-terraform-and-vault",
+      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/38/b650f53615415bb3dacbdb9b11adda/FDE_Logo_C4.png",
+      "workload": "About 7.5 hours (about 2 weeks at 4 hours a week)",
+      "launched_at": "2026-12-02T00:11:12.092Z",
+      "source": "Coursera"
+    },
+    {
       "id": "e5a538dd804b",
       "name": "New Course Record At Adani Ahmedabad Marathon",
       "slug": "new-course-record-at-adani-ahmedabad-marathon",
@@ -612,31 +639,6 @@
       "workload": null,
       "launched_at": "2026-11-12T17:00:00Z",
       "source": "OilPrice.com"
-    },
-    {
-      "id": "f3e3061e0b4b",
-      "name": "A shift in how knowledge is shared – OKFN Newsletter Oct/Nov 2026",
-      "slug": "a-shift-in-how-knowledge-is-shared-okfn-newsletter-oct-nov-2026",
-      "provider": "Okfn.org",
-      "country_code": null,
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": false,
-      "technologies": [],
-      "topics": [
-        "AI"
-      ],
-      "topic": "AI",
-      "ai_summary": "The Sharing Shift, DPI as a commons, new course on School of Data, a conversation with Irina Bolychevsky, PeaceTech summit, and more. The post A shift in how knowledge is shared – OKFN Newsletter Oct/Nov 2026 first appeared on Open Knowledge Blog.",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://blog.okfn.org/2026/11/12/a-shift-in-how-knowledge-is-shared-okfn-newsletter-oct-nov-2026/",
-      "image_url": "https://blog.okfn.org/wp-content/uploads/2025/12/news-thumb-blog.png",
-      "workload": null,
-      "launched_at": "2026-11-12T14:20:23Z",
-      "source": "Okfn.org"
     },
     {
       "id": "c5acd4815804",
@@ -1242,33 +1244,6 @@
       "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/b5/16c314a1b143ce9e9f75dc0898b763/9781807427436_square.jpg",
       "workload": null,
       "launched_at": "2026-07-28T22:37:12.842Z",
-      "source": "Coursera"
-    },
-    {
-      "id": "98749a9b3e82",
-      "name": "Sensation, Perception, and Consciousness",
-      "slug": "sensation-perception-and-consciousness",
-      "provider": "Coursera",
-      "country_code": "US",
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": true,
-      "technologies": [
-        "ai"
-      ],
-      "topics": [
-        "AI"
-      ],
-      "topic": "AI",
-      "ai_summary": "Explore how perception and consciousness shape the way you experience the world. In this course, you'll examine how your senses work together to interpret information and influence thoughts, behaviors, and everyday experiences. You'll also investigate consciousness and states of ",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://www.coursera.org/learn/sensation-perception-and-consciousness",
-      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/e6/299ae105a3442b881fb7ec52b05ad9/PEARSON_LINE-WAVE_RGB_AMETHYST-3.png",
-      "workload": null,
-      "launched_at": "2026-07-23T13:05:25.711Z",
       "source": "Coursera"
     },
     {
@@ -1968,6 +1943,33 @@
       "source": "Microsoft Learn"
     },
     {
+      "id": "ece60fab1695",
+      "name": "Secure, Repeatable Delivery with Terraform and Vault",
+      "slug": "secure-repeatable-delivery-with-terraform-and-vault",
+      "provider": "Coursera",
+      "country_code": "US",
+      "modality": "online",
+      "difficulty": "beginner",
+      "is_free": true,
+      "technologies": [
+        "ai"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "topic": "AI",
+      "ai_summary": "A deployment that only works when someone builds it by hand isn't ready for real use. In this course, you learn infrastructure as code with HashiCorp Terraform and secrets management with HashiCorp Vault, from the ground up. No prior Terraform or Vault experience is needed. You w",
+      "is_promoted": false,
+      "category": "newly_launched",
+      "rating": null,
+      "review_count": null,
+      "url": "https://www.coursera.org/learn/secure-repeatable-delivery-with-terraform-and-vault",
+      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/38/b650f53615415bb3dacbdb9b11adda/FDE_Logo_C4.png",
+      "workload": "About 7.5 hours (about 2 weeks at 4 hours a week)",
+      "launched_at": "2026-12-02T00:11:12.092Z",
+      "source": "Coursera"
+    },
+    {
       "id": "e5a538dd804b",
       "name": "New Course Record At Adani Ahmedabad Marathon",
       "slug": "new-course-record-at-adani-ahmedabad-marathon",
@@ -2123,31 +2125,6 @@
       "workload": null,
       "launched_at": "2026-11-12T17:00:00Z",
       "source": "OilPrice.com"
-    },
-    {
-      "id": "f3e3061e0b4b",
-      "name": "A shift in how knowledge is shared – OKFN Newsletter Oct/Nov 2026",
-      "slug": "a-shift-in-how-knowledge-is-shared-okfn-newsletter-oct-nov-2026",
-      "provider": "Okfn.org",
-      "country_code": null,
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": false,
-      "technologies": [],
-      "topics": [
-        "AI"
-      ],
-      "topic": "AI",
-      "ai_summary": "The Sharing Shift, DPI as a commons, new course on School of Data, a conversation with Irina Bolychevsky, PeaceTech summit, and more. The post A shift in how knowledge is shared – OKFN Newsletter Oct/Nov 2026 first appeared on Open Knowledge Blog.",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://blog.okfn.org/2026/11/12/a-shift-in-how-knowledge-is-shared-okfn-newsletter-oct-nov-2026/",
-      "image_url": "https://blog.okfn.org/wp-content/uploads/2025/12/news-thumb-blog.png",
-      "workload": null,
-      "launched_at": "2026-11-12T14:20:23Z",
-      "source": "Okfn.org"
     },
     {
       "id": "c5acd4815804",
@@ -2753,33 +2730,6 @@
       "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/b5/16c314a1b143ce9e9f75dc0898b763/9781807427436_square.jpg",
       "workload": null,
       "launched_at": "2026-07-28T22:37:12.842Z",
-      "source": "Coursera"
-    },
-    {
-      "id": "98749a9b3e82",
-      "name": "Sensation, Perception, and Consciousness",
-      "slug": "sensation-perception-and-consciousness",
-      "provider": "Coursera",
-      "country_code": "US",
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": true,
-      "technologies": [
-        "ai"
-      ],
-      "topics": [
-        "AI"
-      ],
-      "topic": "AI",
-      "ai_summary": "Explore how perception and consciousness shape the way you experience the world. In this course, you'll examine how your senses work together to interpret information and influence thoughts, behaviors, and everyday experiences. You'll also investigate consciousness and states of ",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://www.coursera.org/learn/sensation-perception-and-consciousness",
-      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/e6/299ae105a3442b881fb7ec52b05ad9/PEARSON_LINE-WAVE_RGB_AMETHYST-3.png",
-      "workload": null,
-      "launched_at": "2026-07-23T13:05:25.711Z",
       "source": "Coursera"
     },
     {
