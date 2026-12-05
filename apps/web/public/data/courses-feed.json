@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T06:39:54.346Z",
-  "total": 53,
+  "generated_at": "2026-12-05T15:12:57.104Z",
+  "total": 52,
   "sources": {
     "curated_popular": 15,
     "coursera_new": 33,
     "edx": 0,
-    "newsapi": 6
+    "newsapi": 5
   },
   "topics": [
     "LLM",
@@ -22,14 +22,14 @@
     "Machine Learning"
   ],
   "topic_counts": {
-    "LLM": 10,
-    "AI": 45,
+    "LLM": 9,
+    "AI": 44,
     "World Models": 0,
-    "Agents": 5,
+    "Agents": 4,
     "Multimodal": 0,
     "Computer Vision": 1,
     "NLP": 3,
-    "Reinforcement Learning": 1,
+    "Reinforcement Learning": 0,
     "Robotics": 0,
     "Quantum": 0,
     "Cybersecurity": 6,
@@ -457,6 +457,33 @@
   ],
   "newly_launched": [
     {
+      "id": "6e02ed455df2",
+      "name": "Data Mining for Auditors: Getting More from Data",
+      "slug": "packt-data-mining-for-auditors-getting-more-from-data-3n3c3",
+      "provider": "Coursera",
+      "country_code": "US",
+      "modality": "online",
+      "difficulty": "advanced",
+      "is_free": true,
+      "technologies": [
+        "data"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "topic": "AI",
+      "ai_summary": "Learn to analyze data mining and audit concepts with practical, step-by-step guidance that helps you make more informed decisions during audits. This course equips professionals with the tools to analyze and differentiate data analytics and data mining concepts, and apply explora",
+      "is_promoted": false,
+      "category": "newly_launched",
+      "rating": null,
+      "review_count": null,
+      "url": "https://www.coursera.org/learn/packt-data-mining-for-auditors-getting-more-from-data-3n3c3",
+      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/34/1469cf1210474aaf26b8bea8807555/V41121.jpg",
+      "workload": null,
+      "launched_at": "2026-12-04T14:04:05.135Z",
+      "source": "Coursera"
+    },
+    {
       "id": "ece60fab1695",
       "name": "Secure, Repeatable Delivery with Terraform and Vault",
       "slug": "secure-repeatable-delivery-with-terraform-and-vault",
@@ -614,31 +641,6 @@
       "workload": null,
       "launched_at": "2026-11-24T01:11:39Z",
       "source": "The Punch"
-    },
-    {
-      "id": "bab78c5fea87",
-      "name": "Soaring Electricity Costs Force Britain to Rethink Its Green Agenda",
-      "slug": "soaring-electricity-costs-force-britain-to-rethink-its-green-agenda",
-      "provider": "OilPrice.com",
-      "country_code": null,
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": false,
-      "technologies": [],
-      "topics": [
-        "AI"
-      ],
-      "topic": "AI",
-      "ai_summary": "While it didn’t make the headlines, Chancellor John Healey’s Budget speech signalled a huge shift in positioning from previous governments over net zero. “Today I’m setting a new course on energy: to get UK energy costs down in line with Europe,” Healey said…",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://oilprice.com/Energy/Energy-General/Soaring-Electricity-Costs-Force-Britain-to-Rethink-Its-Green-Agenda.html",
-      "image_url": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-12_mchio9usb5.jpg",
-      "workload": null,
-      "launched_at": "2026-11-12T17:00:00Z",
-      "source": "OilPrice.com"
     },
     {
       "id": "c5acd4815804",
@@ -912,37 +914,6 @@
       "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/65/7b74e9416641e6881e2e060f7639c4/9781807308278_square.jpg",
       "workload": null,
       "launched_at": "2026-09-23T01:03:23.055Z",
-      "source": "Coursera"
-    },
-    {
-      "id": "edf9cf99292e",
-      "name": "Advanced Design and Deployment of Generative AI Applications",
-      "slug": "packt-advanced-design-deployment-generative-ai-applications",
-      "provider": "Coursera",
-      "country_code": "US",
-      "modality": "online",
-      "difficulty": "advanced",
-      "is_free": true,
-      "technologies": [
-        "ai",
-        "agents"
-      ],
-      "topics": [
-        "LLM",
-        "Agents",
-        "Reinforcement Learning",
-        "AI"
-      ],
-      "topic": "LLM",
-      "ai_summary": "Advance your skills in designing, fine-tuning, and deploying sophisticated Generative AI applications, from agent architectures to production-ready systems. Gain the expertise to architect, optimize, and scale AI-powered solutions for real-world impact. This course focuses on adv",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://www.coursera.org/learn/packt-advanced-design-deployment-generative-ai-applications",
-      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/9b/1456280c3e488e80190ef46a0aa74a/9781806671199_3_square.jpg",
-      "workload": null,
-      "launched_at": "2026-09-22T13:01:45.280Z",
       "source": "Coursera"
     },
     {
@@ -1943,6 +1914,33 @@
       "source": "Microsoft Learn"
     },
     {
+      "id": "6e02ed455df2",
+      "name": "Data Mining for Auditors: Getting More from Data",
+      "slug": "packt-data-mining-for-auditors-getting-more-from-data-3n3c3",
+      "provider": "Coursera",
+      "country_code": "US",
+      "modality": "online",
+      "difficulty": "advanced",
+      "is_free": true,
+      "technologies": [
+        "data"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "topic": "AI",
+      "ai_summary": "Learn to analyze data mining and audit concepts with practical, step-by-step guidance that helps you make more informed decisions during audits. This course equips professionals with the tools to analyze and differentiate data analytics and data mining concepts, and apply explora",
+      "is_promoted": false,
+      "category": "newly_launched",
+      "rating": null,
+      "review_count": null,
+      "url": "https://www.coursera.org/learn/packt-data-mining-for-auditors-getting-more-from-data-3n3c3",
+      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/34/1469cf1210474aaf26b8bea8807555/V41121.jpg",
+      "workload": null,
+      "launched_at": "2026-12-04T14:04:05.135Z",
+      "source": "Coursera"
+    },
+    {
       "id": "ece60fab1695",
       "name": "Secure, Repeatable Delivery with Terraform and Vault",
       "slug": "secure-repeatable-delivery-with-terraform-and-vault",
@@ -2100,31 +2098,6 @@
       "workload": null,
       "launched_at": "2026-11-24T01:11:39Z",
       "source": "The Punch"
-    },
-    {
-      "id": "bab78c5fea87",
-      "name": "Soaring Electricity Costs Force Britain to Rethink Its Green Agenda",
-      "slug": "soaring-electricity-costs-force-britain-to-rethink-its-green-agenda",
-      "provider": "OilPrice.com",
-      "country_code": null,
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": false,
-      "technologies": [],
-      "topics": [
-        "AI"
-      ],
-      "topic": "AI",
-      "ai_summary": "While it didn’t make the headlines, Chancellor John Healey’s Budget speech signalled a huge shift in positioning from previous governments over net zero. “Today I’m setting a new course on energy: to get UK energy costs down in line with Europe,” Healey said…",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://oilprice.com/Energy/Energy-General/Soaring-Electricity-Costs-Force-Britain-to-Rethink-Its-Green-Agenda.html",
-      "image_url": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-12_mchio9usb5.jpg",
-      "workload": null,
-      "launched_at": "2026-11-12T17:00:00Z",
-      "source": "OilPrice.com"
     },
     {
       "id": "c5acd4815804",
@@ -2398,37 +2371,6 @@
       "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/65/7b74e9416641e6881e2e060f7639c4/9781807308278_square.jpg",
       "workload": null,
       "launched_at": "2026-09-23T01:03:23.055Z",
-      "source": "Coursera"
-    },
-    {
-      "id": "edf9cf99292e",
-      "name": "Advanced Design and Deployment of Generative AI Applications",
-      "slug": "packt-advanced-design-deployment-generative-ai-applications",
-      "provider": "Coursera",
-      "country_code": "US",
-      "modality": "online",
-      "difficulty": "advanced",
-      "is_free": true,
-      "technologies": [
-        "ai",
-        "agents"
-      ],
-      "topics": [
-        "LLM",
-        "Agents",
-        "Reinforcement Learning",
-        "AI"
-      ],
-      "topic": "LLM",
-      "ai_summary": "Advance your skills in designing, fine-tuning, and deploying sophisticated Generative AI applications, from agent architectures to production-ready systems. Gain the expertise to architect, optimize, and scale AI-powered solutions for real-world impact. This course focuses on adv",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://www.coursera.org/learn/packt-advanced-design-deployment-generative-ai-applications",
-      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/9b/1456280c3e488e80190ef46a0aa74a/9781806671199_3_square.jpg",
-      "workload": null,
-      "launched_at": "2026-09-22T13:01:45.280Z",
       "source": "Coursera"
     },
     {
