@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T19:57:46.146Z",
+  "generated_at": "2026-12-11T22:52:14.875Z",
   "total": 53,
   "sources": {
     "curated_popular": 15,
-    "coursera_new": 34,
+    "coursera_new": 35,
     "edx": 0,
-    "newsapi": 5
+    "newsapi": 4
   },
   "topics": [
     "LLM",
@@ -457,6 +457,61 @@
   ],
   "newly_launched": [
     {
+      "id": "cb2e2d327e10",
+      "name": "Employee Benefits Law: Pension and Retirement Plan Rules",
+      "slug": "employee-benefits-law--pension--retirement-plan-rules",
+      "provider": "Coursera",
+      "country_code": "US",
+      "modality": "online",
+      "difficulty": "intermediate",
+      "is_free": true,
+      "technologies": [
+        "ai"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "topic": "AI",
+      "ai_summary": "This course is for professionals who sponsor, administer, or advise on employer-provided retirement plans, including HR, benefits, finance, and compliance staff, and who need to understand the legal conditions those plans must meet. You will begin by comparing defined contributio",
+      "is_promoted": false,
+      "category": "newly_launched",
+      "rating": null,
+      "review_count": null,
+      "url": "https://www.coursera.org/learn/employee-benefits-law--pension--retirement-plan-rules",
+      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/86/441d6ba11d4e96899ed98404f99bc1/Law532_EmpBene.png",
+      "workload": null,
+      "launched_at": "2026-12-11T01:08:57.836Z",
+      "source": "Coursera"
+    },
+    {
+      "id": "d4ee6ed48364",
+      "name": "AWS Solutions Architect Associate: Resilient Architectures ",
+      "slug": "pearson-aws-solutions-architect-associate-resilient-architectures",
+      "provider": "Coursera",
+      "country_code": "US",
+      "modality": "online",
+      "difficulty": "beginner",
+      "is_free": true,
+      "technologies": [
+        "cybersecurity",
+        "cloud"
+      ],
+      "topics": [
+        "Cybersecurity"
+      ],
+      "topic": "Cybersecurity",
+      "ai_summary": "Build practical AWS solutions architecture capability through focused study of automated recovery, disaster recovery, horizontal scaling, capacity, and infrastructure automation. In this course you will examine relevant AWS services, Well-Architected principles, implementation ch",
+      "is_promoted": false,
+      "category": "newly_launched",
+      "rating": null,
+      "review_count": null,
+      "url": "https://www.coursera.org/learn/pearson-aws-solutions-architect-associate-resilient-architectures",
+      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/f2/603a35b5ec4a049e4771c2c4b0476f/CSRA_CVR_18.jpg",
+      "workload": "2 hours, less than one week",
+      "launched_at": "2026-12-10T14:02:37.121Z",
+      "source": "Coursera"
+    },
+    {
       "id": "d9e41e9c0d0f",
       "name": "CCNP Enterprise Advanced Routing ENARSI: BGP Deep Dive",
       "slug": "pearson-ccnp-enterprise-advanced-routing-enarsi-bgp-deep-dive",
@@ -667,34 +722,6 @@
       "workload": null,
       "launched_at": "2026-11-24T14:00:00Z",
       "source": "Coursera.org"
-    },
-    {
-      "id": "2f68eda014fa",
-      "name": "Lekki Tech Academy targets next generation of African tech professionals",
-      "slug": "lekki-tech-academy-targets-next-generation-of-african-tech-professionals",
-      "provider": "The Punch",
-      "country_code": null,
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": false,
-      "technologies": [
-        "ai",
-        "data"
-      ],
-      "topics": [
-        "AI"
-      ],
-      "topic": "AI",
-      "ai_summary": "Lekki Tech Academy begins tech training in AI, cybersecurity and data science, with a six-month internship for every professional certificate enrolment. Read More: https://punchng.com/lekki-tech-academy-targets-next-generation-of-african-tech-professionals/",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://punchng.com/lekki-tech-academy-targets-next-generation-of-african-tech-professionals/",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/11/24004238/IMG-20261123-WA0064_1795477358-1080x630.webp",
-      "workload": null,
-      "launched_at": "2026-11-24T01:11:39Z",
-      "source": "The Punch"
     },
     {
       "id": "c5acd4815804",
@@ -1296,33 +1323,6 @@
       "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/f1/e6dae097744be3833c4188748f37e9/MEMSbig.jpg",
       "workload": "3 hours a week",
       "launched_at": "2026-07-22T00:02:45.201Z",
-      "source": "Coursera"
-    },
-    {
-      "id": "9c63e737dd04",
-      "name": "Information Systems Management",
-      "slug": "information-systems-management",
-      "provider": "Coursera",
-      "country_code": "US",
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": true,
-      "technologies": [
-        "cybersecurity"
-      ],
-      "topics": [
-        "Cybersecurity"
-      ],
-      "topic": "Cybersecurity",
-      "ai_summary": "This course explores the intricate domain of information systems management. You will gain insights into the strategic alignment of technology with organizational goals, emphasizing efficient utilization and optimization of information systems. From resource allocation to risk ma",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://www.coursera.org/learn/information-systems-management",
-      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/66/649b7acfeb49c18d7f01c136ebe619/Course-Logo.png",
-      "workload": null,
-      "launched_at": "2026-07-16T13:01:43.931Z",
       "source": "Coursera"
     },
     {
@@ -1941,6 +1941,61 @@
       "source": "Microsoft Learn"
     },
     {
+      "id": "cb2e2d327e10",
+      "name": "Employee Benefits Law: Pension and Retirement Plan Rules",
+      "slug": "employee-benefits-law--pension--retirement-plan-rules",
+      "provider": "Coursera",
+      "country_code": "US",
+      "modality": "online",
+      "difficulty": "intermediate",
+      "is_free": true,
+      "technologies": [
+        "ai"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "topic": "AI",
+      "ai_summary": "This course is for professionals who sponsor, administer, or advise on employer-provided retirement plans, including HR, benefits, finance, and compliance staff, and who need to understand the legal conditions those plans must meet. You will begin by comparing defined contributio",
+      "is_promoted": false,
+      "category": "newly_launched",
+      "rating": null,
+      "review_count": null,
+      "url": "https://www.coursera.org/learn/employee-benefits-law--pension--retirement-plan-rules",
+      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/86/441d6ba11d4e96899ed98404f99bc1/Law532_EmpBene.png",
+      "workload": null,
+      "launched_at": "2026-12-11T01:08:57.836Z",
+      "source": "Coursera"
+    },
+    {
+      "id": "d4ee6ed48364",
+      "name": "AWS Solutions Architect Associate: Resilient Architectures ",
+      "slug": "pearson-aws-solutions-architect-associate-resilient-architectures",
+      "provider": "Coursera",
+      "country_code": "US",
+      "modality": "online",
+      "difficulty": "beginner",
+      "is_free": true,
+      "technologies": [
+        "cybersecurity",
+        "cloud"
+      ],
+      "topics": [
+        "Cybersecurity"
+      ],
+      "topic": "Cybersecurity",
+      "ai_summary": "Build practical AWS solutions architecture capability through focused study of automated recovery, disaster recovery, horizontal scaling, capacity, and infrastructure automation. In this course you will examine relevant AWS services, Well-Architected principles, implementation ch",
+      "is_promoted": false,
+      "category": "newly_launched",
+      "rating": null,
+      "review_count": null,
+      "url": "https://www.coursera.org/learn/pearson-aws-solutions-architect-associate-resilient-architectures",
+      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/f2/603a35b5ec4a049e4771c2c4b0476f/CSRA_CVR_18.jpg",
+      "workload": "2 hours, less than one week",
+      "launched_at": "2026-12-10T14:02:37.121Z",
+      "source": "Coursera"
+    },
+    {
       "id": "d9e41e9c0d0f",
       "name": "CCNP Enterprise Advanced Routing ENARSI: BGP Deep Dive",
       "slug": "pearson-ccnp-enterprise-advanced-routing-enarsi-bgp-deep-dive",
@@ -2151,34 +2206,6 @@
       "workload": null,
       "launched_at": "2026-11-24T14:00:00Z",
       "source": "Coursera.org"
-    },
-    {
-      "id": "2f68eda014fa",
-      "name": "Lekki Tech Academy targets next generation of African tech professionals",
-      "slug": "lekki-tech-academy-targets-next-generation-of-african-tech-professionals",
-      "provider": "The Punch",
-      "country_code": null,
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": false,
-      "technologies": [
-        "ai",
-        "data"
-      ],
-      "topics": [
-        "AI"
-      ],
-      "topic": "AI",
-      "ai_summary": "Lekki Tech Academy begins tech training in AI, cybersecurity and data science, with a six-month internship for every professional certificate enrolment. Read More: https://punchng.com/lekki-tech-academy-targets-next-generation-of-african-tech-professionals/",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://punchng.com/lekki-tech-academy-targets-next-generation-of-african-tech-professionals/",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/11/24004238/IMG-20261123-WA0064_1795477358-1080x630.webp",
-      "workload": null,
-      "launched_at": "2026-11-24T01:11:39Z",
-      "source": "The Punch"
     },
     {
       "id": "c5acd4815804",
@@ -2780,33 +2807,6 @@
       "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/f1/e6dae097744be3833c4188748f37e9/MEMSbig.jpg",
       "workload": "3 hours a week",
       "launched_at": "2026-07-22T00:02:45.201Z",
-      "source": "Coursera"
-    },
-    {
-      "id": "9c63e737dd04",
-      "name": "Information Systems Management",
-      "slug": "information-systems-management",
-      "provider": "Coursera",
-      "country_code": "US",
-      "modality": "online",
-      "difficulty": "beginner",
-      "is_free": true,
-      "technologies": [
-        "cybersecurity"
-      ],
-      "topics": [
-        "Cybersecurity"
-      ],
-      "topic": "Cybersecurity",
-      "ai_summary": "This course explores the intricate domain of information systems management. You will gain insights into the strategic alignment of technology with organizational goals, emphasizing efficient utilization and optimization of information systems. From resource allocation to risk ma",
-      "is_promoted": false,
-      "category": "newly_launched",
-      "rating": null,
-      "review_count": null,
-      "url": "https://www.coursera.org/learn/information-systems-management",
-      "image_url": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/66/649b7acfeb49c18d7f01c136ebe619/Course-Logo.png",
-      "workload": null,
-      "launched_at": "2026-07-16T13:01:43.931Z",
       "source": "Coursera"
     },
     {
