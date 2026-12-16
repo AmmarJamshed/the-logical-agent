@@ -1,17 +1,362 @@
 {
-  "generated_at": "2026-12-13T20:54:44.194Z",
-  "total": 95,
+  "generated_at": "2026-12-16T01:55:16.396Z",
+  "total": 96,
   "sources": {
-    "rss": 49,
-    "newsapi": 50
+    "rss": 50,
+    "newsapi": 49
   },
   "counts": {
-    "funding": 42,
-    "acquisition": 1,
-    "ipo": 3,
-    "startup": 49
+    "funding": 55,
+    "acquisition": 3,
+    "ipo": 4,
+    "startup": 34
   },
   "funding": [
+    {
+      "id": "c4adfdaf858b",
+      "name": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+      "slug": "goodfire-one-of-openai-8217-s-safety-auditors-raises-200m-at-2-1b-valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch Fundraising",
+      "event_type": "funding",
+      "amount": "$200M",
+      "technologies": [],
+      "published_at": "2026-12-15T23:35:00.000Z"
+    },
+    {
+      "id": "e58db51da122",
+      "name": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+      "slug": "halter-corrals-255m-for-ai-powered-cattle-collars-in-year-s-largest-agtech-deal",
+      "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, st",
+      "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+      "source": "Crunchbase News",
+      "event_type": "funding",
+      "amount": "$255M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-15T19:09:00.000Z"
+    },
+    {
+      "id": "ab19dbbdb4a0",
+      "name": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "slug": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch Startups",
+      "event_type": "funding",
+      "amount": "$15M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "id": "a6a1b27805be",
+      "name": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
+      "slug": "perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation",
+      "summary": "The artificial intelligence search engine Perplexity AI Inc.’s bold bet on autonomous agents appears to be paying off, with the company revealing a bumper funding round today and some impressive revenue numbers too. In a post that was shared on X and LinkedIn…",
+      "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-15T01:34:27Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-15-08-31-40.png"
+    },
+    {
+      "id": "cee95e81fbf3",
+      "name": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+      "slug": "network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants",
+      "summary": "NetBox Labs Inc., a provider of open-source software for managing data center networks, today disclosed that it has raised $85 million in funding. Databricks Inc. investor Lead Edge Capital led the Series C round. It was joined by a consortium that included t…",
+      "url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": "$85M",
+      "technologies": [],
+      "published_at": "2026-12-15T01:29:20Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/unsplash-3.png"
+    },
+    {
+      "id": "b9d3fc1e1389",
+      "name": "ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence",
+      "slug": "astrm-raises-8-3-mn-to-develop-ai-battlefield-system-for-indian-defence",
+      "summary": "Elevation Capital led the funding round in the Bengaluru-based defence technology startup, which is developing an intelligence layer connecting sensors, unmanned platforms and command systems",
+      "url": "https://www.business-standard.com/companies/start-ups/astrm-raises-8-3-mn-to-develop-ai-battlefield-system-for-indian-defence-126121401222_1.html",
+      "source": "Business Standard",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-15T00:35:31Z",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/14/full/1797257834-4841.jpg"
+    },
+    {
+      "id": "b425aa5409a6",
+      "name": "Feds give Deep Sky $2 million for more carbon capture research at Québec site | BetaKit",
+      "slug": "feds-give-deep-sky-2-million-for-more-carbon-capture-research-at-qu-bec-site-betakit",
+      "summary": "Natural Resources Canada funding is part of more than $9 million going to Québec cleantech projects.",
+      "url": "https://betakit.com/feds-give-deep-sky-2-million-for-more-carbon-capture-research-at-quebec-site/",
+      "source": "BetaKit",
+      "event_type": "funding",
+      "amount": "$2M",
+      "technologies": [
+        "climate"
+      ],
+      "published_at": "2026-12-14T23:07:35Z",
+      "image_url": "https://cdn.betakit.com/wp-content/uploads/2026/06/Deep_Sky_Alpha.jpg"
+    },
+    {
+      "id": "ec5cabf6fb87",
+      "name": "Relational database startup ClickHouse raises $500M at $25B valuation",
+      "slug": "relational-database-startup-clickhouse-raises-500m-at-25b-valuation",
+      "summary": "ClickHouse Inc., the developer of a popular open-source relational database, today announced that it has raised $500 million in funding. The investment is the third nine-figure round that the company has closed in the past two years. It was led by Goldman Sac…",
+      "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": "$500M",
+      "technologies": [],
+      "published_at": "2026-12-14T21:05:28Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ClickHouse.png"
+    },
+    {
+      "id": "55dd61d21be5",
+      "name": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "slug": "clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "summary": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. ClickHouse had previously raised a $400 m…",
+      "url": "https://biztoc.com/x/932820b81c27ec68",
+      "source": "Biztoc.com",
+      "event_type": "funding",
+      "amount": "$500M",
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T19:29:59Z",
+      "image_url": "https://cdn.biztoc.com/932820b81c27ec68_s.webp"
+    },
+    {
+      "id": "7b1884d94a34",
+      "name": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "slug": "clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch Startups",
+      "event_type": "funding",
+      "amount": "$500M",
+      "technologies": [],
+      "published_at": "2026-12-14T19:20:57.000Z"
+    },
+    {
+      "id": "a63ffcffe509",
+      "name": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise | TechCrunch",
+      "slug": "antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
+      "event_type": "funding",
+      "amount": "$935M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T19:19:29Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502"
+    },
+    {
+      "id": "36217db5e8be",
+      "name": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "slug": "antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise",
+      "summary": "Fission startup Antares Nuclear announced on Monday that it has raised a $465 million Series D round that values the company at $4 billion post-money. Antares previously raised $470 million in a Series C round that was announced in July, about a month and a h…",
+      "url": "https://biztoc.com/x/33bb12f636236f92",
+      "source": "Biztoc.com",
+      "event_type": "funding",
+      "amount": "$935M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T19:14:29Z",
+      "image_url": "https://cdn.biztoc.com/33bb12f636236f92_s.webp"
+    },
+    {
+      "id": "1646f910bec5",
+      "name": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "slug": "kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "summary": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y…",
+      "url": "https://biztoc.com/x/485e6840615b8683",
+      "source": "Biztoc.com",
+      "event_type": "funding",
+      "amount": "$8.2M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T17:11:04Z",
+      "image_url": "https://cdn.biztoc.com/485e6840615b8683_s.webp"
+    },
+    {
+      "id": "f9244e1ba82c",
+      "name": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "slug": "kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch Startups",
+      "event_type": "funding",
+      "amount": "$8.2M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "8ec8a8d76895",
+      "name": "Stag raises $10.2M to simulate code changes before they cause outages",
+      "slug": "stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages",
+      "summary": "Change simulation startup Stag, which offers a platform that predicts the side effects of code changes before they reach production, today announced that it has raised $10.2 million in new funding. Based in Orlando, Florida, Stag is targeting the infrastructu…",
+      "url": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": "$10.2M",
+      "technologies": [],
+      "published_at": "2026-12-14T14:30:28Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/stagio.png"
+    },
+    {
+      "id": "e4b9f0d9c9a1",
+      "name": "Constl raises $60 mn from 360 One Asset",
+      "slug": "constl-raises-60-mn-from-360-one-asset",
+      "summary": "Constl secures $60 million equity investment from 360 One Asset to expand high-capacity network infrastructure across India, boosting AI, cloud and data centre connectivity.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/constl-raises-60-million-from-360-one-asset/articleshow/136731453.cms",
+      "source": "The Times of India",
+      "event_type": "funding",
+      "amount": "$60M",
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T14:15:17Z",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136731451/136731451.jpg"
+    },
+    {
+      "id": "9862f1f5a4c6",
+      "name": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+      "slug": "crunchbase-predicts-frontier-labs-and-the-race-for-more-efficient-ai-will-draw-vc-dollars-",
+      "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace",
+      "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+      "source": "Crunchbase News",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T12:00:45.000Z"
+    },
+    {
+      "id": "04c80b0ed028",
+      "name": "Monzo’s value hits $9.4bn in funding raised partly to expand in EU through Dublin",
+      "slug": "monzo-s-value-hits-9-4bn-in-funding-raised-partly-to-expand-in-eu-through-dublin",
+      "summary": "Online banking group granted an Irish banking licence last December has now invested €13.5 million in Dublin-based Monzo Bank Europe",
+      "url": "https://www.irishtimes.com/business/financial-services/2026/12/14/monzos-value-hits-94bn-in-funding-raised-partly-to-expand-in-eu-through-dublin/",
+      "source": "The Irish Times",
+      "event_type": "funding",
+      "amount": "$9.4B",
+      "technologies": [
+        "fintech"
+      ],
+      "published_at": "2026-12-14T11:56:35Z",
+      "image_url": "https://www.irishtimes.com/resizer/v2/U7WM6FFKNFGXRJ5ZTO6UCTO6SM?auth=ed382fb9854c48e8aac826fecb147caf5d4b0bf513ebd3ca9b053fc390b93520&smart=true&width=1600&height=900"
+    },
+    {
+      "id": "13c6ff21f908",
+      "name": "Constl raises $60 million from 360 One Asset to expand AI-ready network",
+      "slug": "constl-raises-60-million-from-360-one-asset-to-expand-ai-ready-network",
+      "summary": "Constl provides high-capacity, high-speed and ultra-low latency network infrastructure, purpose-built for the AI era, enabling seamless data transmission between critical digital infrastructure hubs.",
+      "url": "https://www.livemint.com/companies/constl-raises-60-million-360-one-asset-expand-ai-ready-network-data-transmission-digital-infrastructure-hubs-11797236581452.html",
+      "source": "Livemint",
+      "event_type": "funding",
+      "amount": "$60M",
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T09:55:05Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Constl_1797239901329_uIYc_1797239906416_E3o5_8585514e-36a7-4687-ac79-44178e63683a_WYDr.jpeg"
+    },
+    {
+      "id": "cfc78cd45d6b",
+      "name": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
+      "slug": "a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing",
+      "summary": "Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent test and evaluation enterprise. Taken together, they portend a perfect storm of risk, in which the best-capitalized earl…",
+      "url": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
+      "source": "War on the Rocks",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T09:00:20Z",
+      "image_url": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49023-c3657096abf6.jpg"
+    },
+    {
+      "id": "5fd0086379c3",
+      "name": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
+      "slug": "pulposemi-raises-10-5m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50",
+      "summary": "Irish semiconductor company PulpoSemi, which develops chiplet technology to improve power delivery in AI processors, has raised $10.5 million in a funding round led by transatlantic venture capital firm ArcTern Ventures, with participation from UMC Capital, F…",
+      "url": "https://biztoc.com/x/a5ec00c4a92fa207",
+      "source": "Biztoc.com",
+      "event_type": "funding",
+      "amount": "$10.5M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T08:53:22Z",
+      "image_url": "https://cdn.biztoc.com/a5ec00c4a92fa207_s.webp"
+    },
+    {
+      "id": "549fd1bd3d69",
+      "name": "Constl raises $60 million in equity investment from 360 ONE Asset",
+      "slug": "constl-raises-60-million-in-equity-investment-from-360-one-asset",
+      "summary": "The investment will help the Space World Group subsidiary expand its pan-India AI-ready network infrastructure to serve hyperscalers, data centre operators, cloud platforms and telecom companies",
+      "url": "https://www.business-standard.com/companies/news/constl-raises-60-million-equity-investment-from-360-one-asset-126121400528_1.html",
+      "source": "Business Standard",
+      "event_type": "funding",
+      "amount": "$60M",
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T08:17:30Z",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/18/full/1792347411-3594.jpg"
+    },
+    {
+      "id": "ee707fde9f29",
+      "name": "Cork firm raises nearly €10m for technology to make data centres more energy efficient",
+      "slug": "cork-firm-raises-nearly-10m-for-technology-to-make-data-centres-more-energy-efficient",
+      "summary": "Semiconductor company PulpoSemi’s products will cut electricity usage and amount of heat generated",
+      "url": "https://www.irishtimes.com/business/2026/12/14/cork-firm-raises-nearly-10m-for-technology-to-make-data-centres-more-energy-efficient/",
+      "source": "The Irish Times",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "climate"
+      ],
+      "published_at": "2026-12-14T07:00:00Z",
+      "image_url": "https://www.irishtimes.com/resizer/v2/7DQ2GCBYNNC5FA7FZ2PPWYAWNQ.jpg?auth=84ba0ff0380402be371d0121879695d0c3bfc80fcdf57189ff9c813e2e50d3e7&smart=true&width=1600&height=900"
+    },
+    {
+      "id": "e222a11a3851",
+      "name": "India's startup lift-off hinges on scaling R&D spending to $100 billion",
+      "slug": "india-s-startup-lift-off-hinges-on-scaling-r-d-spending-to-100-billion",
+      "summary": "At the first edition of Mint Townhall, Peak XV's Rajan Anandan discusses India's innovation potential, the R&amp;D funding gap, the next wave of startup financing and the opportunities in deep tech.",
+      "url": "https://www.livemint.com/companies/start-ups/india-startup-lift-off-hinges-on-scaling-r-d-spending-to-100-billion-11797156759264.html",
+      "source": "Livemint",
+      "event_type": "funding",
+      "amount": "$100B",
+      "technologies": [],
+      "published_at": "2026-12-14T00:30:02Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/Ra1_1797183145105_yAZV_1797183152282_GuVR_a9ec0a8b-ebc6-40cb-95e7-8fac9bc5bd0e_ADPF.jpg"
+    },
     {
       "id": "df0e5f33c58a",
       "name": "CJI Surya Kant Endorses NUJS Kolkata Appeal for Land and Funding",
@@ -24,19 +369,6 @@
       "technologies": [],
       "published_at": "2026-12-12T17:00:57Z",
       "image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136685820/136685820.jpg"
-    },
-    {
-      "id": "4d1913e6897d",
-      "name": "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft",
-      "slug": "data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft",
-      "summary": "Karman Industries Inc., a startup harnessing supercritical carbon dioxide for data center cooling, today announced that it has raised $320 million in funding. Interlagos and Riot Ventures led the Series B round. They were joined by Google LLC, Microsoft Corp.…",
-      "url": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/",
-      "source": "SiliconANGLE News",
-      "event_type": "funding",
-      "amount": "$320M",
-      "technologies": [],
-      "published_at": "2026-12-11T21:13:27Z",
-      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Karman.png"
     },
     {
       "id": "aa556205c740",
@@ -80,21 +412,6 @@
       "published_at": "2026-12-11T06:13:00.000Z"
     },
     {
-      "id": "ae18b6114a87",
-      "name": "Sam Altman’s terrible year: beaten by AI rival, struggling with funding and a hit piece movie",
-      "slug": "sam-altman-s-terrible-year-beaten-by-ai-rival-struggling-with-funding-and-a-hit-piece-movi",
-      "summary": "\"They have a lot of users, but they don't make a lot of money,\" Domingos said of OpenAI.",
-      "url": "https://nypost.com/2026/12/10/tech/sam-altmans-terrible-year-beaten-by-ai-rival-struggling-with-funding-and-a-hit-piece-movie/",
-      "source": "New York Post",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-11T00:47:39Z",
-      "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-c6fyy8e5l-1796949788879.jpg?quality=75&strip=all&1796931856&w=1200"
-    },
-    {
       "id": "3a137304915d",
       "name": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
       "slug": "runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
@@ -120,19 +437,6 @@
         "fintech"
       ],
       "published_at": "2026-12-10T21:09:57.000Z"
-    },
-    {
-      "id": "5ceb0a075ca4",
-      "name": "Your Business Could Be Growing and Still Running Out of Cash. Here’s What Founders Need to Know About Working Capital.",
-      "slug": "your-business-could-be-growing-and-still-running-out-of-cash-here-s-what-founders-need-to-",
-      "summary": "Running out of working capital is the main reason promising founder-owned companies fail to scale. Here’s what I’ve learned about forecasting cash, managing risk and funding growth.",
-      "url": "https://www.entrepreneur.com/building-a-business/your-business-could-be-growing-and-still-running-out-of-cash-heres-what-founders-need-to-know-about-working-capital",
-      "source": "Entrepreneur",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-10T19:00:00Z",
-      "image_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/business-growth-running-out-of-cash-1226-g-2295951515.jpg?resize=1200,675"
     },
     {
       "id": "12351af2fcf1",
@@ -163,22 +467,6 @@
       "published_at": "2026-12-10T15:20:13.000Z"
     },
     {
-      "id": "c08bf5f406a4",
-      "name": "Beebop Raises $20M Led by Left Lane Capital to Speed Up Grid Connections and Lower ...",
-      "slug": "beebop-raises-20m-led-by-left-lane-capital-to-speed-up-grid-connections-and-lower",
-      "summary": "New York (ots) - Beebop, the orchestration infrastructure for distributed energy, has raised $20 million in Series A funding led by Left Lane Capital, Acclimate Ventures and...",
-      "url": "https://www.presseportal.de/en/pm/184122/6407184",
-      "source": "Presseportal.de",
-      "event_type": "funding",
-      "amount": "$20M",
-      "technologies": [
-        "climate",
-        "cloud"
-      ],
-      "published_at": "2026-12-10T13:10:25Z",
-      "image_url": "https://cache.pressmailing.net/thumbnail/big/63a4b4ab-3eb2-46ef-a9a7-ec73e5dec5cb/logo"
-    },
-    {
       "id": "b975fa156f31",
       "name": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
       "slug": "exclusive-lenora-health-raises-7-5m-to-run-employer-plans-it-only-makes-money-if-it-finds-",
@@ -203,60 +491,6 @@
       "amount": null,
       "technologies": [],
       "published_at": "2026-12-10T12:00:04.000Z"
-    },
-    {
-      "id": "a0644a32e7c9",
-      "name": "A political showdown brews over swelling trillion-dollar defense budget",
-      "slug": "a-political-showdown-brews-over-swelling-trillion-dollar-defense-budget",
-      "summary": "As the defense budget comes down to the wire again, defense officials, private investors, and startups worry about the lasting effects of fickle funding.",
-      "url": "https://www.defenseone.com/business/2026/12/political-showdown-brews-over-swelling-trillion-dollar-defense-budget/417696/",
-      "source": "Defense One",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-10T12:00:00Z",
-      "image_url": "https://cdn.defenseone.com/media/img/cd/2026/12/10/GettyImages_2308333095/route-fifty-lead-image.jpg?1796883067"
-    },
-    {
-      "id": "62db1ee8965b",
-      "name": "Exclusive: Tacit Labs lands $48 million Series A, led by a16z and Sequoia",
-      "slug": "exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia",
-      "summary": "Meet the Sequoia-backed startup working to make AI models better at the hardest steps of drug development.",
-      "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
-      "source": "Fortune",
-      "event_type": "funding",
-      "amount": "$48M",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-10T11:23:26Z",
-      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/TACIT-LABS.jpg"
-    },
-    {
-      "id": "a9a210b9c432",
-      "name": "I'm funding my open source CMS with $300K",
-      "slug": "i-m-funding-my-open-source-cms-with-300k",
-      "summary": "$300K from me plus friends and family including my mother who does not understand it but happy to support the cause.",
-      "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
-      "source": "Hatamoto.dev",
-      "event_type": "funding",
-      "amount": "$300K",
-      "technologies": [],
-      "published_at": "2026-12-10T09:45:07Z",
-      "image_url": "https://hatamoto.dev/theme/assets/img/hatamoto-og-1200x630.png"
-    },
-    {
-      "id": "a6839ee65b8b",
-      "name": "Vibe coding startup Hercules raises $41M in funding",
-      "slug": "vibe-coding-startup-hercules-raises-41m-in-funding",
-      "summary": "Hercules, a startup with a vibe coding platform for businesses, today announced that it has raised $41 million in funding. General Catalyst led the Series A round. It was joined by several venture capital firms along with employees of Google LLC, Anthropic P…",
-      "url": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
-      "source": "SiliconANGLE News",
-      "event_type": "funding",
-      "amount": "$41M",
-      "technologies": [],
-      "published_at": "2026-12-10T01:29:24Z",
-      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Hercules.png"
     },
     {
       "id": "bb1b17868439",
@@ -325,34 +559,6 @@
       "published_at": "2026-12-09T15:25:26.000Z"
     },
     {
-      "id": "de63be547e0e",
-      "name": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
-      "slug": "along-with-frontier-labs-these-are-the-other-leading-startup-sectors-where-funding-more-th",
-      "summary": "Foundational AI, robotics and aerospace were standout industries for venture investment in 2026, with funding to those sectors more than doubling and in the case of the first example, more than tripling, Crunchbase data shows.",
-      "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
-      "source": "Crunchbase News",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-09T12:00:53.000Z"
-    },
-    {
-      "id": "cd5509f09276",
-      "name": "When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&#038;A?",
-      "slug": "when-ai-changes-the-investment-thesis-should-vcs-build-partner-or-pursue-m-038-a",
-      "summary": "A company can be worth backing even when the next chapter looks different from the one in the original investment memo. One of the best things a venture partner can do now is help founders see options they couldn’t see from inside the business.",
-      "url": "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/",
-      "source": "Crunchbase News",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-09T12:00:47.000Z"
-    },
-    {
       "id": "b6e8cd27a185",
       "name": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
       "slug": "robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
@@ -365,20 +571,6 @@
         "ai"
       ],
       "published_at": "2026-12-08T22:54:27.000Z"
-    },
-    {
-      "id": "7e62cbeb0b3d",
-      "name": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
-      "slug": "exclusive-ex-meta-engineers-raise-6-5m-to-help-ai-keep-up-with-changes-at-work",
-      "summary": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively. The startup is making its public debut with software designed t",
-      "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
-      "source": "Crunchbase News",
-      "event_type": "funding",
-      "amount": "$6.5M",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-08T15:00:32.000Z"
     },
     {
       "id": "4e634e7393e9",
@@ -578,6 +770,34 @@
   ],
   "acquisitions": [
     {
+      "id": "f79900e8a548",
+      "name": "Billionaire Palmer Luckey is selling a 1930s mansion he bought after Facebook acquired his startup—it comes with a British pub room and horse stables",
+      "slug": "billionaire-palmer-luckey-is-selling-a-1930s-mansion-he-bought-after-facebook-acquired-his",
+      "summary": "As the AI boom creates a new crop of Silicon Valley multimillionaires, some of the region’s wealthiest residents are looking to cash in on their real estate. Palmer Luckey, the billionaire founder of defense startup Anduril, announced on X over the weekend th…",
+      "url": "https://biztoc.com/x/6000f6a461ef5dc7",
+      "source": "Biztoc.com",
+      "event_type": "acquisition",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T16:40:01Z",
+      "image_url": "https://cdn.biztoc.com/6000f6a461ef5dc7_s.webp"
+    },
+    {
+      "id": "9aa1d60d82e5",
+      "name": "Billionaire Palmer Luckey is selling a 1930s mansion he bought after Facebook acquired his startup—it comes with a British pub room and horse stables",
+      "slug": "billionaire-palmer-luckey-is-selling-a-1930s-mansion-he-bought-after-facebook-acquired-his",
+      "summary": "“You won’t find a better place in San Mateo county,” says Ocuclus founder Palmer Luckey. The billionaire is selling his mansion on social media.",
+      "url": "https://fortune.com/2026/12/14/palmer-luckey-oculus-anduril-founder-billionaire-selling-bay-area-estate-pub-room-horse-stables/",
+      "source": "Fortune",
+      "event_type": "acquisition",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T16:02:56Z",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305755810-e1797262536690.jpg"
+    },
+    {
       "id": "28f68d67d805",
       "name": "Public Companies Spent Record Sums Buying Startups This Year",
       "slug": "public-companies-spent-record-sums-buying-startups-this-year",
@@ -592,19 +812,29 @@
   ],
   "ipos": [
     {
-      "id": "5e8d2832f063",
-      "name": "DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO",
-      "slug": "deepseek-reportedly-aiming-for-bigger-valuation-amid-planned-shanghai-ipo",
-      "summary": "Chinese artificial intelligence (AI) startup DeepSeek is reportedly targeting a valuation of approximately $250 billion for a planned initial public offering (IPO) in Shanghai, aiming to file listing documents by early February 2027, according to Reuters, whi…",
-      "url": "https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html",
-      "source": "Naturalnews.com",
+      "id": "e462f2074ecd",
+      "name": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+      "slug": "where-are-they-now-spacex-and-anthropic-up-as-2026-winds-down-but-other-ipo-newcomers-post",
+      "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns.",
+      "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+      "source": "Crunchbase News",
       "event_type": "ipo",
-      "amount": "$250B",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-12T06:00:00Z",
-      "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/DeepSeek-AI-Logo-Screen.jpg"
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-15T12:00:50.000Z"
+    },
+    {
+      "id": "69603a50fcd9",
+      "name": "The Anthropic effect: Just months after raising $3 billion, Menlo Ventures is launching a new $2 billion fund",
+      "slug": "the-anthropic-effect-just-months-after-raising-3-billion-menlo-ventures-is-launching-a-new",
+      "summary": "Menlo Ventures is striking while the iron is hot. The firm is targeting a $2 billion growth fund after last month's Anthropic IPO.",
+      "url": "https://www.businessinsider.com/menlo-ventures-launching-new-2-billion-fund-after-anthropic-ipo-2026-12",
+      "source": "Business Insider",
+      "event_type": "ipo",
+      "amount": "$3B",
+      "technologies": [],
+      "published_at": "2026-12-14T20:52:44Z",
+      "image_url": "https://i.insider.com/6b204f6d2c534153594967e8?width=1200&format=jpeg"
     },
     {
       "id": "b709b94893b1",
@@ -633,42 +863,729 @@
   ],
   "deals": [
     {
-      "id": "8daa2cf9647e",
-      "name": "Surf Champ Turned the ZX Spectrum's Rubber Keyboard Into a 19cm Surfboard, Then Got Wiped Out by Red Tape",
-      "slug": "surf-champ-turned-the-zx-spectrum-s-rubber-keyboard-into-a-19cm-surfboard-then-got-wiped-o",
-      "summary": "An Irish physicist and a future NASA astrophysicist built fluid-dynamics surfing physics for 1985 home computers, sparked an impromptu pro tournament, and watched 180,000 pre-orders get choked down to 3,000 units.",
-      "url": "https://lockergnome.com/surf-champ-plastic-surfboard-zx-spectrum-keyboard/",
-      "source": "Lockergnome.com",
-      "event_type": "startup",
-      "amount": null,
+      "id": "c4adfdaf858b",
+      "name": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+      "slug": "goodfire-one-of-openai-8217-s-safety-auditors-raises-200m-at-2-1b-valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch Fundraising",
+      "event_type": "funding",
+      "amount": "$200M",
       "technologies": [],
-      "published_at": "2026-12-12T19:04:29Z",
-      "image_url": "https://lockergnome.com/_astro/surf-champ-plastic-surfboard-zx-spectrum-keyboard.BeIPz6_o_Rp7My.jpg"
+      "published_at": "2026-12-15T23:35:00.000Z"
     },
     {
-      "id": "7674054724e4",
-      "name": "monitorio-sdk added to PyPI",
-      "slug": "monitorio-sdk-added-to-pypi",
-      "summary": "A lightweight Python client for Monitor.io.",
-      "url": "https://pypi.org/project/monitorio-sdk/",
+      "id": "e58db51da122",
+      "name": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+      "slug": "halter-corrals-255m-for-ai-powered-cattle-collars-in-year-s-largest-agtech-deal",
+      "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, st",
+      "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+      "source": "Crunchbase News",
+      "event_type": "funding",
+      "amount": "$255M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-15T19:09:00.000Z"
+    },
+    {
+      "id": "ab19dbbdb4a0",
+      "name": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "slug": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch Startups",
+      "event_type": "funding",
+      "amount": "$15M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "id": "e462f2074ecd",
+      "name": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+      "slug": "where-are-they-now-spacex-and-anthropic-up-as-2026-winds-down-but-other-ipo-newcomers-post",
+      "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns.",
+      "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+      "source": "Crunchbase News",
+      "event_type": "ipo",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-15T12:00:50.000Z"
+    },
+    {
+      "id": "a6a1b27805be",
+      "name": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
+      "slug": "perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation",
+      "summary": "The artificial intelligence search engine Perplexity AI Inc.’s bold bet on autonomous agents appears to be paying off, with the company revealing a bumper funding round today and some impressive revenue numbers too. In a post that was shared on X and LinkedIn…",
+      "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-15T01:34:27Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-15-08-31-40.png"
+    },
+    {
+      "id": "cee95e81fbf3",
+      "name": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+      "slug": "network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants",
+      "summary": "NetBox Labs Inc., a provider of open-source software for managing data center networks, today disclosed that it has raised $85 million in funding. Databricks Inc. investor Lead Edge Capital led the Series C round. It was joined by a consortium that included t…",
+      "url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": "$85M",
+      "technologies": [],
+      "published_at": "2026-12-15T01:29:20Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/unsplash-3.png"
+    },
+    {
+      "id": "b9d3fc1e1389",
+      "name": "ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence",
+      "slug": "astrm-raises-8-3-mn-to-develop-ai-battlefield-system-for-indian-defence",
+      "summary": "Elevation Capital led the funding round in the Bengaluru-based defence technology startup, which is developing an intelligence layer connecting sensors, unmanned platforms and command systems",
+      "url": "https://www.business-standard.com/companies/start-ups/astrm-raises-8-3-mn-to-develop-ai-battlefield-system-for-indian-defence-126121401222_1.html",
+      "source": "Business Standard",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-15T00:35:31Z",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/14/full/1797257834-4841.jpg"
+    },
+    {
+      "id": "78b47261d33d",
+      "name": "Anthropic employees donated more than $1.1M to Congress — more than staff at Google, Microsoft and Amazon combined",
+      "slug": "anthropic-employees-donated-more-than-1-1m-to-congress-more-than-staff-at-google-microsoft",
+      "summary": "Nineteen of 23 senators who grilled Nvidia boss Jensen Huang last week received campaign money from people at his AI rival, Anthropic, federal filings show.",
+      "url": "https://nypost.com/2026/12/14/tech/anthropic-employees-donated-over-1-1m-to-congress-more-than-those-of-google-microsoft-and-amazon-combined/",
+      "source": "New York Post",
+      "event_type": "startup",
+      "amount": "$1.1M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T23:31:34Z",
+      "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-l05u2cncj-1797290895583.jpg?quality=75&strip=all&1797272959&w=1200"
+    },
+    {
+      "id": "b425aa5409a6",
+      "name": "Feds give Deep Sky $2 million for more carbon capture research at Québec site | BetaKit",
+      "slug": "feds-give-deep-sky-2-million-for-more-carbon-capture-research-at-qu-bec-site-betakit",
+      "summary": "Natural Resources Canada funding is part of more than $9 million going to Québec cleantech projects.",
+      "url": "https://betakit.com/feds-give-deep-sky-2-million-for-more-carbon-capture-research-at-quebec-site/",
+      "source": "BetaKit",
+      "event_type": "funding",
+      "amount": "$2M",
+      "technologies": [
+        "climate"
+      ],
+      "published_at": "2026-12-14T23:07:35Z",
+      "image_url": "https://cdn.betakit.com/wp-content/uploads/2026/06/Deep_Sky_Alpha.jpg"
+    },
+    {
+      "id": "765588c14fde",
+      "name": "AI Shopping Hosts Are Coming for the Influencer Economy",
+      "slug": "ai-shopping-hosts-are-coming-for-the-influencer-economy",
+      "summary": "The influencer economy sells attention. A new generation of artificial intelligence shopping hosts wants to sell products through personalized, interactive video, without the expense of human creators. Perfect, a San Francisco startup, announced $70 million i…",
+      "url": "https://biztoc.com/x/e609370efd7143c5",
+      "source": "Biztoc.com",
+      "event_type": "startup",
+      "amount": "$70M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T21:49:26Z",
+      "image_url": "https://biztoc.com/cdn/996/og.png"
+    },
+    {
+      "id": "d84cfe1e7d68",
+      "name": "evie added to PyPI",
+      "slug": "evie-added-to-pypi",
+      "summary": "Ensemble Visualization and Imaging Environment for TDA-SST",
+      "url": "https://pypi.org/project/evie/",
       "source": "Pypi.org",
       "event_type": "startup",
       "amount": null,
       "technologies": [],
-      "published_at": "2026-12-12T17:53:07Z",
+      "published_at": "2026-12-14T21:15:10Z",
       "image_url": null
     },
     {
-      "id": "2e9a2954f0da",
-      "name": "fastapi-permission-management added to PyPI",
-      "slug": "fastapi-permission-management-added-to-pypi",
-      "summary": "ABP-style roles and permissions (permission definitions, grants, value providers, management API) for FastAPI.",
-      "url": "https://pypi.org/project/fastapi-permission-management/",
-      "source": "Pypi.org",
+      "id": "ec5cabf6fb87",
+      "name": "Relational database startup ClickHouse raises $500M at $25B valuation",
+      "slug": "relational-database-startup-clickhouse-raises-500m-at-25b-valuation",
+      "summary": "ClickHouse Inc., the developer of a popular open-source relational database, today announced that it has raised $500 million in funding. The investment is the third nine-figure round that the company has closed in the past two years. It was led by Goldman Sac…",
+      "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": "$500M",
+      "technologies": [],
+      "published_at": "2026-12-14T21:05:28Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ClickHouse.png"
+    },
+    {
+      "id": "69603a50fcd9",
+      "name": "The Anthropic effect: Just months after raising $3 billion, Menlo Ventures is launching a new $2 billion fund",
+      "slug": "the-anthropic-effect-just-months-after-raising-3-billion-menlo-ventures-is-launching-a-new",
+      "summary": "Menlo Ventures is striking while the iron is hot. The firm is targeting a $2 billion growth fund after last month's Anthropic IPO.",
+      "url": "https://www.businessinsider.com/menlo-ventures-launching-new-2-billion-fund-after-anthropic-ipo-2026-12",
+      "source": "Business Insider",
+      "event_type": "ipo",
+      "amount": "$3B",
+      "technologies": [],
+      "published_at": "2026-12-14T20:52:44Z",
+      "image_url": "https://i.insider.com/6b204f6d2c534153594967e8?width=1200&format=jpeg"
+    },
+    {
+      "id": "462b271fba2f",
+      "name": "AI Shopping Hosts Are Coming for the Influencer Economy",
+      "slug": "ai-shopping-hosts-are-coming-for-the-influencer-economy",
+      "summary": "The influencer economy sells attention. A new generation of artificial intelligence shopping hosts wants to sell products through personalized, interactive video, without the expense of human creators. Perfect, a San Francisco startup, announced $70 million i…",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-shopping-hosts-are-coming-for-the-influencer-economy/",
+      "source": "pymnts.com",
+      "event_type": "startup",
+      "amount": "$70M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T20:46:18Z",
+      "image_url": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-influencers-China-1.jpeg"
+    },
+    {
+      "id": "dbf16e3384e3",
+      "name": "Anil Dash and Maëlle Gavet join the Thunderbird Board of Directors",
+      "slug": "anil-dash-and-ma-lle-gavet-join-the-thunderbird-board-of-directors",
+      "summary": "Thunderbird is pleased to welcome two new members to its Board of Directors: Anil Dash and Maëlle Gavet. As Thunderbird grows, the organization is adding board members who pair experience building technology companies with a commitment to the values that hav…",
+      "url": "https://blog.mozilla.org/en/mozilla/leadership/anil-dash-maelle-gavet-thunderbird/",
+      "source": "Mozilla.org",
       "event_type": "startup",
       "amount": null,
       "technologies": [],
-      "published_at": "2026-12-12T17:14:39Z",
+      "published_at": "2026-12-14T20:15:24Z",
+      "image_url": "https://blog.mozilla.org/wp-content/blogs.dir/278/files/2026/12/Firefox_Distilled_Maelle-Gave_Anil-Dash_Header-1-1080x720.png"
+    },
+    {
+      "id": "55dd61d21be5",
+      "name": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "slug": "clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "summary": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. ClickHouse had previously raised a $400 m…",
+      "url": "https://biztoc.com/x/932820b81c27ec68",
+      "source": "Biztoc.com",
+      "event_type": "funding",
+      "amount": "$500M",
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T19:29:59Z",
+      "image_url": "https://cdn.biztoc.com/932820b81c27ec68_s.webp"
+    },
+    {
+      "id": "eb61e82b8fbd",
+      "name": "LiveWire files for bankruptcy as Harley-Davidson eyes its assets",
+      "slug": "livewire-files-for-bankruptcy-as-harley-davidson-eyes-its-assets",
+      "summary": "Harley-Davidson once believed the future of motorcycling was electric. It was confident enough to take its electric ambitions out of the core company, give them their own brand, and send them off to Wall Street as a publicly traded business.Continue ReadingCa…",
+      "url": "https://newatlas.com/motorcycles/livewire-electric-motorcycles-chapter-eleven/",
+      "source": "New Atlas",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T19:23:19Z",
+      "image_url": "https://assets.newatlas.com/dims4/default/1f86504/2147483647/strip/true/crop/2730x1433+0+307/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F07%2F1d%2Fd83db68344f8a6edd196fadf4052%2Fs2ap-masonry-22.jpg&na.image_optimisation=0"
+    },
+    {
+      "id": "7b1884d94a34",
+      "name": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "slug": "clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch Startups",
+      "event_type": "funding",
+      "amount": "$500M",
+      "technologies": [],
+      "published_at": "2026-12-14T19:20:57.000Z"
+    },
+    {
+      "id": "a63ffcffe509",
+      "name": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise | TechCrunch",
+      "slug": "antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
+      "event_type": "funding",
+      "amount": "$935M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T19:19:29Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502"
+    },
+    {
+      "id": "a96d7bf55694",
+      "name": "Seagate FireCuda Forge 20TB Review: An $899 Hybrid Drive That Ships Without Its SSD",
+      "slug": "seagate-firecuda-forge-20tb-review-an-899-hybrid-drive-that-ships-without-its-ssd",
+      "summary": "The Seagate FireCuda Forge is an external storage system that combines a high-capacity hard drive with an NVMe SSD, giving users plenty of storage space while improving access to frequently used files. Available in 8TB and 20TB configurations, it’s the first …",
+      "url": "https://www.storagereview.com/review/seagate-firecuda-forge-20tb-review",
+      "source": "Storagereview.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T19:14:37Z",
+      "image_url": "https://www.storagereview.com/wp-content/uploads/2026/12/StorageReview-Seagate-Firecuda-Forge-4.jpg"
+    },
+    {
+      "id": "36217db5e8be",
+      "name": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "slug": "antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise",
+      "summary": "Fission startup Antares Nuclear announced on Monday that it has raised a $465 million Series D round that values the company at $4 billion post-money. Antares previously raised $470 million in a Series C round that was announced in July, about a month and a h…",
+      "url": "https://biztoc.com/x/33bb12f636236f92",
+      "source": "Biztoc.com",
+      "event_type": "funding",
+      "amount": "$935M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T19:14:29Z",
+      "image_url": "https://cdn.biztoc.com/33bb12f636236f92_s.webp"
+    },
+    {
+      "id": "aec334e9ee30",
+      "name": "New on OnlySky: Fusion, coming soon?",
+      "slug": "new-on-onlysky-fusion-coming-soon",
+      "summary": "I have a new column this week on OnlySky. It’s about the possibility of nuclear fusion becoming a viable power source in the near future. Scientists and engineers have been pursuing the dream of nuclear fusion since the Cold War. Fusion promises a limitless s…",
+      "url": "https://freethoughtblogs.com/daylight/2026/12/14/new-on-onlysky-fusion-coming-soon/",
+      "source": "Freethoughtblogs.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T18:45:54Z",
+      "image_url": "https://freethoughtblogs.com/daylight/wp-content/themes/ftb2-theme/images/logo.gif"
+    },
+    {
+      "id": "82c4ae801240",
+      "name": "Dario Amodei keeps saying he doesn’t know how AI really works. He’s not the only AI CEO saying it",
+      "slug": "dario-amodei-keeps-saying-he-doesn-t-know-how-ai-really-works-he-s-not-the-only-ai-ceo-say",
+      "summary": "Anthropic’s CEO told 60 Minutes “we don’t know how they work.” Last year he called it \"essentially unprecedented in the history of technology.\"",
+      "url": "https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/",
+      "source": "Fortune",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T17:59:22Z",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297781337-e1797269902994.jpg"
+    },
+    {
+      "id": "1646f910bec5",
+      "name": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "slug": "kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "summary": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y…",
+      "url": "https://biztoc.com/x/485e6840615b8683",
+      "source": "Biztoc.com",
+      "event_type": "funding",
+      "amount": "$8.2M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T17:11:04Z",
+      "image_url": "https://cdn.biztoc.com/485e6840615b8683_s.webp"
+    },
+    {
+      "id": "f9244e1ba82c",
+      "name": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "slug": "kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch Startups",
+      "event_type": "funding",
+      "amount": "$8.2M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "f79900e8a548",
+      "name": "Billionaire Palmer Luckey is selling a 1930s mansion he bought after Facebook acquired his startup—it comes with a British pub room and horse stables",
+      "slug": "billionaire-palmer-luckey-is-selling-a-1930s-mansion-he-bought-after-facebook-acquired-his",
+      "summary": "As the AI boom creates a new crop of Silicon Valley multimillionaires, some of the region’s wealthiest residents are looking to cash in on their real estate. Palmer Luckey, the billionaire founder of defense startup Anduril, announced on X over the weekend th…",
+      "url": "https://biztoc.com/x/6000f6a461ef5dc7",
+      "source": "Biztoc.com",
+      "event_type": "acquisition",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T16:40:01Z",
+      "image_url": "https://cdn.biztoc.com/6000f6a461ef5dc7_s.webp"
+    },
+    {
+      "id": "cf588ce6dc78",
+      "name": "Show HN: Delayed jobs for Python on Kubernetes, no broker or database",
+      "slug": "show-hn-delayed-jobs-for-python-on-kubernetes-no-broker-or-database",
+      "summary": "A lightweight, distributed, brokerless task scheduler for Python that enables delayed and scheduled job execution without requiring external infrastructure like Redis, RabbitMQ, or a database - Pra...",
+      "url": "https://github.com/PranavTyagi-3/Deferd",
+      "source": "Github.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "cloud"
+      ],
+      "published_at": "2026-12-14T16:19:45Z",
+      "image_url": "https://opengraph.githubassets.com/090f8eaf8a0a35cfd266794a9a8784afa5bddd6ea3703a52814681b97eea0563/PranavTyagi-3/Deferd"
+    },
+    {
+      "id": "38e753815440",
+      "name": "10 AI Companies To Watch In 2027: From Nvidia And Anthropic To SpaceX, The Players Set To Shape Next AI Boom",
+      "slug": "10-ai-companies-to-watch-in-2027-from-nvidia-and-anthropic-to-spacex-the-players-set-to-sh",
+      "summary": "From Nvidia and Broadcom to Anthropic and Mistral AI, these 10 companies are positioned to influence the AI industry in 2027 as competition, regulation and profitability concerns intensify.",
+      "url": "https://www.ibtimes.com.au/10-ai-companies-watch-2027-1880490",
+      "source": "Ibtimes.com.au",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T16:13:39Z",
+      "image_url": "https://d.ibtimes.com.au/en/full/1897633/nvidia-stock-wipes-out-nearly-1-trillion-gains-since.jpg?w=1600&h=900&q=88&f=83e04d7c45574e8499b98588b884443d"
+    },
+    {
+      "id": "9aa1d60d82e5",
+      "name": "Billionaire Palmer Luckey is selling a 1930s mansion he bought after Facebook acquired his startup—it comes with a British pub room and horse stables",
+      "slug": "billionaire-palmer-luckey-is-selling-a-1930s-mansion-he-bought-after-facebook-acquired-his",
+      "summary": "“You won’t find a better place in San Mateo county,” says Ocuclus founder Palmer Luckey. The billionaire is selling his mansion on social media.",
+      "url": "https://fortune.com/2026/12/14/palmer-luckey-oculus-anduril-founder-billionaire-selling-bay-area-estate-pub-room-horse-stables/",
+      "source": "Fortune",
+      "event_type": "acquisition",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T16:02:56Z",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305755810-e1797262536690.jpg"
+    },
+    {
+      "id": "c0d14acf0aa6",
+      "name": "Jadavpur University students object to Ayodhya banner on campus",
+      "slug": "jadavpur-university-students-object-to-ayodhya-banner-on-campus",
+      "summary": "Jadavpur University students protest “Ayodhya…Mathura Kashi” banner as provocative; VC says it will be removed. Panel and Gita recitation planned Dec 22.",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/jadavpur-university-students-object-to-ayodhya-banner-on-campus/articleshow/136733298.cms",
+      "source": "The Times of India",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T15:26:19Z",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136733293/136733293.jpg"
+    },
+    {
+      "id": "3ad5eafd7565",
+      "name": "Introducing SaaStr AI Connect: 20,000+ Matches and Intros a Week, 250,000+ SaaStr Execs, and Double Opt-In Only",
+      "slug": "introducing-saastr-ai-connect-20-000-matches-and-intros-a-week-250-000-saastr-execs-and-do",
+      "summary": "For 14 years, the most common thing people ask me at SaaStr Annual is “who should I hire as my VP Sales?” or “who should I meet?” A lot of the Annual’s value comes from hallway conversations, dinners, and the matching emails we send before the event. SaaStr A…",
+      "url": "https://www.saastr.com/introducing-saastr-ai-connect-20000-matches-and-intros-a-week-250000-saastr-execs-and-double-opt-in-only/",
+      "source": "Saastr.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T15:00:52Z",
+      "image_url": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/23474_8_e98j-scaled.jpg?fit=1000%2C633&quality=70&ssl=1"
+    },
+    {
+      "id": "8ec8a8d76895",
+      "name": "Stag raises $10.2M to simulate code changes before they cause outages",
+      "slug": "stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages",
+      "summary": "Change simulation startup Stag, which offers a platform that predicts the side effects of code changes before they reach production, today announced that it has raised $10.2 million in new funding. Based in Orlando, Florida, Stag is targeting the infrastructu…",
+      "url": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": "$10.2M",
+      "technologies": [],
+      "published_at": "2026-12-14T14:30:28Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/stagio.png"
+    },
+    {
+      "id": "e4b9f0d9c9a1",
+      "name": "Constl raises $60 mn from 360 One Asset",
+      "slug": "constl-raises-60-mn-from-360-one-asset",
+      "summary": "Constl secures $60 million equity investment from 360 One Asset to expand high-capacity network infrastructure across India, boosting AI, cloud and data centre connectivity.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/constl-raises-60-million-from-360-one-asset/articleshow/136731453.cms",
+      "source": "The Times of India",
+      "event_type": "funding",
+      "amount": "$60M",
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T14:15:17Z",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136731451/136731451.jpg"
+    },
+    {
+      "id": "036025a30b69",
+      "name": "What We Learned at the Lean Educator Conference",
+      "slug": "what-we-learned-at-the-lean-educator-conference",
+      "summary": "Last month 93 Educators from the U.S., UK, and Mexico gathered to spend a day and a half sharing how AI is impacting entrepreneurship and entrepreneurial education and what to do about it. In September I wrote four posts about how AI almost killed our Lean La…",
+      "url": "https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/",
+      "source": "Steveblank.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T14:00:10Z",
+      "image_url": "https://steveblank.com/wp-content/uploads/2026/12/IMG_8904-1.jpeg"
+    },
+    {
+      "id": "0feae55ec429",
+      "name": "Savannah Bananas founder took no cash from investors. He’s downplaying how ‘Banana Ball’ could win big from MLB’s gridlocked labor dispute",
+      "slug": "savannah-bananas-founder-took-no-cash-from-investors-he-s-downplaying-how-banana-ball-coul",
+      "summary": "The Savannah Bananas could wildly benefit from the MLB lockout. Here’s what the founder has (and hasn’t) said.",
+      "url": "https://fortune.com/2026/12/14/savannah-bananas-founder-jesse-cole-mlb-lockout-labor-dispute-fans-first-entertainment/",
+      "source": "Fortune",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T13:17:46Z",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2302103842-e1797018504550.jpg"
+    },
+    {
+      "id": "3506a6c85947",
+      "name": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+      "slug": "nominate-a-company-for-cnbc-s-15th-annual-disruptor-50-list",
+      "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+      "url": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+      "source": "CNBC",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T13:01:33Z",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108308061-1779047278482-D50_2026_WEB_CAROUSEL_THUMBNAIL_DECAGON_1920x1080_v01.jpg?v=1779047306&w=1200&h=675"
+    },
+    {
+      "id": "6b119405c057",
+      "name": "20 years after Theranos, investors still can’t value what they can’t see",
+      "slug": "20-years-after-theranos-investors-still-can-t-value-what-they-can-t-see",
+      "summary": "Theranos’s backers weren’t fools. Their tools failed.",
+      "url": "https://fortune.com/2026/12/14/theranos-ai-startup-valuation-hype-premium-investors/",
+      "source": "Fortune",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T12:30:00Z",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/xiaolan-fu.jpg"
+    },
+    {
+      "id": "9862f1f5a4c6",
+      "name": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+      "slug": "crunchbase-predicts-frontier-labs-and-the-race-for-more-efficient-ai-will-draw-vc-dollars-",
+      "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace",
+      "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+      "source": "Crunchbase News",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T12:00:45.000Z"
+    },
+    {
+      "id": "04c80b0ed028",
+      "name": "Monzo’s value hits $9.4bn in funding raised partly to expand in EU through Dublin",
+      "slug": "monzo-s-value-hits-9-4bn-in-funding-raised-partly-to-expand-in-eu-through-dublin",
+      "summary": "Online banking group granted an Irish banking licence last December has now invested €13.5 million in Dublin-based Monzo Bank Europe",
+      "url": "https://www.irishtimes.com/business/financial-services/2026/12/14/monzos-value-hits-94bn-in-funding-raised-partly-to-expand-in-eu-through-dublin/",
+      "source": "The Irish Times",
+      "event_type": "funding",
+      "amount": "$9.4B",
+      "technologies": [
+        "fintech"
+      ],
+      "published_at": "2026-12-14T11:56:35Z",
+      "image_url": "https://www.irishtimes.com/resizer/v2/U7WM6FFKNFGXRJ5ZTO6UCTO6SM?auth=ed382fb9854c48e8aac826fecb147caf5d4b0bf513ebd3ca9b053fc390b93520&smart=true&width=1600&height=900"
+    },
+    {
+      "id": "f57991926641",
+      "name": "He moved to the US from Taiwan as a teenager and worked to pay his tuition; decades later, he and his family committed $30 million to his former university",
+      "slug": "he-moved-to-the-us-from-taiwan-as-a-teenager-and-worked-to-pay-his-tuition-decades-later-h",
+      "summary": "He moved to the US from Taiwan as a teenager and worked to pay his tuition; decades later, he and his family committed $30 million to his former university",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/he-moved-to-the-us-from-taiwan-as-a-teenager-and-worked-to-pay-his-tuition-decades-later-he-and-his-family-committed-30-million-to-his-former-university/articleshow/136727124.cms",
+      "source": "The Times of India",
+      "event_type": "startup",
+      "amount": "$30M",
+      "technologies": [],
+      "published_at": "2026-12-14T11:52:34Z",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136727185/136727185.jpg"
+    },
+    {
+      "id": "615d3e447ae7",
+      "name": "After Anthropic went public, interest in OpenAI secondary shares has cratered",
+      "slug": "after-anthropic-went-public-interest-in-openai-secondary-shares-has-cratered",
+      "summary": "Sell interest in OpenAI has outweighed buy interest by roughly 30 to 1 since Anthropic went public, according to data shared with Business Insider.",
+      "url": "https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12",
+      "source": "Business Insider",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T10:00:01Z",
+      "image_url": "https://i.insider.com/6b1b1af2cc2b68f64e73277d?width=1200&format=jpeg"
+    },
+    {
+      "id": "13c6ff21f908",
+      "name": "Constl raises $60 million from 360 One Asset to expand AI-ready network",
+      "slug": "constl-raises-60-million-from-360-one-asset-to-expand-ai-ready-network",
+      "summary": "Constl provides high-capacity, high-speed and ultra-low latency network infrastructure, purpose-built for the AI era, enabling seamless data transmission between critical digital infrastructure hubs.",
+      "url": "https://www.livemint.com/companies/constl-raises-60-million-360-one-asset-expand-ai-ready-network-data-transmission-digital-infrastructure-hubs-11797236581452.html",
+      "source": "Livemint",
+      "event_type": "funding",
+      "amount": "$60M",
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T09:55:05Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Constl_1797239901329_uIYc_1797239906416_E3o5_8585514e-36a7-4687-ac79-44178e63683a_WYDr.jpeg"
+    },
+    {
+      "id": "cfc78cd45d6b",
+      "name": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
+      "slug": "a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing",
+      "summary": "Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent test and evaluation enterprise. Taken together, they portend a perfect storm of risk, in which the best-capitalized earl…",
+      "url": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
+      "source": "War on the Rocks",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-14T09:00:20Z",
+      "image_url": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49023-c3657096abf6.jpg"
+    },
+    {
+      "id": "5fd0086379c3",
+      "name": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
+      "slug": "pulposemi-raises-10-5m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50",
+      "summary": "Irish semiconductor company PulpoSemi, which develops chiplet technology to improve power delivery in AI processors, has raised $10.5 million in a funding round led by transatlantic venture capital firm ArcTern Ventures, with participation from UMC Capital, F…",
+      "url": "https://biztoc.com/x/a5ec00c4a92fa207",
+      "source": "Biztoc.com",
+      "event_type": "funding",
+      "amount": "$10.5M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-14T08:53:22Z",
+      "image_url": "https://cdn.biztoc.com/a5ec00c4a92fa207_s.webp"
+    },
+    {
+      "id": "549fd1bd3d69",
+      "name": "Constl raises $60 million in equity investment from 360 ONE Asset",
+      "slug": "constl-raises-60-million-in-equity-investment-from-360-one-asset",
+      "summary": "The investment will help the Space World Group subsidiary expand its pan-India AI-ready network infrastructure to serve hyperscalers, data centre operators, cloud platforms and telecom companies",
+      "url": "https://www.business-standard.com/companies/news/constl-raises-60-million-equity-investment-from-360-one-asset-126121400528_1.html",
+      "source": "Business Standard",
+      "event_type": "funding",
+      "amount": "$60M",
+      "technologies": [
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-12-14T08:17:30Z",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/18/full/1792347411-3594.jpg"
+    },
+    {
+      "id": "ee707fde9f29",
+      "name": "Cork firm raises nearly €10m for technology to make data centres more energy efficient",
+      "slug": "cork-firm-raises-nearly-10m-for-technology-to-make-data-centres-more-energy-efficient",
+      "summary": "Semiconductor company PulpoSemi’s products will cut electricity usage and amount of heat generated",
+      "url": "https://www.irishtimes.com/business/2026/12/14/cork-firm-raises-nearly-10m-for-technology-to-make-data-centres-more-energy-efficient/",
+      "source": "The Irish Times",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "climate"
+      ],
+      "published_at": "2026-12-14T07:00:00Z",
+      "image_url": "https://www.irishtimes.com/resizer/v2/7DQ2GCBYNNC5FA7FZ2PPWYAWNQ.jpg?auth=84ba0ff0380402be371d0121879695d0c3bfc80fcdf57189ff9c813e2e50d3e7&smart=true&width=1600&height=900"
+    },
+    {
+      "id": "b9d463ad8530",
+      "name": "An Indian-origin man left India with $8 in 1973 and later quit his first US startup while raising two children; he went on to sell his next company for $3.7 billion and donate $20 ",
+      "slug": "an-indian-origin-man-left-india-with-8-in-1973-and-later-quit-his-first-us-startup-while-r",
+      "summary": "An Indian-origin man left India with $8 in 1973 and later quit his first US startup while raising two children; he went on to sell his next company for $3.7 billion and donate $20 million with his wife to MIT",
+      "url": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-man-left-india-with-8-in-1973-and-later-quit-his-first-us-startup-while-raising-two-children-he-went-on-to-sell-his-next-company-for-3-7-billion-and-donate-20-million-with-his-wife-to-mit/articleshow/136696387.cms",
+      "source": "The Times of India",
+      "event_type": "startup",
+      "amount": "$3.7B",
+      "technologies": [],
+      "published_at": "2026-12-14T01:58:52Z",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136696504/136696504.jpg"
+    },
+    {
+      "id": "e222a11a3851",
+      "name": "India's startup lift-off hinges on scaling R&D spending to $100 billion",
+      "slug": "india-s-startup-lift-off-hinges-on-scaling-r-d-spending-to-100-billion",
+      "summary": "At the first edition of Mint Townhall, Peak XV's Rajan Anandan discusses India's innovation potential, the R&amp;D funding gap, the next wave of startup financing and the opportunities in deep tech.",
+      "url": "https://www.livemint.com/companies/start-ups/india-startup-lift-off-hinges-on-scaling-r-d-spending-to-100-billion-11797156759264.html",
+      "source": "Livemint",
+      "event_type": "funding",
+      "amount": "$100B",
+      "technologies": [],
+      "published_at": "2026-12-14T00:30:02Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/Ra1_1797183145105_yAZV_1797183152282_GuVR_a9ec0a8b-ebc6-40cb-95e7-8fac9bc5bd0e_ADPF.jpg"
+    },
+    {
+      "id": "134c3c609307",
+      "name": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+      "slug": "full-transcript-of-face-the-nation-with-margaret-brennan-dec-13-2026",
+      "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, Sen. Tammy Duckworth and Neel Kashkari join Margaret Brennan.",
+      "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-13-2026/",
+      "source": "CBS News",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-13T19:41:45Z",
+      "image_url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/13/3e33f3e9-4923-4456-a4e4-236405c8ad8e/thumbnail/1200x630/31cfb070bfa05057156994ae542958f7/1797190815163.png"
+    },
+    {
+      "id": "e320e83bb3ed",
+      "name": "228 Blog Posts To Learn About Play To Earn",
+      "slug": "228-blog-posts-to-learn-about-play-to-earn",
+      "summary": "Learn everything you need to know about Play To Earn via these 228 free HackerNoon blog posts.",
+      "url": "https://hackernoon.com/228-blog-posts-to-learn-about-play-to-earn",
+      "source": "hackernoon.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-13T15:01:07Z",
+      "image_url": "https://hackernoon.imgix.net/images/github/play-to-earn-803.png"
+    },
+    {
+      "id": "133de6322c72",
+      "name": "Financial Times: OpenAI Cofounder Greg Brockman Seen as Successor to CEO Sam Altman",
+      "slug": "financial-times-openai-cofounder-greg-brockman-seen-as-successor-to-ceo-sam-altman",
+      "summary": "OpenAI cofounder and president, Greg Brockman, has been identified by sources close to the company’s leadership as the most likely replacement for CEO Sam Altman if he departs, according to a Financial Times (FT) [1]. Brockman, who now oversees more than half…",
+      "url": "https://www.naturalnews.com/2026-12-13-greg-brockman-seen-successor-openai-ceo-altman.html",
+      "source": "Naturalnews.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-13T06:00:00Z",
+      "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/openai-leadership-succession-greg-brockman-sam-altman-7900-5d22fd9c-original.jpg"
+    },
+    {
+      "id": "9801d6d6e72d",
+      "name": "Caplena launches voice-first surveys that customers answer by talking, and that analyze themselves.",
+      "slug": "caplena-launches-voice-first-surveys-that-customers-answer-by-talking-and-that-analyze-the",
+      "summary": "Respondents answer short surveys as a conversation, by voice or text, on any device, and every answer is analyzed the moment it arrives",
+      "url": "https://customerthink.com/caplena-launches-voice-first-surveys-that-customers-answer-by-talking-and-that-analyze-themselves/",
+      "source": "Customer Think",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-13T02:38:55Z",
       "image_url": null
     },
     {
@@ -685,386 +1602,6 @@
       "image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136685820/136685820.jpg"
     },
     {
-      "id": "a9d262df77b1",
-      "name": "Report: Anthropic Posted Job Listing for AI Robot Security Researcher",
-      "slug": "report-anthropic-posted-job-listing-for-ai-robot-security-researcher",
-      "summary": "Anthropic advertised a job building and protecting AI-powered robots before pulling the listing once Business Insider asked about it. The post Report: Anthropic Posted Job Listing for AI Robot Security Researcher appeared first on Breitbart.",
-      "url": "https://www.breitbart.com/tech/2026/12/12/report-anthropic-posted-job-listing-for-ai-robot-security-researcher/",
-      "source": "Breitbart News",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai",
-        "cybersecurity"
-      ],
-      "published_at": "2026-12-12T16:57:00Z",
-      "image_url": "https://media.breitbart.com/media/2026/12/Dario-Amodei-wants-to-build-robots-640x335.jpg"
-    },
-    {
-      "id": "6612f9f2415e",
-      "name": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
-      "slug": "show-hn-turbo-cpp-llm-inference-in-c-20-with-hand-written-avx2-kernels",
-      "summary": "Hi HN, I'm a final-year undergrad. I wrote Turbo.cpp to understand CPU inference from the bottom up: a GGUF loader, a tokenizer, the Llama forward pass, and quantized Q4_K/Q6_K dot-product kernels written by hand with AVX2 intrinsics. It uses no third-party l…",
-      "url": "https://github.com/rithvik-708/turbo.cpp",
-      "source": "Github.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-12T16:12:51Z",
-      "image_url": "https://opengraph.githubassets.com/2b7e4680443b56e2d0deb2b4e4459e0dd8844340c6fc29728a8662e4b0d2be9c/rithvik-708/turbo.cpp"
-    },
-    {
-      "id": "f1bb2f99dbdd",
-      "name": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
-      "slug": "solid-state-sulfide-ev-batteries-are-getting-the-last-laugh",
-      "summary": "What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas? The post Solid-State Sulfide EV Batteries Are Getting The Last Laugh appeared first on CleanTechnica.",
-      "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
-      "source": "CleanTechnica",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T15:14:11Z",
-      "image_url": "https://cleantechnica.com/wp-content/uploads/2026/12/adden-ev-batteries.png"
-    },
-    {
-      "id": "4f41e5bf329f",
-      "name": "500 Blog Posts To Learn About Nfts",
-      "slug": "500-blog-posts-to-learn-about-nfts",
-      "summary": "Learn everything you need to know about Nfts via these 500 free HackerNoon blog posts.",
-      "url": "https://hackernoon.com/500-blog-posts-to-learn-about-nfts",
-      "source": "hackernoon.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T15:01:50Z",
-      "image_url": "https://hackernoon.imgix.net/images/github/nfts-561.png"
-    },
-    {
-      "id": "e12a9b0c8234",
-      "name": "trainmesh added to PyPI",
-      "slug": "trainmesh-added-to-pypi",
-      "summary": "Distributed data-parallel PyTorch training across LAN machines",
-      "url": "https://pypi.org/project/trainmesh/",
-      "source": "Pypi.org",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T14:36:28Z",
-      "image_url": null
-    },
-    {
-      "id": "7921cf9e3e13",
-      "name": "Show HN: ADB-agent-kit – Zero-dependency Android MCP server (25ms UI snapshots)",
-      "slug": "show-hn-adb-agent-kit-zero-dependency-android-mcp-server-25ms-ui-snapshots",
-      "summary": "Article URL: https://github.com/kowshik3383/adb-agent-kit Comments URL: https://news.ycombinator.com/item?id=50865794 Points: 1 # Comments: 0",
-      "url": "https://github.com/kowshik3383/adb-agent-kit",
-      "source": "Github.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T14:22:50Z",
-      "image_url": "https://opengraph.githubassets.com/78e991f5fa6bab77c54ecfcad0c9b9484e71f6d144e3aeff821747c8d6ec5b5c/kowshik3383/adb-agent-kit"
-    },
-    {
-      "id": "05353383864a",
-      "name": "Who is Himanshu Rajpurohit? The Nexera.Health founder rejected on Shark Tank India, now on Forbes 30 Under 30",
-      "slug": "who-is-himanshu-rajpurohit-the-nexera-health-founder-rejected-on-shark-tank-india-now-on-f",
-      "summary": "Himanshu Rajpurohit, 21, founder of healthcare startup Nexera.Health, has made Forbes 30 Under 30 2027 after being rejected on Shark Tank India at 19. Founded in 2024, his AI-powered startup has raised $15 million and aims to help businesses reduce healthcare…",
-      "url": "https://www.livemint.com/companies/people/who-is-himanshu-rajpurohit-the-nexera-health-founder-rejected-on-shark-tank-india-now-on-forbes-30-under-30-11797075423611.html",
-      "source": "Livemint",
-      "event_type": "startup",
-      "amount": "$15M",
-      "technologies": [
-        "ai",
-        "health"
-      ],
-      "published_at": "2026-12-12T13:04:32Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/Shark_Tank_India_Season_6_Promo_1797078231710_uG1W_1797078237694_x9Sg_536d7d99-112e-40d3-92f0-cecdc5eb9fd8_KJZE.png"
-    },
-    {
-      "id": "614059cac87f",
-      "name": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "slug": "amazon-s-fauna-wants-to-build-robots-for-everyone-its-humanoids-still-have-a-way-to-go",
-      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "source": "CNBC",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T13:00:01Z",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1200&h=675"
-    },
-    {
-      "id": "9e550ff176c2",
-      "name": "‘The easy money is gone’: Two AI app builders shut down in two weeks as labs sell coding tools",
-      "slug": "the-easy-money-is-gone-two-ai-app-builders-shut-down-in-two-weeks-as-labs-sell-coding-tool",
-      "summary": "Anything and Rocket.new both sold vibe coding. Now OpenAI and Anthropic sell coding agents for $100 to $200 a month, and one investor says thin wrappers go first.",
-      "url": "https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/",
-      "source": "Fortune",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-12T12:59:00Z",
-      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2236082798.jpg"
-    },
-    {
-      "id": "53cbcc4edaad",
-      "name": "Larry Summers called it the single most misdirected bit of philanthropy in this decade",
-      "slug": "larry-summers-called-it-the-single-most-misdirected-bit-of-philanthropy-in-this-decade",
-      "summary": "In 2013, Alex Tabarrok notes, Larry Summers called the Thiel Fellowship “the single most misdirected bit of philanthropy in this decade”: Thirteen years on, let’s mark to market. I gathered the records of 316 Thiel Fellows from 2011 through 2026. More than 20…",
-      "url": "https://www.isegoria.net/2026/12/larry-summers-called-it-the-single-most-misdirected-bit-of-philanthropy-in-this-decade/",
-      "source": "Isegoria.net",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T12:45:21Z",
-      "image_url": null
-    },
-    {
-      "id": "8bc99db9786e",
-      "name": "Robotic pitstop cleans out busy driverless taxis between rides",
-      "slug": "robotic-pitstop-cleans-out-busy-driverless-taxis-between-rides",
-      "summary": "Robotaxis need more than just the tech for safe autonomous driving. As the number of them on the road increases, so too does the need to maintain them on the daily. That's where a Redwood City-based startup believes it's found a productivity bottleneck – and …",
-      "url": "https://newatlas.com/transport/robotic-pitstop-cleans-robotaxis-aseon-labs-pods/",
-      "source": "New Atlas",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T12:03:00Z",
-      "image_url": "https://assets.newatlas.com/dims4/default/8e28c64/2147483647/strip/true/crop/1200x630+0+85/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F96%2F3c%2F86c9174142d6bb1fc8c92991b05a%2Faseon-labs-pods-are-designed-to-inspect-clean-and-charge-robotaxis-all-in-a-single-box.jpg&na.image_optimisation=0"
-    },
-    {
-      "id": "6d32b93d124f",
-      "name": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
-      "slug": "the-fed-is-raising-rates-as-america-loses-jobs-trapping-bitcoin-in-a-different-kind-of-bea",
-      "summary": "Slowing American hiring usually gives financial markets a cushion: once job growth stalls, the Federal Reserve typically trims interest rates to keep the economy moving. But in December 2026, that playbook broke down, trapping Bitcoin between fading payrolls …",
-      "url": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/",
-      "source": "CryptoSlate",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T11:30:40Z",
-      "image_url": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-fed-rate-squeeze-960x720.webp"
-    },
-    {
-      "id": "188918fd6e47",
-      "name": "What the Old Internet Was and Why It Was Better",
-      "slug": "what-the-old-internet-was-and-why-it-was-better",
-      "summary": "People lament the loss of the old internet. And when you l ook at it objectively, it really was better.",
-      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
-      "source": "Plainmeaning.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T11:29:24Z",
-      "image_url": "https://www.plainmeaning.com/og/what-the-old-internet-was-and-why-it-was-better-og.jpg"
-    },
-    {
-      "id": "1c77b4ee6db8",
-      "name": "swarmauri_storage_floo 0.11.0",
-      "slug": "swarmauri-storage-floo-0-11-0",
-      "summary": "Floo managed file storage adapter for SwarmauriSDK",
-      "url": "https://pypi.org/project/swarmauri_storage_floo/",
-      "source": "Pypi.org",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T09:58:53Z",
-      "image_url": null
-    },
-    {
-      "id": "2c9985b61d81",
-      "name": "skillabl8 added to PyPI",
-      "slug": "skillabl8-added-to-pypi",
-      "summary": "Run paired trials to find out which agent skills still help after a model upgrade.",
-      "url": "https://pypi.org/project/skillabl8/",
-      "source": "Pypi.org",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T09:36:17Z",
-      "image_url": null
-    },
-    {
-      "id": "da0981883260",
-      "name": "Show HN: NameoKV – a multi-core Redis-compatible server in Rust (BSD-3)",
-      "slug": "show-hn-nameokv-a-multi-core-redis-compatible-server-in-rust-bsd-3",
-      "summary": "Article URL: https://github.com/NameOcean/nameokv Comments URL: https://news.ycombinator.com/item?id=50864065 Points: 1 # Comments: 0",
-      "url": "https://github.com/NameOcean/nameokv",
-      "source": "Github.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T09:25:17Z",
-      "image_url": "https://opengraph.githubassets.com/27d7393cb95a539888bc767638075ec2eab2281ff5b3630168e5813017cc3e78/NameOcean/nameokv"
-    },
-    {
-      "id": "d33b0c89e079",
-      "name": "“India is just scratching the surface” in AI, needs to step up infrastructure, compute: Jeet Adani - The Tribune",
-      "slug": "india-is-just-scratching-the-surface-in-ai-needs-to-step-up-infrastructure-compute-jeet-ad",
-      "summary": "India has significant scope to expand its AI infrastructure; it is “just scratching the surface” in this sector, said Jeet Adani, Director of Adani Airport Holdings, at IIT Bombay's E-Summit 2026.",
-      "url": "https://www.tribuneindia.com/news/business/india-is-just-scratching-the-surface-in-ai-needs-to-step-up-infrastructure-compute-jeet-adani/",
-      "source": "The Tribune India",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai",
-        "cloud"
-      ],
-      "published_at": "2026-12-12T08:34:14Z",
-      "image_url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTNmMzhmYzMwLWY2MDMtMTFmMS1iZjgyLTViMTFiMDUyNWMyNy5qcGc="
-    },
-    {
-      "id": "c1066c709a4b",
-      "name": "Mercor has reportedly lost Google, one of its largest customers, and the 'reason' is China; billionaire CEO says 'not us'",
-      "slug": "mercor-has-reportedly-lost-google-one-of-its-largest-customers-and-the-reason-is-china-bil",
-      "summary": "Google suspended work with Mercor after allegations connected the data-labeling startup to Chinese AI firms. Mercor said it is exiting China amid a review of national security and customer trust. CEO Brendan Foody denied reselling client data and said Mercor …",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/mercor-has-reportedly-lost-google-one-of-its-largest-customers-and-the-reason-is-china-billionaire-ceo-says-not-us/articleshow/136675558.cms",
-      "source": "The Times of India",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai",
-        "cybersecurity"
-      ],
-      "published_at": "2026-12-12T08:08:19Z",
-      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136675826/136675826.jpg"
-    },
-    {
-      "id": "262986f1633f",
-      "name": "OpenAI sets up 1st mainland China subsidiary amid consumer electronics push",
-      "slug": "openai-sets-up-1st-mainland-china-subsidiary-amid-consumer-electronics-push",
-      "summary": "It ​has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device ​and approached Goertek, another Chinese supplier to Apple, for components",
-      "url": "https://www.business-standard.com/technology/tech-news/openai-sets-up-1st-mainland-china-subsidiary-amid-consumer-electronics-push-126121200303_1.html",
-      "source": "Business Standard",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-12T06:28:22Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/16/full/1789540675-4079.JPG"
-    },
-    {
-      "id": "1f4c1a638c22",
-      "name": "Europe is betting on homegrown energy startups to power its AI ambitions",
-      "slug": "europe-is-betting-on-homegrown-energy-startups-to-power-its-ai-ambitions",
-      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
-      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-      "source": "CNBC",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai",
-        "climate"
-      ],
-      "published_at": "2026-12-12T06:00:01Z",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108357039-1788272666366-gettyimages-176969259-JAPAN_SOFTBANK_SOLAR.jpeg?v=1796834740&w=1200&h=675"
-    },
-    {
-      "id": "5e8d2832f063",
-      "name": "DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO",
-      "slug": "deepseek-reportedly-aiming-for-bigger-valuation-amid-planned-shanghai-ipo",
-      "summary": "Chinese artificial intelligence (AI) startup DeepSeek is reportedly targeting a valuation of approximately $250 billion for a planned initial public offering (IPO) in Shanghai, aiming to file listing documents by early February 2027, according to Reuters, whi…",
-      "url": "https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html",
-      "source": "Naturalnews.com",
-      "event_type": "ipo",
-      "amount": "$250B",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-12T06:00:00Z",
-      "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/DeepSeek-AI-Logo-Screen.jpg"
-    },
-    {
-      "id": "dced2cde360c",
-      "name": "OpenAI sets up first mainland China subsidiary",
-      "slug": "openai-sets-up-first-mainland-china-subsidiary",
-      "summary": "It has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with th…",
-      "url": "https://m.economictimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms",
-      "source": "Economictimes.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-12T04:53:44Z",
-      "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1657435,resizemode-75,msid-136672709/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary.jpg"
-    },
-    {
-      "id": "2c9dd9484a52",
-      "name": "OpenAI will not reveal hardware device in 2026 as planned: Fortune",
-      "slug": "openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune",
-      "summary": "OpenAI will not reveal what its consumer hardware device is until 2027, rather than provide a first look in 2026 as initially planned, Fortune reported on Friday. OpenAI did not immediately respond to a Reuters request for comment.",
-      "url": "https://m.economictimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
-      "source": "Economictimes.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-12T02:33:14Z",
-      "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-5468055,resizemode-75,msid-136671020/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune.jpg"
-    },
-    {
-      "id": "b011ac7c44f4",
-      "name": "China Wants To Challenge DRAM With Revolutionary 2D Memory Chips That Could Consume 99% Less Energy When Writing Data",
-      "slug": "china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-les",
-      "summary": "As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting on a fundamentally different approach to memory technology that could eventually challenge both conventional DRAM and NAND flash storage. …",
-      "url": "https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/",
-      "source": "Wccftech",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "climate"
-      ],
-      "published_at": "2026-12-11T21:34:02Z",
-      "image_url": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-1.jpg"
-    },
-    {
-      "id": "9ba7eed22a21",
-      "name": "Beyond Product-Market Fit: Marketing Escape Velocity, Company Building, and the Grand Solara Vision",
-      "slug": "beyond-product-market-fit-marketing-escape-velocity-company-building-and-the-grand-solara-",
-      "summary": "Beyond Product-Market Fit: Marketing Escape Velocity, Company Building, and the Grand Solara Visionblogspot.com",
-      "url": "https://technbiz.blogspot.com/2026/12/beyond-product-market-fit-marketing.html",
-      "source": "Blogspot.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-11T21:21:17Z",
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMIzD3B_OtgmtE3Cfag_A9Fysdx0pg1UZqdO1WQPYhFQlPmWBWnqwpeK03oYaq6QFKpYeWIQl-6DmgMM2UZLmAEbCDsAN_xy4yBtJYrsxnif-eHAcae0wFH_Pj7EaYCn6l3BwRjmN9JhOjnMYDBhQsDajKV2v0bnZtmzsGAj3Mi72b2fgiG-CrSA/w1200-h630-p-k-no-nu/Beyond%20Product-Market%20Fit_%20The%20Solara%20Vision.png"
-    },
-    {
-      "id": "4d1913e6897d",
-      "name": "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft",
-      "slug": "data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft",
-      "summary": "Karman Industries Inc., a startup harnessing supercritical carbon dioxide for data center cooling, today announced that it has raised $320 million in funding. Interlagos and Riot Ventures led the Series B round. They were joined by Google LLC, Microsoft Corp.…",
-      "url": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/",
-      "source": "SiliconANGLE News",
-      "event_type": "funding",
-      "amount": "$320M",
-      "technologies": [],
-      "published_at": "2026-12-11T21:13:27Z",
-      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Karman.png"
-    },
-    {
-      "id": "8557cdd9909b",
-      "name": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
-      "slug": "why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-tha",
-      "summary": "When personal computers became a de facto part of people’s work lives, the metaphors of adoption were all about modern workaday experiences. You have a “desktop,” you do your work in an “office” and you check a “mail inbox.” But the agentic future, with its e…",
-      "url": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
-      "source": "AdExchanger",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-11T19:06:10Z",
-      "image_url": "https://www.adexchanger.com/wp-content/uploads/2025/04/real-time-optimization-detail.jpg"
-    },
-    {
       "id": "aa556205c740",
       "name": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
       "slug": "the-week-s-10-biggest-funding-rounds-ai-space-and-defense-tech-lead-the-lineup",
@@ -1077,32 +1614,6 @@
         "ai"
       ],
       "published_at": "2026-12-11T18:58:13.000Z"
-    },
-    {
-      "id": "2af565c7fe78",
-      "name": "Before the Palantir Party, Pioneer Works’s Dustin Yellin Spent a Decade Courting Silicon Valley",
-      "slug": "before-the-palantir-party-pioneer-works-s-dustin-yellin-spent-a-decade-courting-silicon-va",
-      "summary": "Yellin's bizarre recent interviews, and the Palantir blowback, have pushed the artist and Pioneer Works into the spotlight in a way unusual for both.",
-      "url": "https://www.artnews.com/art-news/news/palantir-party-pioneer-workss-dustin-yellin-silicon-valley-1234810385/",
-      "source": "ARTnews",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-11T15:52:06Z",
-      "image_url": "https://www.artnews.com/wp-content/uploads/2026/12/yellin-brin_43a3fb.jpg"
-    },
-    {
-      "id": "1fed23ee3f33",
-      "name": "Why Big Ski is turning its M&A focus away from buying resorts",
-      "slug": "why-big-ski-is-turning-its-m-a-focus-away-from-buying-resorts",
-      "summary": "An inside look at ski resort dealmaking, with Alterra Mountain Co. CEO Kelly Vohs.",
-      "url": "https://fortune.com/2026/12/11/big-ski-mergers-acquisitions-away-from-resorts-kelly-vohs-alterra-mountain-interview/",
-      "source": "Fortune",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-11T13:27:50Z",
-      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/kelly_vohs_headshot_final_1024-e1796995285867.jpg"
     },
     {
       "id": "39c671de8929",
@@ -1130,36 +1641,6 @@
       "amount": "$24.5M",
       "technologies": [],
       "published_at": "2026-12-11T06:13:00.000Z"
-    },
-    {
-      "id": "18f435d5439a",
-      "name": "Sullivan & Cromwell Discusses Corporate Espionage Incidents",
-      "slug": "sullivan-cromwell-discusses-corporate-espionage-incidents",
-      "summary": "Recent incidents involving suspected corporate espionage at artificial intelligence (“AI”) companies—including the resignation and subsequent reinstatement of NVIDIA CEO Jensen Huang for his extramarital affair with a Chinese national, and the arrest of a Sau…",
-      "url": "https://clsbluesky.law.columbia.edu/2026/12/11/sullivan-cromwell-discusses-corporate-espionage-incidents/",
-      "source": "Columbia.edu",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-11T05:01:04Z",
-      "image_url": "https://s0.wp.com/i/blank.jpg"
-    },
-    {
-      "id": "ae18b6114a87",
-      "name": "Sam Altman’s terrible year: beaten by AI rival, struggling with funding and a hit piece movie",
-      "slug": "sam-altman-s-terrible-year-beaten-by-ai-rival-struggling-with-funding-and-a-hit-piece-movi",
-      "summary": "\"They have a lot of users, but they don't make a lot of money,\" Domingos said of OpenAI.",
-      "url": "https://nypost.com/2026/12/10/tech/sam-altmans-terrible-year-beaten-by-ai-rival-struggling-with-funding-and-a-hit-piece-movie/",
-      "source": "New York Post",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-11T00:47:39Z",
-      "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-c6fyy8e5l-1796949788879.jpg?quality=75&strip=all&1796931856&w=1200"
     },
     {
       "id": "74100a0538bb",
@@ -1201,34 +1682,6 @@
       "published_at": "2026-12-10T21:09:57.000Z"
     },
     {
-      "id": "4628459f6e6c",
-      "name": "The AI Industry Adopted an AIPAC Strategy to Court Democrats in the Midterms",
-      "slug": "the-ai-industry-adopted-an-aipac-strategy-to-court-democrats-in-the-midterms",
-      "summary": "An AI super PAC quietly poured $700,000 into super PACs aligned with Democratic caucuses just before the election.",
-      "url": "https://www.levernews.com/ai-industry-aipac-playbook-democrats/",
-      "source": "Levernews.com",
-      "event_type": "startup",
-      "amount": "$700,000",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-10T20:06:02Z",
-      "image_url": "https://truthout.org/app/uploads/2026/12/GettyImages-2305723023-2400x1350.jpg"
-    },
-    {
-      "id": "5ceb0a075ca4",
-      "name": "Your Business Could Be Growing and Still Running Out of Cash. Here’s What Founders Need to Know About Working Capital.",
-      "slug": "your-business-could-be-growing-and-still-running-out-of-cash-here-s-what-founders-need-to-",
-      "summary": "Running out of working capital is the main reason promising founder-owned companies fail to scale. Here’s what I’ve learned about forecasting cash, managing risk and funding growth.",
-      "url": "https://www.entrepreneur.com/building-a-business/your-business-could-be-growing-and-still-running-out-of-cash-heres-what-founders-need-to-know-about-working-capital",
-      "source": "Entrepreneur",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-10T19:00:00Z",
-      "image_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/business-growth-running-out-of-cash-1226-g-2295951515.jpg?resize=1200,675"
-    },
-    {
       "id": "12351af2fcf1",
       "name": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
       "slug": "defense-tech-startup-funding-triples-in-2026-surging-past-last-year-s-record-level",
@@ -1257,19 +1710,6 @@
       "published_at": "2026-12-10T16:39:55.000Z"
     },
     {
-      "id": "589e2d74dd1e",
-      "name": "Mount Maunganui hero Lisa Maclennan leads Herald’s 2026 list of top Kiwis",
-      "slug": "mount-maunganui-hero-lisa-maclennan-leads-herald-s-2026-list-of-top-kiwis",
-      "summary": "Travis Maclennan says it brings some comfort to see Lisa recognised after Mount landslide.",
-      "url": "https://www.nzherald.co.nz/nz/mount-maunganui-hero-lisa-maclennan-leads-heralds-2026-list-of-top-kiwis/JR4N4MAM3JAXZIKI6MYKWF2KXQ/",
-      "source": "New Zealand Herald",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-10T16:00:00Z",
-      "image_url": "https://www.nzherald.co.nz/resizer/v2/E5BMA6DAXBAW3AUMYI53S3IMT4.jpg?auth=ed878fdc3d615d44b4b9fd3c993792c4b78a462f66ad093b021f797e2f13abd3"
-    },
-    {
       "id": "7b82ed650277",
       "name": "Sunflower’s AI email app is designed to make your inbox a calmer place",
       "slug": "sunflower-s-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
@@ -1282,22 +1722,6 @@
         "ai"
       ],
       "published_at": "2026-12-10T15:20:13.000Z"
-    },
-    {
-      "id": "c08bf5f406a4",
-      "name": "Beebop Raises $20M Led by Left Lane Capital to Speed Up Grid Connections and Lower ...",
-      "slug": "beebop-raises-20m-led-by-left-lane-capital-to-speed-up-grid-connections-and-lower",
-      "summary": "New York (ots) - Beebop, the orchestration infrastructure for distributed energy, has raised $20 million in Series A funding led by Left Lane Capital, Acclimate Ventures and...",
-      "url": "https://www.presseportal.de/en/pm/184122/6407184",
-      "source": "Presseportal.de",
-      "event_type": "funding",
-      "amount": "$20M",
-      "technologies": [
-        "climate",
-        "cloud"
-      ],
-      "published_at": "2026-12-10T13:10:25Z",
-      "image_url": "https://cache.pressmailing.net/thumbnail/big/63a4b4ab-3eb2-46ef-a9a7-ec73e5dec5cb/logo"
     },
     {
       "id": "b975fa156f31",
@@ -1350,103 +1774,6 @@
       "amount": null,
       "technologies": [],
       "published_at": "2026-12-10T12:00:04.000Z"
-    },
-    {
-      "id": "a0644a32e7c9",
-      "name": "A political showdown brews over swelling trillion-dollar defense budget",
-      "slug": "a-political-showdown-brews-over-swelling-trillion-dollar-defense-budget",
-      "summary": "As the defense budget comes down to the wire again, defense officials, private investors, and startups worry about the lasting effects of fickle funding.",
-      "url": "https://www.defenseone.com/business/2026/12/political-showdown-brews-over-swelling-trillion-dollar-defense-budget/417696/",
-      "source": "Defense One",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-10T12:00:00Z",
-      "image_url": "https://cdn.defenseone.com/media/img/cd/2026/12/10/GettyImages_2308333095/route-fifty-lead-image.jpg?1796883067"
-    },
-    {
-      "id": "62db1ee8965b",
-      "name": "Exclusive: Tacit Labs lands $48 million Series A, led by a16z and Sequoia",
-      "slug": "exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia",
-      "summary": "Meet the Sequoia-backed startup working to make AI models better at the hardest steps of drug development.",
-      "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
-      "source": "Fortune",
-      "event_type": "funding",
-      "amount": "$48M",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-10T11:23:26Z",
-      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/TACIT-LABS.jpg"
-    },
-    {
-      "id": "e3ad26b34288",
-      "name": "India powers global medical AI innovation, but foreign firms reap IP gains",
-      "slug": "india-powers-global-medical-ai-innovation-but-foreign-firms-reap-ip-gains",
-      "summary": "India ranks 18th globally in medical AI patenting; TCS leads domestic patent applicants",
-      "url": "https://www.business-standard.com/industry/news/india-medical-ai-innovation-patents-intellectual-property-ownership-gap-epo-study-126121000715_1.html",
-      "source": "Business Standard",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-10T09:51:17Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/25/full/1795628376-7438.jpg"
-    },
-    {
-      "id": "a9a210b9c432",
-      "name": "I'm funding my open source CMS with $300K",
-      "slug": "i-m-funding-my-open-source-cms-with-300k",
-      "summary": "$300K from me plus friends and family including my mother who does not understand it but happy to support the cause.",
-      "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
-      "source": "Hatamoto.dev",
-      "event_type": "funding",
-      "amount": "$300K",
-      "technologies": [],
-      "published_at": "2026-12-10T09:45:07Z",
-      "image_url": "https://hatamoto.dev/theme/assets/img/hatamoto-og-1200x630.png"
-    },
-    {
-      "id": "e505e1763fd5",
-      "name": "Indonesia calls for inclusive AI development cooperation in ASEAN",
-      "slug": "indonesia-calls-for-inclusive-ai-development-cooperation-in-asean",
-      "summary": "Indonesia's Deputy Minister of Communication and Digital Affairs Nezar Patria called for inclusive artificial intelligence (AI) development cooperation in ...",
-      "url": "https://en.antaranews.com/news/449135/indonesia-calls-for-inclusive-ai-development-cooperation-in-asean",
-      "source": "Antaranews.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-10T09:08:44Z",
-      "image_url": "https://cdn.antaranews.com/cache/1200x800/2026/12/10/InShot_20261210_122651675.jpg"
-    },
-    {
-      "id": "504c768ab93d",
-      "name": "Jeff Bussgang and his wife have four Harvard degrees, yet they discouraged their kids from applying: ‘Our thesis was it was a ‘lose-lose’ for them’",
-      "slug": "jeff-bussgang-and-his-wife-have-four-harvard-degrees-yet-they-discouraged-their-kids-from-",
-      "summary": "Jeff Bussgang and his wife decided not to encourage their children to apply to Harvard University. They believed that gaining admission would carry unique challenges for their children, including concerns about merit. Bussgang noted that their family name cou…",
-      "url": "https://timesofindia.indiatimes.com/life-style/parenting/moments/jeff-bussgang-and-his-wife-have-four-harvard-degrees-yet-they-discouraged-their-kids-from-applying-our-thesis-was-it-was-a-lose-lose-for-them/articleshow/136588211.cms",
-      "source": "The Times of India",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-10T08:56:19Z",
-      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136588488/136588488.jpg"
-    },
-    {
-      "id": "a6839ee65b8b",
-      "name": "Vibe coding startup Hercules raises $41M in funding",
-      "slug": "vibe-coding-startup-hercules-raises-41m-in-funding",
-      "summary": "Hercules, a startup with a vibe coding platform for businesses, today announced that it has raised $41 million in funding. General Catalyst led the Series A round. It was joined by several venture capital firms along with employees of Google LLC, Anthropic P…",
-      "url": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
-      "source": "SiliconANGLE News",
-      "event_type": "funding",
-      "amount": "$41M",
-      "technologies": [],
-      "published_at": "2026-12-10T01:29:24Z",
-      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Hercules.png"
     },
     {
       "id": "bb1b17868439",
@@ -1515,34 +1842,6 @@
       "published_at": "2026-12-09T15:25:26.000Z"
     },
     {
-      "id": "de63be547e0e",
-      "name": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
-      "slug": "along-with-frontier-labs-these-are-the-other-leading-startup-sectors-where-funding-more-th",
-      "summary": "Foundational AI, robotics and aerospace were standout industries for venture investment in 2026, with funding to those sectors more than doubling and in the case of the first example, more than tripling, Crunchbase data shows.",
-      "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
-      "source": "Crunchbase News",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-09T12:00:53.000Z"
-    },
-    {
-      "id": "cd5509f09276",
-      "name": "When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&#038;A?",
-      "slug": "when-ai-changes-the-investment-thesis-should-vcs-build-partner-or-pursue-m-038-a",
-      "summary": "A company can be worth backing even when the next chapter looks different from the one in the original investment memo. One of the best things a venture partner can do now is help founders see options they couldn’t see from inside the business.",
-      "url": "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/",
-      "source": "Crunchbase News",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-09T12:00:47.000Z"
-    },
-    {
       "id": "b6e8cd27a185",
       "name": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
       "slug": "robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
@@ -1582,20 +1881,6 @@
         "fintech"
       ],
       "published_at": "2026-12-08T16:41:00.000Z"
-    },
-    {
-      "id": "7e62cbeb0b3d",
-      "name": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
-      "slug": "exclusive-ex-meta-engineers-raise-6-5m-to-help-ai-keep-up-with-changes-at-work",
-      "summary": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively. The startup is making its public debut with software designed t",
-      "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
-      "source": "Crunchbase News",
-      "event_type": "funding",
-      "amount": "$6.5M",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-08T15:00:32.000Z"
     },
     {
       "id": "4e634e7393e9",
@@ -1638,30 +1923,6 @@
         "ai"
       ],
       "published_at": "2026-12-06T16:32:36.000Z"
-    },
-    {
-      "id": "b201da239de8",
-      "name": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "slug": "india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
-      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "source": "TechCrunch Startups",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-04T20:51:06.000Z"
-    },
-    {
-      "id": "bc0314e1230a",
-      "name": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
-      "slug": "a-former-textile-factory-in-lithuania-aims-to-become-europe-8217-s-largest-tech-campus",
-      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "source": "TechCrunch Startups",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-04T08:50:43.000Z"
     },
     {
       "id": "ea81caba9b85",
@@ -1905,20 +2166,6 @@
       "amount": "$59M",
       "technologies": [],
       "published_at": "2025-07-22T12:08:09.000Z"
-    },
-    {
-      "id": "42ae26dce235",
-      "name": "Three things veteran planetary health investors look for in a startup",
-      "slug": "three-things-veteran-planetary-health-investors-look-for-in-a-startup",
-      "summary": "RA Capital Planetary Health closed a $120 million fund. Here's the rubric two investors use to determine where to place their fund's money.",
-      "url": "https://techcrunch.com/2025/07/22/three-things-veteran-planetary-health-investors-look-for-in-a-startup/",
-      "source": "TechCrunch Fundraising",
-      "event_type": "startup",
-      "amount": "$120M",
-      "technologies": [
-        "health"
-      ],
-      "published_at": "2025-07-22T12:00:00.000Z"
     }
   ]
 }
