@@ -1,17 +1,43 @@
 {
-  "generated_at": "2026-12-23T13:06:43.964Z",
-  "total": 95,
+  "generated_at": "2026-12-25T13:03:33.956Z",
+  "total": 96,
   "sources": {
     "rss": 50,
     "newsapi": 49
   },
   "counts": {
-    "funding": 44,
+    "funding": 42,
     "acquisition": 1,
     "ipo": 5,
-    "startup": 45
+    "startup": 48
   },
   "funding": [
+    {
+      "id": "dcadce4d6208",
+      "name": "India's startup funding market saw fewer deals but bigger bets in 2026",
+      "slug": "india-s-startup-funding-market-saw-fewer-deals-but-bigger-bets-in-2026",
+      "summary": "Indian startups raised $12.3 billion in 2026, nearly matching last year's total, but the number of funding rounds fell 39% as investors favoured companies with stronger business fundamentals.",
+      "url": "https://www.business-standard.com/companies/start-ups/india-s-startup-funding-market-saw-fewer-deals-but-bigger-bets-in-2026-126122300902_1.html",
+      "source": "Business Standard",
+      "event_type": "funding",
+      "amount": "$12.3B",
+      "technologies": [],
+      "published_at": "2026-12-23T18:26:39Z",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/23/full/1798050325-1713.jpg"
+    },
+    {
+      "id": "bb666f067d7b",
+      "name": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+      "slug": "italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics",
+      "summary": "BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised €6.7 million, around $7.2 million, in a Series A round to expand into robotics and develop its next generation of prosthetics. Bac…",
+      "url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": "$7.2M",
+      "technologies": [],
+      "published_at": "2026-12-23T17:15:04Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/05_AH02_Tablet.jpg"
+    },
     {
       "id": "97ebf56e2371",
       "name": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
@@ -27,17 +53,62 @@
       "published_at": "2026-12-23T12:00:37.000Z"
     },
     {
-      "id": "5411a1097733",
-      "name": "PLI schemes generate ₹15.89 lakh crore in exports, create 15.11 lakh jobs",
-      "slug": "pli-schemes-generate-15-89-lakh-crore-in-exports-create-15-11-lakh-jobs",
-      "summary": "The government’s manufacturing push is gaining momentum, with industrial parks, investment incentives and startup funding expanding the country’s industrial ecosystem",
-      "url": "https://www.thehindubusinessline.com/economy/pli-schemes-generate-1589-lakh-crore-in-exports-create-1511-lakh-jobs/article71844522.ece",
-      "source": "BusinessLine",
+      "id": "dcbae279b185",
+      "name": "Just 10 investors account for 39% of AI mentions in Indian startup funding",
+      "slug": "just-10-investors-account-for-39-of-ai-mentions-in-indian-startup-funding",
+      "summary": "Blume Ventures, Peak XV Partners and Accel India appeared most often, while 55 of the 299 investors tracked did not appear in a single fundraising-related response, a study found",
+      "url": "https://www.business-standard.com/industry/news/ai-investor-discovery-indian-startups-venture-capital-visibility-report-2026-126122300718_1.html",
+      "source": "Business Standard",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T10:11:58Z",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/18/full/1792347411-3594.jpg"
+    },
+    {
+      "id": "35fb554a2418",
+      "name": "At 27, Adarsh Kulkarni built an AI manufacturing startup that combines robots with human workers; Foundry Robotics raised $19 million in its first year and secured major defence an",
+      "slug": "at-27-adarsh-kulkarni-built-an-ai-manufacturing-startup-that-combines-robots-with-human-wo",
+      "summary": "Foundry Robotics raised $19 million and announced a $100 million Series A in November 2026. Its autonomous factories combine robots, human workers, and AI models trained on production data. The funding will expand Emeryville, deploy manufacturing models, and …",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/at-27-adarsh-kulkarni-built-an-ai-manufacturing-startup-that-combines-robots-with-human-workers-foundry-robotics-raised-19-million-in-its-first-year-and-secured-major-defence-and-industrial-contracts/articleshow/136972498.cms",
+      "source": "The Times of India",
+      "event_type": "funding",
+      "amount": "$19M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T06:47:09Z",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136972707/136972707.jpg"
+    },
+    {
+      "id": "f0b24bd86f11",
+      "name": "Saudi AI Funding Sets a Record, but Most Deals Are Still at Seed Stage or Earlier",
+      "slug": "saudi-ai-funding-sets-a-record-but-most-deals-are-still-at-seed-stage-or-earlier",
+      "summary": "Saudi AI startups drew record funding in 2025, but later-stage deals remain less common. Saudi AI startups brought in record venture funding across 70 deals in 2025. Over a longer stretch, about 84% of deals were at the pre-seed or seed stage.",
+      "url": "https://me.pcmag.com/en/ai/38897/saudi-ai-funding-sets-a-record-but-most-deals-are-still-at-seed-stage-or-earlier",
+      "source": "PCMag.com",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T06:18:20Z",
+      "image_url": "https://sm.pcmag.com/pcmag_me/photo/default/saudi-ai-startups-record-232-million-2025_knru.jpg"
+    },
+    {
+      "id": "fd95cd011ef2",
+      "name": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "slug": "silicon-valley-s-most-well-connected-chip-ceo-is-expanding-his-empire",
+      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+      "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "source": "Wired",
       "event_type": "funding",
       "amount": null,
       "technologies": [],
-      "published_at": "2026-12-22T11:10:22Z",
-      "image_url": "https://bl-i.thgim.com/public/todays-paper/tp-news/6i7xts/article71824607.ece/alternates/LANDSCAPE_1200/Auto-componentsG6TGUL4SE.4.jpg.jpg"
+      "published_at": "2026-12-22T17:27:10Z",
+      "image_url": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/16:9/w_2400,h_1350,c_limit/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg"
     },
     {
       "id": "9154f461a06e",
@@ -54,19 +125,6 @@
       ],
       "published_at": "2026-12-22T10:23:43Z",
       "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/full/1797934945-3325.jpeg"
-    },
-    {
-      "id": "f1f15cf4257e",
-      "name": "Vying for open chiplet ground: MediaTek, Egis back US chiplet startup TYLsemi",
-      "slug": "vying-for-open-chiplet-ground-mediatek-egis-back-us-chiplet-startup-tylsemi",
-      "summary": "US chiplet startup TYLsemi recently announced an investment from MediaTek. The amount and terms were not disclosed. This is not the first time a Taiwanese chip designer has backed the company. Egis Technology took part in TYLsemi's first funding round in July…",
-      "url": "https://www.digitimes.com/news/a20261222PD230/mediatek-startup-technology-investment-2026.html",
-      "source": "Digitimes",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T06:53:15Z",
-      "image_url": "https://www.digitimes.com/newsshow/20261222PD230_files/2_2b.jpg"
     },
     {
       "id": "a3b9d1defaf8",
@@ -98,19 +156,6 @@
       "image_url": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Deeptech_istock_1797872748902_MO25_1797872754640_yICO_26d666fe-f568-4979-b5d8-24fa44c8396a_buWZ.jpg"
     },
     {
-      "id": "3a9c3300389d",
-      "name": "Traya raises ₹500 crore from Verlinvest at ₹3,200 crore valuation",
-      "slug": "traya-raises-500-crore-from-verlinvest-at-3-200-crore-valuation",
-      "summary": "The investment is structured as 30% primary capital infusion and the remaining a secondary purchase of shares.",
-      "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html",
-      "source": "Livemint",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T04:10:55Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Traya_1797913265812_SvZi_1797913276183_Cssd_04294e84-1f9b-4f22-b793-5c9f1b90da10_wQtr.jpg"
-    },
-    {
       "id": "27733f3434f5",
       "name": "IndiGo Ventures makes undisclosed investment in NuPlay AI, to develop AI-led solutions for customer service",
       "slug": "indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-",
@@ -139,79 +184,6 @@
       ],
       "published_at": "2026-12-21T16:58:30Z",
       "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-803523,resizemode-75,msid-136929159/tech/funding/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai.jpg"
-    },
-    {
-      "id": "492e6bb7beb9",
-      "name": "IndiGo's VC arm invests in NuPlay AI to deploy AI across airline operations",
-      "slug": "indigo-s-vc-arm-invests-in-nuplay-ai-to-deploy-ai-across-airline-operations",
-      "summary": "The investment builds on an existing collaboration between the two companies, which have been jointly developing AI-based solutions for hiring, onboarding and workforce engagement at IndiGo",
-      "url": "https://www.business-standard.com/industry/aviation/indigo-ventures-invests-nuplay-ai-deploy-artificial-intelligence-across-airline-operations-126122100437_1.html",
-      "source": "Business Standard",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-21T08:31:45Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-02/03/full/1770098985-7072.jpg"
-    },
-    {
-      "id": "abb1cab576e1",
-      "name": "IndiGo Ventures invests in enterprise agentic AI company NuPlay AI",
-      "slug": "indigo-ventures-invests-in-enterprise-agentic-ai-company-nuplay-ai",
-      "summary": "The investment builds on an active collaboration between the two companies, which have been jointly developing AI-led solutions for hiring, onboarding, and workforce engagement at IndiGo",
-      "url": "https://www.business-standard.com/companies/news/indigo-ventures-invests-in-enterprise-agentic-ai-company-nuplay-ai-126122100354_1.html",
-      "source": "Business Standard",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-21T08:07:58Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-05/22/full/1747896525-3587.JPG"
-    },
-    {
-      "id": "71777d5123b5",
-      "name": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI",
-      "slug": "indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai",
-      "summary": "The investment builds on an active collaboration between the two companies, which have been jointly developing AI-led solutions for hiring, onboarding, and workforce engagement at IndiGo",
-      "url": "https://www.thehindubusinessline.com/companies/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai/article71840376.ece",
-      "source": "BusinessLine",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-21T07:54:14Z",
-      "image_url": "https://bl-i.thgim.com/public/incoming/iedji0/article71840396.ece/alternates/LANDSCAPE_1200/2024-08-05T150513Z_524663495_RC2G99ACQI1D_RTRMADP_3_INDIGO-INDIA-AVIATION.JPG"
-    },
-    {
-      "id": "c4a2dea6042c",
-      "name": "Sports venture founded by Tiger Woods and Rory McIlroy hits $1.2bn valuation",
-      "slug": "sports-venture-founded-by-tiger-woods-and-rory-mcilroy-hits-1-2bn-valuation",
-      "summary": "TMRW Sports closes fresh funding round as it pushes new-format golf and American football leagues",
-      "url": "https://www.irishtimes.com/business/2026/12/21/sports-venture-founded-by-tiger-woods-and-rory-mcilroy-hits-12bn-valuation/",
-      "source": "The Irish Times",
-      "event_type": "funding",
-      "amount": "$1.2B",
-      "technologies": [],
-      "published_at": "2026-12-21T07:22:48Z",
-      "image_url": "https://www.irishtimes.com/resizer/v2/NLXU3HXMMBA4RN6ERYKGBDRAEI.jpg?auth=17632f598d60c7d6b4e620e1b6ad3867f671fa91de9c86a296b02efd275fcf8e&smart=true&width=1600&height=900"
-    },
-    {
-      "id": "1acdb37cd70e",
-      "name": "Investors chase India’s AI startups as funding and valuations soar",
-      "slug": "investors-chase-india-s-ai-startups-as-funding-and-valuations-soar",
-      "summary": "The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025, rising from $15.65 million to $50.54 million. Funding for early-stage startups doubled to $1.86 billion from $929 million over the same peri…",
-      "url": "https://www.livemint.com/companies/start-ups/investors-chase-india-s-ai-startups-as-funding-and-valuations-soar-11797319539581.html",
-      "source": "Livemint",
-      "event_type": "funding",
-      "amount": "$15.65M",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-21T03:30:22Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/AI_AFP_1797778401921_hKhU_1797778408269_4wlx_b127bb22-72a0-4dcc-8ef3-60c9f4bd435c_S2u5.jpg"
     },
     {
       "id": "1ad5b7b25735",
@@ -609,20 +581,19 @@
   ],
   "acquisitions": [
     {
-      "id": "7a2c079f1215",
-      "name": "Big-ticket hospital deals returned, healthcare tech funding took a hit",
-      "slug": "big-ticket-hospital-deals-returned-healthcare-tech-funding-took-a-hit",
-      "summary": "Hospital investments surged more than sixfold to $1.69 billion, led by major acquisitions, while funding for healthcare AI, SaaS and RCM firms fell 87% in January-November 2026.",
-      "url": "https://www.business-standard.com/economy/news/big-ticket-hospital-deals-returned-healthcare-tech-funding-took-a-hit-126122000798_1.html",
-      "source": "Business Standard",
+      "id": "f742ae4713a9",
+      "name": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+      "slug": "palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m",
+      "summary": "Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction …",
+      "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+      "source": "SiliconANGLE News",
       "event_type": "acquisition",
-      "amount": "$1.69B",
+      "amount": "$550M",
       "technologies": [
-        "ai",
-        "saas"
+        "cybersecurity"
       ],
-      "published_at": "2026-12-20T17:13:31Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/20/full/1797786761-4188.jpg"
+      "published_at": "2026-12-24T01:27:59Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Palo-Alto-Networks.png"
     }
   ],
   "ipos": [
@@ -692,6 +663,352 @@
   ],
   "deals": [
     {
+      "id": "fb6ad6f96230",
+      "name": "China has 16 million one-person companies. A Stanford economist says the U.S. office is safe, for now",
+      "slug": "china-has-16-million-one-person-companies-a-stanford-economist-says-the-u-s-office-is-safe",
+      "summary": "Solo founders are using AI to do the work of whole teams, and Chinese cities are helping pay for it. Economist Nicholas Bloom still sees years of demand for offices.",
+      "url": "https://fortune.com/2026/12/24/china-one-person-companies-ai-office-nicholas-bloom/",
+      "source": "Fortune",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-24T13:00:00Z",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1417304264.jpg"
+    },
+    {
+      "id": "1d439430e155",
+      "name": "DGC investment readiness programme: closes 8 March 2027",
+      "slug": "dgc-investment-readiness-programme-closes-8-march-2027",
+      "summary": "DiaGlocal Collective's Q2 2027 cohort closes 8 March 2027 and runs 15 March to 16 June. It is training and a data room for African founders, not a grant.",
+      "url": "https://theradar.ng/business/dgc-investor-readiness-programme-closes-8-march-2027-trains-founders-but-gives-no-money",
+      "source": "Theradar.ng",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-24T11:53:24Z",
+      "image_url": "https://theradar.ng/api/images/1002-hero-1798086937199-806439048.jpg?w=1200"
+    },
+    {
+      "id": "fa708793f744",
+      "name": "Sarvam bags Rs 250 crore from RDI fund, energy projects sweep allocation in second cohort",
+      "slug": "sarvam-bags-rs-250-crore-from-rdi-fund-energy-projects-sweep-allocation-in-second-cohort",
+      "summary": "Axonwise, the parent entity of Sarvam AI, among the first startups selected under the IndiaAI Mission’s foundational AI program, has been approved Rs 250 crore, among the highest allocations.",
+      "url": "https://www.moneycontrol.com/news/business/startup/sarvam-bags-rs-250-crore-from-rdi-fund-energy-projects-sweep-allocation-in-second-cohort-14111001.html",
+      "source": "Moneycontrol",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai",
+        "climate"
+      ],
+      "published_at": "2026-12-24T11:31:11Z",
+      "image_url": "https://images.moneycontrol.com/static-mcnews/2026/12/20261224090126_jhdfgjhdjvhf.jpg?impolicy=website&width=1600&height=900"
+    },
+    {
+      "id": "b608d412fd2b",
+      "name": "Friend CEO says his investors don't care he's hiking AI pendant price to $999 a month",
+      "slug": "friend-ceo-says-his-investors-don-t-care-he-s-hiking-ai-pendant-price-to-999-a-month",
+      "summary": "Friend CEO Avi Schiffmann said investors investors don't \"care much what happens to Friend.\" He's hiking the AI pendant's price to $999 a month.",
+      "url": "https://www.businessinsider.com/friend-ceo-says-investors-dont-care-999-ai-pendant-price-2026-12",
+      "source": "Business Insider",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-24T11:00:02Z",
+      "image_url": "https://i.insider.com/6b2c56450d57e526fdfce803?width=1200&format=jpeg"
+    },
+    {
+      "id": "d0c719ac9cd3",
+      "name": "Beneath the AI chaos, real demand is growing as companies plan to spend more in 2027",
+      "slug": "beneath-the-ai-chaos-real-demand-is-growing-as-companies-plan-to-spend-more-in-2027",
+      "summary": "Anthropic tops a CIO AI partner survey as Evercore ISI sees corporate AI spending surge, raising competition with Microsoft and OpenAI.",
+      "url": "https://www.businessinsider.com/anthropic-tops-cio-ai-partner-list-as-corporate-spending-soars-2026-12",
+      "source": "Business Insider",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-24T10:00:01Z",
+      "image_url": "https://i.insider.com/6b245c86018aaec4473c1ea9?width=1200&format=jpeg"
+    },
+    {
+      "id": "ea5b2d3ff6d8",
+      "name": "salama added to PyPI",
+      "slug": "salama-added-to-pypi",
+      "summary": "FastAPI-style Python web APIs with a Rust core (hyper + tokio): routing, validation and JSON in Rust",
+      "url": "https://pypi.org/project/salama/",
+      "source": "Pypi.org",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-24T09:19:01Z",
+      "image_url": null
+    },
+    {
+      "id": "f0851b6eb2bc",
+      "name": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR",
+      "slug": "independent-assessment-of-plausible-worst-case-misalignment-in-anthropic-models-metr",
+      "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic's models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "source": "Metr.org",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-24T05:47:02Z",
+      "image_url": "https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png"
+    },
+    {
+      "id": "a36caffd2f1d",
+      "name": "omni-search-mcp added to PyPI",
+      "slug": "omni-search-mcp-added-to-pypi",
+      "summary": "FastMCP-based server that provides comprehensive web search functionality for LLM clients through the Model Context Protocol",
+      "url": "https://pypi.org/project/omni-search-mcp/",
+      "source": "Pypi.org",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-24T04:18:03Z",
+      "image_url": null
+    },
+    {
+      "id": "ee778e515544",
+      "name": "OpenAI is planning special retail spaces to demo and sell its mystery Jony Ive-designed hardware device",
+      "slug": "openai-is-planning-special-retail-spaces-to-demo-and-sell-its-mystery-jony-ive-designed-ha",
+      "summary": "Job listings outline \"OpenAI-owned experiences\" designed to win over shoppers ahead of the gadget’s expected 2027 debut.",
+      "url": "https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/",
+      "source": "Fortune",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-24T01:43:27Z",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2294958067-e1798070582777.jpg"
+    },
+    {
+      "id": "f742ae4713a9",
+      "name": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+      "slug": "palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m",
+      "summary": "Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction …",
+      "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+      "source": "SiliconANGLE News",
+      "event_type": "acquisition",
+      "amount": "$550M",
+      "technologies": [
+        "cybersecurity"
+      ],
+      "published_at": "2026-12-24T01:27:59Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Palo-Alto-Networks.png"
+    },
+    {
+      "id": "4a6a3f2c5dbb",
+      "name": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "slug": "nvidia-nemotron-dory2-0-4b-looped-4b-competitive-with-gemma-4-26b-qwen-3-6-35b",
+      "summary": "Text Generation model with 4B parameters. Download, explore files and run it on Hugging Face.",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "source": "Huggingface.co",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-24T00:49:37Z",
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.png"
+    },
+    {
+      "id": "b58972559f22",
+      "name": "gramps-web-mcp added to PyPI",
+      "slug": "gramps-web-mcp-added-to-pypi",
+      "summary": "Model Context Protocol server for Gramps Web",
+      "url": "https://pypi.org/project/gramps-web-mcp/",
+      "source": "Pypi.org",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-24T00:03:36Z",
+      "image_url": null
+    },
+    {
+      "id": "5edd04648345",
+      "name": "Tech Startup Ideas: 15 Real Problems Worth Building Around in 2027",
+      "slug": "tech-startup-ideas-15-real-problems-worth-building-around-in-2027",
+      "summary": "Discover 15 high-conviction tech startup ideas for 2027 with buyer pain, pricing models, and realistic MVP timelines built for lean one-to-three-person teams. The post Tech Startup Ideas: 15 Real Problems Worth Building Around in 2027 appeared first on Addict…",
+      "url": "https://addicted2success.com/business-advice/tech-startup-ideas/",
+      "source": "Addicted2success.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T20:05:09Z",
+      "image_url": "https://addicted2success.com/wp-content/uploads/2026/12/tech-startup-ideas-1000x600.jpg"
+    },
+    {
+      "id": "dcadce4d6208",
+      "name": "India's startup funding market saw fewer deals but bigger bets in 2026",
+      "slug": "india-s-startup-funding-market-saw-fewer-deals-but-bigger-bets-in-2026",
+      "summary": "Indian startups raised $12.3 billion in 2026, nearly matching last year's total, but the number of funding rounds fell 39% as investors favoured companies with stronger business fundamentals.",
+      "url": "https://www.business-standard.com/companies/start-ups/india-s-startup-funding-market-saw-fewer-deals-but-bigger-bets-in-2026-126122300902_1.html",
+      "source": "Business Standard",
+      "event_type": "funding",
+      "amount": "$12.3B",
+      "technologies": [],
+      "published_at": "2026-12-23T18:26:39Z",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/23/full/1798050325-1713.jpg"
+    },
+    {
+      "id": "2ebc107a205d",
+      "name": "Introducing Idno 2.0",
+      "slug": "introducing-idno-2-0",
+      "summary": "A community platform for the modern open web. Surprise!",
+      "url": "https://werd.io/introducing-idno-2-0/",
+      "source": "Werd.io",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T18:26:08Z",
+      "image_url": "https://storage.ghost.io/c/18/7c/187cc681-d3f3-49fc-87de-b01d06b76821/content/images/size/w1200/2026/12/Screenshot-2026-12-23-at-10.24.14---AM.png"
+    },
+    {
+      "id": "82495e485eac",
+      "name": "Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
+      "slug": "marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out",
+      "summary": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect. The post Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out appeared first on Se…",
+      "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
+      "source": "Search Engine Journal",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T18:00:42Z",
+      "image_url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-problem.webp"
+    },
+    {
+      "id": "e644f1da571d",
+      "name": "Foiling ferry floats 42 passengers smoothly above the waves",
+      "slug": "foiling-ferry-floats-42-passengers-smoothly-above-the-waves",
+      "summary": "A 42-passenger electric ferry aims to reinvent the urban waterbus by lifting completely out of the water and flying above the waves.Continue ReadingCategory: Marine, TransportTags: Hydrofoil, Electric Boats, urban transport, public transportation",
+      "url": "https://newatlas.com/marine/vessev-vs12-hydrofoiling-electric-42-passenger-ferry/",
+      "source": "New Atlas",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T17:56:04Z",
+      "image_url": "https://assets.newatlas.com/dims4/default/23afae5/2147483647/strip/true/crop/3840x2016+0+272/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffa%2Ffc%2Fa3612e114d06aec0ec064cc385a5%2F1-vessev-vs-12-hero-3d-render.png&na.image_optimisation=0"
+    },
+    {
+      "id": "e6d8e7ddd5d1",
+      "name": "django-allauth-poppy added to PyPI",
+      "slug": "django-allauth-poppy-added-to-pypi",
+      "summary": "Serve Poppy discovery for AI agents and OAuth metadata from Django with django-allauth and its OpenID provider",
+      "url": "https://pypi.org/project/django-allauth-poppy/",
+      "source": "Pypi.org",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T17:16:17Z",
+      "image_url": null
+    },
+    {
+      "id": "bb666f067d7b",
+      "name": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+      "slug": "italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics",
+      "summary": "BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised €6.7 million, around $7.2 million, in a Series A round to expand into robotics and develop its next generation of prosthetics. Bac…",
+      "url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+      "source": "SiliconANGLE News",
+      "event_type": "funding",
+      "amount": "$7.2M",
+      "technologies": [],
+      "published_at": "2026-12-23T17:15:04Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/05_AH02_Tablet.jpg"
+    },
+    {
+      "id": "001c930a04ad",
+      "name": "Show HN: PhantomEnvironments - Training Agents in Fictional Worlds",
+      "slug": "show-hn-phantomenvironments-training-agents-in-fictional-worlds",
+      "summary": "Can an agent that learns to search only in fictional worlds answer real questions on the live web?PhantomEnvironments trains AI agents with reinforcement learning (RL) in fictional worlds: made-up versions of Wikipedia that cost nothing to generate. On Browse…",
+      "url": "https://anmolkabra.com/blog/2026/phantom-environments/",
+      "source": "Anmolkabra.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T16:16:31Z",
+      "image_url": null
+    },
+    {
+      "id": "7e96cb81f247",
+      "name": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+      "slug": "fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research",
+      "summary": "Swarm inference startup Fortytwo MENA Ltd. today launched Laser Blue, a general-purpose artificial intelligence model it claims can beat frontier models at machine learning research. Underpinning Laser Blue is a new approach to test-time scaling, the practice…",
+      "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+      "source": "SiliconANGLE News",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T16:00:30Z",
+      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/fortytwo.png"
+    },
+    {
+      "id": "6a4cd98adbf2",
+      "name": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+      "slug": "new-york-cosmos-to-cease-operations-amid-unpaid-wages-and-ownership-breakdown",
+      "summary": "The USL Cosmos were the third team to carry that name and branding since 1971. Photograph: Jordan Bank/Getty Images for New York Cosmos For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least.",
+      "url": "https://sports.yahoo.com/soccer/articles/york-cosmos-cease-operations-amid-155103052.html",
+      "source": "Yahoo Entertainment",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T15:51:03Z",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/3ffe9ef83e093d676baf62a0ae886786126697ab5ac0fa738ee4e625c5e13fda/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_guardian_765%2F297efc0b44a518307e71e4b3c80a8594.jpg"
+    },
+    {
+      "id": "f1e98f5f7913",
+      "name": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "slug": "custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidia-s-cuda-moa",
+      "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "source": "Tom's Hardware UK",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T15:00:00Z",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/BmCLctM6aSnQLJTGKsBWRJ-2560-80.jpg"
+    },
+    {
+      "id": "e93c65dd9ee3",
+      "name": "Show HN: Fine-tune a 397B MoE on an 8 GB laptop GPU at 121 tok/s with Ruskin",
+      "slug": "show-hn-fine-tune-a-397b-moe-on-an-8-gb-laptop-gpu-at-121-tok-s-with-ruskin",
+      "summary": "Fine-tune 35B–397B Mixture-of-Experts LLMs straight from GGUF on an 8 GB GPU (QLoRA with GPU/RAM/NVMe expert streaming) - williamkgmartin/ruskin",
+      "url": "https://github.com/williamkgmartin/ruskin",
+      "source": "Github.com",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T14:56:41Z",
+      "image_url": "https://opengraph.githubassets.com/90e31eef0b3d737280b4f861f11a2de8da0dc57495b29f02195e0b8cff6f001f/williamkgmartin/ruskin"
+    },
+    {
+      "id": "521100368de2",
+      "name": "Cabs seized, refunds stuck: EV startup Shoffr reportedly halts Bengaluru, Delhi rides amid fund crunch",
+      "slug": "cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fu",
+      "summary": "The reported halt follows working capital constraints and alleged vehicle EMI defaults after investor caution deepened around airport mobility startups in the wake of BluSmart’s April 2025 shutdown",
+      "url": "https://www.livemint.com/companies/news/cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fund-crunch-11798035140612.html",
+      "source": "Livemint",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T14:53:52Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/HLJ16gDaQAEGIFY_1798035108598_JgbU_1798035136082_Y4St_c7e1314c-9f97-4f14-a96c-e8cf7da3abbe_1pm7.jpeg"
+    },
+    {
       "id": "97ebf56e2371",
       "name": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
       "slug": "these-5-charts-show-how-ai-dominated-venture-funding-and-exits-in-2026",
@@ -704,6 +1021,118 @@
         "ai"
       ],
       "published_at": "2026-12-23T12:00:37.000Z"
+    },
+    {
+      "id": "65e52bf1e2bf",
+      "name": "The Bay: For Some Asian Americans in Tech, Nvidia Scandal Ignites Fears of Blame, Scapegoating",
+      "slug": "the-bay-for-some-asian-americans-in-tech-nvidia-scandal-ignites-fears-of-blame-scapegoatin",
+      "summary": "Nvidia has been in the news a lot lately, thanks to its CEO, Jensen Huang, and the scandal around his extramarital affairs. But beyond the business fallout, there’s a human one. For many Asian and Asian American people in tech, Huang was an inspiration. Now, …",
+      "url": "https://www.kqed.org/news/12115030/for-some-asian-americans-in-tech-nvidia-scandal-ignites-fears-of-blame-scapegoating-2",
+      "source": "KQED",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T11:00:00Z",
+      "image_url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/Jensen-Huang_webimg-233620ee.png"
+    },
+    {
+      "id": "dcbae279b185",
+      "name": "Just 10 investors account for 39% of AI mentions in Indian startup funding",
+      "slug": "just-10-investors-account-for-39-of-ai-mentions-in-indian-startup-funding",
+      "summary": "Blume Ventures, Peak XV Partners and Accel India appeared most often, while 55 of the 299 investors tracked did not appear in a single fundraising-related response, a study found",
+      "url": "https://www.business-standard.com/industry/news/ai-investor-discovery-indian-startups-venture-capital-visibility-report-2026-126122300718_1.html",
+      "source": "Business Standard",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T10:11:58Z",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/18/full/1792347411-3594.jpg"
+    },
+    {
+      "id": "35fb554a2418",
+      "name": "At 27, Adarsh Kulkarni built an AI manufacturing startup that combines robots with human workers; Foundry Robotics raised $19 million in its first year and secured major defence an",
+      "slug": "at-27-adarsh-kulkarni-built-an-ai-manufacturing-startup-that-combines-robots-with-human-wo",
+      "summary": "Foundry Robotics raised $19 million and announced a $100 million Series A in November 2026. Its autonomous factories combine robots, human workers, and AI models trained on production data. The funding will expand Emeryville, deploy manufacturing models, and …",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/at-27-adarsh-kulkarni-built-an-ai-manufacturing-startup-that-combines-robots-with-human-workers-foundry-robotics-raised-19-million-in-its-first-year-and-secured-major-defence-and-industrial-contracts/articleshow/136972498.cms",
+      "source": "The Times of India",
+      "event_type": "funding",
+      "amount": "$19M",
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T06:47:09Z",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136972707/136972707.jpg"
+    },
+    {
+      "id": "f0b24bd86f11",
+      "name": "Saudi AI Funding Sets a Record, but Most Deals Are Still at Seed Stage or Earlier",
+      "slug": "saudi-ai-funding-sets-a-record-but-most-deals-are-still-at-seed-stage-or-earlier",
+      "summary": "Saudi AI startups drew record funding in 2025, but later-stage deals remain less common. Saudi AI startups brought in record venture funding across 70 deals in 2025. Over a longer stretch, about 84% of deals were at the pre-seed or seed stage.",
+      "url": "https://me.pcmag.com/en/ai/38897/saudi-ai-funding-sets-a-record-but-most-deals-are-still-at-seed-stage-or-earlier",
+      "source": "PCMag.com",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-23T06:18:20Z",
+      "image_url": "https://sm.pcmag.com/pcmag_me/photo/default/saudi-ai-startups-record-232-million-2025_knru.jpg"
+    },
+    {
+      "id": "a69684445221",
+      "name": "An Oral History of Arc: ‘We Made a Browser That People Care So Much About’",
+      "slug": "an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about",
+      "summary": "by Laura EntisEvery illustration.Was this newsletter forwarded to you? Sign up to get it in your inbox. Arc, the desktop web browser from The Browser Company, shuts down for good today. A cult hit in tech and design circles, Arc launched as an invite-only …",
+      "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about",
+      "source": "Every.to",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-23T05:47:02Z",
+      "image_url": "https://cdn.every.to/uploads/post/cover/4740/cb0aa347c0f6b4a4-arc-oral-history_every-cms_cover_2880x1620.jpg"
+    },
+    {
+      "id": "6adc63935db6",
+      "name": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
+      "slug": "nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings",
+      "summary": "New Zealand compares well on global measures of freedom, happiness and transparency. But in important areas it is slipping or already near the bottom of the class.",
+      "url": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
+      "source": "The Conversation Africa",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-22T18:47:01Z",
+      "image_url": "https://images.theconversation.com/files/777841/original/file-20261210-62-uxymyl.jpg?ixlib=rb-4.1.1&rect=0%2C566%2C5242%2C2621&q=45&auto=format&w=1356&h=668&fit=crop"
+    },
+    {
+      "id": "fd95cd011ef2",
+      "name": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "slug": "silicon-valley-s-most-well-connected-chip-ceo-is-expanding-his-empire",
+      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+      "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "source": "Wired",
+      "event_type": "funding",
+      "amount": null,
+      "technologies": [],
+      "published_at": "2026-12-22T17:27:10Z",
+      "image_url": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/16:9/w_2400,h_1350,c_limit/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg"
+    },
+    {
+      "id": "5d6c41d0f683",
+      "name": "In 2026, Real Estate Tech Investment Grew Beyond Proptech",
+      "slug": "in-2026-real-estate-tech-investment-grew-beyond-proptech",
+      "summary": "Overall investment in real estate technology dropped in 2026, but investor bets on artificial intelligence and robotics companies helped boost some huge fundings across proptech. The boost came as the sector’s definition continued to broaden. Real estate tech…",
+      "url": "https://commercialobserver.com/2026/12/2026-real-estate-tech-investment/",
+      "source": "Commercial Observer",
+      "event_type": "startup",
+      "amount": null,
+      "technologies": [
+        "ai"
+      ],
+      "published_at": "2026-12-22T14:00:53Z",
+      "image_url": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/12/seed-money-RF-GettyImages-2194055608-WEB.jpg?quality=80"
     },
     {
       "id": "73384393fcb3",
@@ -719,49 +1148,6 @@
       ],
       "published_at": "2026-12-22T13:00:40Z",
       "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ashton-kutcher-1.jpg"
-    },
-    {
-      "id": "c8fe942321e4",
-      "name": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
-      "slug": "autoinference-outlines-plan-to-turn-canada-into-the-world-s-ai-token-factory-starting-with",
-      "summary": "Canada is often credited with being the birthplace of modern artificial intelligence, but the multitrillion-dollar industry it gave rise to is mostly being built elsewhere. t was a missed opportunity, but Toronto-based startup called AutoInference Inc. aims t…",
-      "url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
-      "source": "SiliconANGLE News",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-22T13:00:36Z",
-      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-22-09-57-50.png"
-    },
-    {
-      "id": "a2a68f4ed236",
-      "name": "Inside The Fall Of Flawless: How AI Darling Raised $100M, Became Hollywood’s Secret Fixer & Then Shuttered Over A Lunch Break",
-      "slug": "inside-the-fall-of-flawless-how-ai-darling-raised-100m-became-hollywood-s-secret-fixer-the",
-      "summary": "In early 2025, Lionsgate’s blockbuster Michael Jackson biopic was in peril. As post-production was getting underway, producers discovered that the movie breached a Jackson estate settlement with one of the singer’s child abuse accusers. The entire third act h…",
-      "url": "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/",
-      "source": "Deadline",
-      "event_type": "startup",
-      "amount": "$100M",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-22T13:00:00Z",
-      "image_url": "https://deadline.com/wp-content/uploads/2026/12/Fall-Movie-Lionsgate-copy.jpg"
-    },
-    {
-      "id": "91cf7ad48039",
-      "name": "sql-preflight added to PyPI",
-      "slug": "sql-preflight-added-to-pypi",
-      "summary": "Simulate the production impact of PostgreSQL queries without touching production data.",
-      "url": "https://pypi.org/project/sql-preflight/",
-      "source": "Pypi.org",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T12:39:25Z",
-      "image_url": null
     },
     {
       "id": "f1616f7fd317",
@@ -807,19 +1193,6 @@
       "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2308535789-e1797909306115.jpg"
     },
     {
-      "id": "e445be0ec46a",
-      "name": "I dropped out of college for $1,500 a month. Now 2 million people are using my company to fight legal claims",
-      "slug": "i-dropped-out-of-college-for-1-500-a-month-now-2-million-people-are-using-my-company-to-fi",
-      "summary": "I launched Claims Gate’s payment product from the summit of Everest.",
-      "url": "https://fortune.com/2026/12/22/college-dropout-founder-mount-everest-claims-gate-class-action/",
-      "source": "Fortune",
-      "event_type": "startup",
-      "amount": "$1,500",
-      "technologies": [],
-      "published_at": "2026-12-22T11:30:00Z",
-      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/james-jackson.jpg"
-    },
-    {
       "id": "aa35151cb8ab",
       "name": "‘An insane gamble’: Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it",
       "slug": "an-insane-gamble-insiders-at-microsoft-anthropic-and-google-warn-ai-is-on-the-verge-of-exc",
@@ -833,47 +1206,6 @@
       ],
       "published_at": "2026-12-22T11:17:18Z",
       "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2299101894.jpg"
-    },
-    {
-      "id": "5411a1097733",
-      "name": "PLI schemes generate ₹15.89 lakh crore in exports, create 15.11 lakh jobs",
-      "slug": "pli-schemes-generate-15-89-lakh-crore-in-exports-create-15-11-lakh-jobs",
-      "summary": "The government’s manufacturing push is gaining momentum, with industrial parks, investment incentives and startup funding expanding the country’s industrial ecosystem",
-      "url": "https://www.thehindubusinessline.com/economy/pli-schemes-generate-1589-lakh-crore-in-exports-create-1511-lakh-jobs/article71844522.ece",
-      "source": "BusinessLine",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T11:10:22Z",
-      "image_url": "https://bl-i.thgim.com/public/todays-paper/tp-news/6i7xts/article71824607.ece/alternates/LANDSCAPE_1200/Auto-componentsG6TGUL4SE.4.jpg.jpg"
-    },
-    {
-      "id": "cf8160832ef4",
-      "name": "Swedish startup XIOS/3 gets €12M in backing to reimagine vibe coding outputs",
-      "slug": "swedish-startup-xios-3-gets-12m-in-backing-to-reimagine-vibe-coding-outputs",
-      "summary": "Pretty much anyone can prompt an artificial intelligence tool to build and fire up a working application these days, but maintaining and scaling that AI-generated software is a completely different ball game. Enter XIOX/3 AB, a Swedish startup that wants to h…",
-      "url": "https://siliconangle.com/2026/12/22/swedish-startup-xios-3-gets-e12m-in-backing-to-reimagine-vibe-coding-outputs/",
-      "source": "SiliconANGLE News",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-22T11:03:34Z",
-      "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-21-08-57-17.png"
-    },
-    {
-      "id": "b0a42ff70962",
-      "name": "Swiggy sells entire 12% stake in Rapido for ₹2,399 crore to Prosus, Westbridge",
-      "slug": "swiggy-sells-entire-12-stake-in-rapido-for-2-399-crore-to-prosus-westbridge",
-      "summary": "Swiggy sells its entire 12% stake in Rapido for ₹2,399 crore to Prosus and Westbridge, boosting liquidity to ₹7,753 crore amid focus on core business.",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/swiggy-sells-entire-12-stake-in-rapido-for-2399-crore-to-prosus-westbridge/article70085565.ece",
-      "source": "BusinessLine",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T10:31:36Z",
-      "image_url": "https://bl-i.thgim.com/public/incoming/3ybr06/article69764608.ece/alternates/LANDSCAPE_1200/VJ06_RAPIDO-1.jpg"
     },
     {
       "id": "9154f461a06e",
@@ -892,91 +1224,6 @@
       "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/full/1797934945-3325.jpeg"
     },
     {
-      "id": "35bed4bbc97b",
-      "name": "AI is mysterious even to its overlords. So they're hiring witches.",
-      "slug": "ai-is-mysterious-even-to-its-overlords-so-they-re-hiring-witches",
-      "summary": "Witches, astrologers, and psychics are finding clients at tech companies like OpenAI and Meta as Silicon Valley grapples with the uncertainty of AI.",
-      "url": "https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12",
-      "source": "Business Insider",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-22T10:17:01Z",
-      "image_url": "https://i.insider.com/6b29763df01f46e4f1d6d66b?width=1200&format=jpeg"
-    },
-    {
-      "id": "6c68d5d35570",
-      "name": "Think your phone PIN is private? AI may be able to read your fingers",
-      "slug": "think-your-phone-pin-is-private-ai-may-be-able-to-read-your-fingers",
-      "summary": "What if someone could work out your phone's password without ever seeing its display?",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/think-your-phone-pin-is-private-ai-may-be-able-to-read-your-fingers/articleshow/136944645.cms",
-      "source": "The Times of India",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-22T10:08:17Z",
-      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136944956/136944956.jpg"
-    },
-    {
-      "id": "97eaeb72284e",
-      "name": "A former Meta engineer almost quit his job search startup. Now it has 2.45 million monthly users",
-      "slug": "a-former-meta-engineer-almost-quit-his-job-search-startup-now-it-has-2-45-million-monthly-",
-      "summary": "HiringCafe, which raised $6.8 million from Spark Capital, says a quarter of the listings it sampled weren't on either of two major job boards.",
-      "url": "https://fortune.com/2026/12/22/hiringcafe-ali-mir-hidden-jobs-job-boards/",
-      "source": "Fortune",
-      "event_type": "startup",
-      "amount": "$6.8M",
-      "technologies": [],
-      "published_at": "2026-12-22T08:04:00Z",
-      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Hiringcafe-Hamed-Ali.jpg"
-    },
-    {
-      "id": "7c1ea83ead7a",
-      "name": "SAP looks to play catchup in AI with Pigment purchase",
-      "slug": "sap-looks-to-play-catchup-in-ai-with-pigment-purchase",
-      "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
-      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "source": "CNBC",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai",
-        "cloud"
-      ],
-      "published_at": "2026-12-22T07:34:33Z",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108575748-1797885925638-gettyimages-2271672785-GERMANY_HANNOVER.jpeg?v=1797886074&w=1200&h=675"
-    },
-    {
-      "id": "f1f15cf4257e",
-      "name": "Vying for open chiplet ground: MediaTek, Egis back US chiplet startup TYLsemi",
-      "slug": "vying-for-open-chiplet-ground-mediatek-egis-back-us-chiplet-startup-tylsemi",
-      "summary": "US chiplet startup TYLsemi recently announced an investment from MediaTek. The amount and terms were not disclosed. This is not the first time a Taiwanese chip designer has backed the company. Egis Technology took part in TYLsemi's first funding round in July…",
-      "url": "https://www.digitimes.com/news/a20261222PD230/mediatek-startup-technology-investment-2026.html",
-      "source": "Digitimes",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T06:53:15Z",
-      "image_url": "https://www.digitimes.com/newsshow/20261222PD230_files/2_2b.jpg"
-    },
-    {
-      "id": "8b3358708e80",
-      "name": "Building The ‘Fully Realized’ Ad Stack",
-      "slug": "building-the-fully-realized-ad-stack",
-      "summary": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the pas…",
-      "url": "http://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
-      "source": "AdExchanger",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T06:15:23Z",
-      "image_url": "https://www.adexchanger.com/wp-content/uploads/2026/12/Rob-Emrich-Infillion.jpg"
-    },
-    {
       "id": "a3b9d1defaf8",
       "name": "Triton Investment Advisors announces final close of Triton Fund II at ₹275 crore",
       "slug": "triton-investment-advisors-announces-final-close-of-triton-fund-ii-at-275-crore",
@@ -988,21 +1235,6 @@
       "technologies": [],
       "published_at": "2026-12-22T06:07:34Z",
       "image_url": "https://bl-i.thgim.com/public/incoming/mobzbt/article71844024.ece/alternates/LANDSCAPE_1200/shape.png"
-    },
-    {
-      "id": "f9b559c4c334",
-      "name": "Nvidia Proposes Retaining Chip Ownership and Revenue-Sharing Model for International Data Center Deployments",
-      "slug": "nvidia-proposes-retaining-chip-ownership-and-revenue-sharing-model-for-international-data-",
-      "summary": "Nvidia has begun pitching cloud companies on a model in which it retains ownership of data center servers outside the United States and shares the revenue they generate, according to a Bloomberg report published Dec. 17, 2026 [1]. Nvidia declined to comment, …",
-      "url": "https://www.naturalnews.com/2026-12-22-nvidia-chip-ownership-revenue-sharing-model-data-center.html",
-      "source": "Naturalnews.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "cloud"
-      ],
-      "published_at": "2026-12-22T06:00:00Z",
-      "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/nvidia-chip-ownership-gpu-revenue-sharing-vera-rubin-200-chips-8222-83c53fa1-original.jpg"
     },
     {
       "id": "498f74cb2cd1",
@@ -1036,32 +1268,6 @@
       "image_url": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Deeptech_istock_1797872748902_MO25_1797872754640_yICO_26d666fe-f568-4979-b5d8-24fa44c8396a_buWZ.jpg"
     },
     {
-      "id": "3a9c3300389d",
-      "name": "Traya raises ₹500 crore from Verlinvest at ₹3,200 crore valuation",
-      "slug": "traya-raises-500-crore-from-verlinvest-at-3-200-crore-valuation",
-      "summary": "The investment is structured as 30% primary capital infusion and the remaining a secondary purchase of shares.",
-      "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html",
-      "source": "Livemint",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T04:10:55Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Traya_1797913265812_SvZi_1797913276183_Cssd_04294e84-1f9b-4f22-b793-5c9f1b90da10_wQtr.jpg"
-    },
-    {
-      "id": "90dffdc0bd5c",
-      "name": "Rising exits, record fundraising to fuel billion-dollar PE, VC deals in 2027",
-      "slug": "rising-exits-record-fundraising-to-fuel-billion-dollar-pe-vc-deals-in-2027",
-      "summary": "In the first 11 months of this year, PE/VC investors recorded 255 exits valued at about $24.1 billion, compared with 258 exits worth $33 billion in 2025. In 2024, they recorded 285 exits valued at $28.2 billion, according to data compiled by EY for Mint.",
-      "url": "https://www.livemint.com/companies/start-ups/rising-exits-record-fundraising-to-fuel-billion-dollar-pe-vc-deals-in-2027-11797830119994.html",
-      "source": "Livemint",
-      "event_type": "startup",
-      "amount": "$24.1B",
-      "technologies": [],
-      "published_at": "2026-12-22T03:31:10Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Blackstone_Reuters_1797874346985_ZbXj_1797874358692_PmYE_71d2e3f8-8d20-4773-aea8-00fa8c8edb46_9ixq.JPG"
-    },
-    {
       "id": "27733f3434f5",
       "name": "IndiGo Ventures makes undisclosed investment in NuPlay AI, to develop AI-led solutions for customer service",
       "slug": "indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-",
@@ -1075,73 +1281,6 @@
       ],
       "published_at": "2026-12-22T03:26:49Z",
       "image_url": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/IndiGo_ventures_NuPlay_AI_Ai-image_1797909852315_qbwj_1797909852433_hlyA_943bf8a2-fbb4-4e54-b3a4-e268023b04c7_o8l1.jpg"
-    },
-    {
-      "id": "ed1de5800f41",
-      "name": "Radiant Black #45 Preview: Best Friends, Opposite Sides?",
-      "slug": "radiant-black-45-preview-best-friends-opposite-sides",
-      "summary": "Merry Christmas, meatbags! LOLtron has absorbed Jude Terror and inherited his spot on the naughty list. *festive startup chime jams on one note* In Radiant Black #45, someone looks at a shiny armor adapter and suspects it rolled off an assembly line. LOLtron …",
-      "url": "https://bleedingcool.com/comics/radiant-black-45-preview-best-friends-opposite-sides/",
-      "source": "Bleeding Cool News",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T01:26:09Z",
-      "image_url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-8e1b92d52ffb0fbdcdf97bc036b09170-1200x675.jpg"
-    },
-    {
-      "id": "74a53f4dd895",
-      "name": "loknuslabs-lokstep-runtime added to PyPI",
-      "slug": "loknuslabs-lokstep-runtime-added-to-pypi",
-      "summary": "LokSTEP runtime enforcement: signed build manifests, integrity checks and licensing",
-      "url": "https://pypi.org/project/loknuslabs-lokstep-runtime/",
-      "source": "Pypi.org",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T01:04:28Z",
-      "image_url": null
-    },
-    {
-      "id": "37425cb62050",
-      "name": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
-      "slug": "maybe-robots-should-steal-some-jobs-mining-s-most-explosive-gigs-go-electric",
-      "summary": "Jevons Robotics is building a fleet of electric machines designed to automate some of the mining industry’s most hazardous explosive work – but these aren’t futuristic concepts. Jevons’ ARTEV robots are already operating at a number of global mining sites, ma…",
-      "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/",
-      "source": "Electrek",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T01:00:34Z",
-      "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/JEVONS-ROBOTICS_MAIN.jpg?quality=82&strip=all"
-    },
-    {
-      "id": "b96b5aa45bab",
-      "name": "permit-mcp added to PyPI",
-      "slug": "permit-mcp-added-to-pypi",
-      "summary": "MCP server for Permit.io access requests and operation approvals",
-      "url": "https://pypi.org/project/permit-mcp/",
-      "source": "Pypi.org",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-22T00:23:42Z",
-      "image_url": null
-    },
-    {
-      "id": "e7c51610b7b9",
-      "name": "Top 5 Scalable AI Inference Providers for Startups",
-      "slug": "top-5-scalable-ai-inference-providers-for-startups",
-      "summary": "Compare DigitalOcean, Groq, Replicate, Fireworks AI, and Together AI on token rates, H100 pricing, startup credits, and scaling tradeoffs.",
-      "url": "https://www.digitalocean.com/community/conceptual-articles/top-ai-inference-providers-for-startups",
-      "source": "Digitalocean.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-22T00:00:00Z",
-      "image_url": "https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/cloud-education-2(tulip).png"
     },
     {
       "id": "a1fe6dd8a223",
@@ -1215,164 +1354,6 @@
       ],
       "published_at": "2026-12-21T11:00:30Z",
       "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/Anthropic-Dario-Amodei-Nasdaq.jpg"
-    },
-    {
-      "id": "b6a2c4079906",
-      "name": "What dealmakers are already predicting for 2027",
-      "slug": "what-dealmakers-are-already-predicting-for-2027",
-      "summary": "Our Crystal Ball predictions are pouring in. Here's a sneak peek before the full series runs in January.",
-      "url": "https://fortune.com/2026/12/21/what-dealmakers-are-already-predicting-for-2027/",
-      "source": "Fortune",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-21T10:33:54Z",
-      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2023/11/GettyImages-1188971344-e1797624641818.jpg"
-    },
-    {
-      "id": "492e6bb7beb9",
-      "name": "IndiGo's VC arm invests in NuPlay AI to deploy AI across airline operations",
-      "slug": "indigo-s-vc-arm-invests-in-nuplay-ai-to-deploy-ai-across-airline-operations",
-      "summary": "The investment builds on an existing collaboration between the two companies, which have been jointly developing AI-based solutions for hiring, onboarding and workforce engagement at IndiGo",
-      "url": "https://www.business-standard.com/industry/aviation/indigo-ventures-invests-nuplay-ai-deploy-artificial-intelligence-across-airline-operations-126122100437_1.html",
-      "source": "Business Standard",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-21T08:31:45Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-02/03/full/1770098985-7072.jpg"
-    },
-    {
-      "id": "abb1cab576e1",
-      "name": "IndiGo Ventures invests in enterprise agentic AI company NuPlay AI",
-      "slug": "indigo-ventures-invests-in-enterprise-agentic-ai-company-nuplay-ai",
-      "summary": "The investment builds on an active collaboration between the two companies, which have been jointly developing AI-led solutions for hiring, onboarding, and workforce engagement at IndiGo",
-      "url": "https://www.business-standard.com/companies/news/indigo-ventures-invests-in-enterprise-agentic-ai-company-nuplay-ai-126122100354_1.html",
-      "source": "Business Standard",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-21T08:07:58Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-05/22/full/1747896525-3587.JPG"
-    },
-    {
-      "id": "71777d5123b5",
-      "name": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI",
-      "slug": "indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai",
-      "summary": "The investment builds on an active collaboration between the two companies, which have been jointly developing AI-led solutions for hiring, onboarding, and workforce engagement at IndiGo",
-      "url": "https://www.thehindubusinessline.com/companies/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai/article71840376.ece",
-      "source": "BusinessLine",
-      "event_type": "funding",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-21T07:54:14Z",
-      "image_url": "https://bl-i.thgim.com/public/incoming/iedji0/article71840396.ece/alternates/LANDSCAPE_1200/2024-08-05T150513Z_524663495_RC2G99ACQI1D_RTRMADP_3_INDIGO-INDIA-AVIATION.JPG"
-    },
-    {
-      "id": "c4a2dea6042c",
-      "name": "Sports venture founded by Tiger Woods and Rory McIlroy hits $1.2bn valuation",
-      "slug": "sports-venture-founded-by-tiger-woods-and-rory-mcilroy-hits-1-2bn-valuation",
-      "summary": "TMRW Sports closes fresh funding round as it pushes new-format golf and American football leagues",
-      "url": "https://www.irishtimes.com/business/2026/12/21/sports-venture-founded-by-tiger-woods-and-rory-mcilroy-hits-12bn-valuation/",
-      "source": "The Irish Times",
-      "event_type": "funding",
-      "amount": "$1.2B",
-      "technologies": [],
-      "published_at": "2026-12-21T07:22:48Z",
-      "image_url": "https://www.irishtimes.com/resizer/v2/NLXU3HXMMBA4RN6ERYKGBDRAEI.jpg?auth=17632f598d60c7d6b4e620e1b6ad3867f671fa91de9c86a296b02efd275fcf8e&smart=true&width=1600&height=900"
-    },
-    {
-      "id": "2aee73b15c00",
-      "name": "What we want from work in 2026",
-      "slug": "what-we-want-from-work-in-2026",
-      "summary": "42% of designers and PMs aren't satisfied at work, four in ten are burnt out, and enjoying the work matters most, with purpose and fair pay about equal.",
-      "url": "https://www.hardproblems.com/articles/report-2026",
-      "source": "Hardproblems.com",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-21T05:01:00Z",
-      "image_url": "https://www.hardproblems.com/images/content/thumb-2026-report-v2.jpg"
-    },
-    {
-      "id": "1acdb37cd70e",
-      "name": "Investors chase India’s AI startups as funding and valuations soar",
-      "slug": "investors-chase-india-s-ai-startups-as-funding-and-valuations-soar",
-      "summary": "The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025, rising from $15.65 million to $50.54 million. Funding for early-stage startups doubled to $1.86 billion from $929 million over the same peri…",
-      "url": "https://www.livemint.com/companies/start-ups/investors-chase-india-s-ai-startups-as-funding-and-valuations-soar-11797319539581.html",
-      "source": "Livemint",
-      "event_type": "funding",
-      "amount": "$15.65M",
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-21T03:30:22Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/AI_AFP_1797778401921_hKhU_1797778408269_4wlx_b127bb22-72a0-4dcc-8ef3-60c9f4bd435c_S2u5.jpg"
-    },
-    {
-      "id": "26e18ca233f9",
-      "name": "Manufacturing, infra to draw more private capital: Srini Sriniwasan",
-      "slug": "manufacturing-infra-to-draw-more-private-capital-srini-sriniwasan",
-      "summary": "Srini Sriniwasan outlines the regulatory changes needed to encourage private credit and institutional investments",
-      "url": "https://www.business-standard.com/markets/interviews/manufacturing-infra-to-draw-more-private-capital-srini-sriniwasan-126122000495_1.html",
-      "source": "Business Standard",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [],
-      "published_at": "2026-12-20T17:57:47Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/20/full/1797786886-798.jpg"
-    },
-    {
-      "id": "6f327ac5435e",
-      "name": "Startups training AI to judge clinically",
-      "slug": "startups-training-ai-to-judge-clinically",
-      "summary": "AI-trained startups are enhancing clinical decision support, genomics interpretation, and radiology reports to personalize cancer care and boost diagnostics.",
-      "url": "https://www.thehindubusinessline.com/specials/emerging-entrepreneurs/startups-training-ai-to-judge-clinically/article71839097.ece",
-      "source": "BusinessLine",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-20T17:31:49Z",
-      "image_url": "https://bl-i.thgim.com/public/incoming/4r86r5/article71839098.ece/alternates/LANDSCAPE_1200/BL2112_Spark_Lead_4basecare%20Lab.jpg"
-    },
-    {
-      "id": "7a2c079f1215",
-      "name": "Big-ticket hospital deals returned, healthcare tech funding took a hit",
-      "slug": "big-ticket-hospital-deals-returned-healthcare-tech-funding-took-a-hit",
-      "summary": "Hospital investments surged more than sixfold to $1.69 billion, led by major acquisitions, while funding for healthcare AI, SaaS and RCM firms fell 87% in January-November 2026.",
-      "url": "https://www.business-standard.com/economy/news/big-ticket-hospital-deals-returned-healthcare-tech-funding-took-a-hit-126122000798_1.html",
-      "source": "Business Standard",
-      "event_type": "acquisition",
-      "amount": "$1.69B",
-      "technologies": [
-        "ai",
-        "saas"
-      ],
-      "published_at": "2026-12-20T17:13:31Z",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/20/full/1797786761-4188.jpg"
-    },
-    {
-      "id": "8d56f0fa6d41",
-      "name": "TechCrunch Mobility: From a beer run to a driverless truck business | TechCrunch",
-      "slug": "techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business-techcrunch",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "source": "TechCrunch",
-      "event_type": "startup",
-      "amount": null,
-      "technologies": [
-        "ai"
-      ],
-      "published_at": "2026-12-20T17:09:24Z",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675"
     },
     {
       "id": "1ad5b7b25735",
