@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T13:03:33.524Z",
-  "total": 181,
+  "generated_at": "2026-12-27T12:41:19.345Z",
+  "total": 204,
   "sources": {
     "arxiv_llm": 12,
     "arxiv_world-models": 12,
@@ -14,7 +14,7 @@
     "arxiv_robotics": 12,
     "arxiv_security": 12,
     "arxiv_quantum": 12,
-    "openalex": 12,
+    "openalex": 48,
     "crossref": 30,
     "huggingface": 30,
     "pubmed": 20
@@ -34,18 +34,18 @@
     "Machine Learning"
   ],
   "topic_counts": {
-    "LLM": 41,
-    "AI": 89,
-    "World Models": 14,
+    "LLM": 43,
+    "AI": 106,
+    "World Models": 15,
     "Agents": 21,
-    "Multimodal": 21,
-    "Computer Vision": 5,
-    "NLP": 11,
+    "Multimodal": 22,
+    "Computer Vision": 6,
+    "NLP": 13,
     "Reinforcement Learning": 16,
-    "Robotics": 22,
+    "Robotics": 23,
     "Quantum": 15,
-    "Cybersecurity": 14,
-    "Machine Learning": 15
+    "Cybersecurity": 16,
+    "Machine Learning": 17
   },
   "papers": [
     {
@@ -781,6 +781,96 @@
       "topic_key": "ai"
     },
     {
+      "id": "cf640a874092",
+      "title": "Improving the Quality of Microeconomics Courses for International Students: A \"Study in China\" Brand Perspective",
+      "slug": "improving-the-quality-of-microeconomics-courses-for-international-students-a-study-in-chin",
+      "abstract": "China's \"Study in China\" brand has shifted from expanding enrolment to improving quality. In microeconomics courses for international students, that shift exposes three structural problems: English stops working as a neutral teaching medium, textbooks carry no Chinese narrative, and campus life keeps students at a distance from the economy they are studying. Drawing on the composition of the international student population and on current training models, the paper arranges the three into a chain that runs from language to textbooks to everyday experience, and argues that they have to be handled in that order. It then sets out a four-part response: language requirements that hold from admiss",
+      "summary": "China's \"Study in China\" brand has shifted from expanding enrolment to improving quality. In microeconomics courses for international students, that shift exposes three structural problems: English stops working as a neutral teaching medium, textbooks carry no Chinese narrative, ",
+      "authors": [
+        "Zhouyu Jin"
+      ],
+      "author_line": "Zhouyu Jin",
+      "url": "https://doi.org/10.68893/eip009",
+      "pdf_url": "https://www.dongfangpub.org/pdf/2026/12/25/7d9403986ee847ec811b90eaf7c3e577.pdf",
+      "category": "Higher Education Governance and Development",
+      "published_at": "2027-12-25T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Educational Inquiry and Prospects",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "6c3c8fb17eb4",
+      "title": "Under Reference Points, Why Silence: A Q-Methodological Typological Study on Reference Point Configurations in Chinese College Students' Perceptions of Oral Classroom Risk",
+      "slug": "under-reference-points-why-silence-a-q-methodological-typological-study-on-reference-point",
+      "abstract": "This study asks why some college students fall silent in oral English classes even when they know the language well enough to speak. Drawing on the reference-point dependence framework from the prospect theory, we used Q methodology to map how students combine different reference points when they judge the risk of speaking. Twenty-nine students sorted 43 statements; we analyzed the sorts with principal components analysis and varimax rotation, and followed up with semi-structured interviews. Four factors emerged. Students in the first factor treat peer performance and teacher feedback as their main yardsticks, and they respond sharply to how a task is framed. The second factor is marked by i",
+      "summary": "This study asks why some college students fall silent in oral English classes even when they know the language well enough to speak. Drawing on the reference-point dependence framework from the prospect theory, we used Q methodology to map how students combine different reference",
+      "authors": [
+        "Carole B. Zuo"
+      ],
+      "author_line": "Carole B. Zuo",
+      "url": "https://doi.org/10.68893/eip005",
+      "pdf_url": "https://www.dongfangpub.org/pdf/2026/12/25/d4f003f416024b2fb5dbd33d9526fee0.pdf",
+      "category": "EFL/ESL Teaching and Learning",
+      "published_at": "2027-12-25T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Educational Inquiry and Prospects",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "54d5fda461fe",
+      "title": "Cloud Computing in Rural Education Services: A PRISMA Systematic Review of Impacts, Adoption Drivers, and Challenges",
+      "slug": "cloud-computing-in-rural-education-services-a-prisma-systematic-review-of-impacts-adoption",
+      "abstract": "Cloud computing has revolutionized numerous fields that demand substantial computational capabilities, and education is among the sectors where its impact matters most for equity. Within cloud environments, computing resources are accessible as services, thereby simplifying their allocation and releasing schools from heavy capital and maintenance costs. This systematic review, conducted following the PRISMA guidelines, searched 2,099 records across OpenAlex and Crossref with a query purpose-built for rural education; after deduplication, title and abstract screening, and full-text eligibility assessment, 20 peer-reviewed studies met the inclusion criteria. It synthesizes the impacts, adoptio",
+      "summary": "Cloud computing has revolutionized numerous fields that demand substantial computational capabilities, and education is among the sectors where its impact matters most for equity. Within cloud environments, computing resources are accessible as services, thereby simplifying their",
+      "authors": [
+        "Jianfeng Su",
+        "Shurui Guo",
+        "Huiyun Teng"
+      ],
+      "author_line": "Jianfeng Su, Shurui Guo, Huiyun Teng",
+      "url": "https://doi.org/10.68893/eip006",
+      "pdf_url": "https://www.dongfangpub.org/pdf/2026/12/25/df9befabe5674c2f9cbc07acc7930725.pdf",
+      "category": "Cloud Platforms and Innovative Educational Technologies",
+      "published_at": "2027-12-25T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Educational Inquiry and Prospects",
+      "topic": "Cybersecurity",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "topic_key": "cybersecurity"
+    },
+    {
+      "id": "8735ae862e1c",
+      "title": "Retrospection on the Role of Total Physical Response (TPR) Approach for Enhancing Young Learners' English-Language Acquisition",
+      "slug": "retrospection-on-the-role-of-total-physical-response-tpr-approach-for-enhancing-young-lear",
+      "abstract": "The Total Physical Response (TPR) is an effective approach for improving English-language acquisition among young learners. It meets their unique cognitive and emotional requirements. Based on the principles of behaviorism and cognition, TPR combines verbal input and physical activity to offer comprehensible input, minimize anxiety, and make the classroom fun and interactive. This paper synthesizes studies from 2019–2025 alongside seminal works to evaluate TPR's contribution to language learning. Studies from China and abroad have confirmed that TPR sustain learners' attention and develop confidence. There are still problems with large-size classes, teacher training, and the instruction of a",
+      "summary": "The Total Physical Response (TPR) is an effective approach for improving English-language acquisition among young learners. It meets their unique cognitive and emotional requirements. Based on the principles of behaviorism and cognition, TPR combines verbal input and physical act",
+      "authors": [
+        "Ziyu Qie"
+      ],
+      "author_line": "Ziyu Qie",
+      "url": "https://doi.org/10.68893/eip013",
+      "pdf_url": "https://www.dongfangpub.org/pdf/2026/12/25/8bb3ab91c6874ce0bddf2e5a037f7206.pdf",
+      "category": "EFL/ESL Teaching and Learning",
+      "published_at": "2027-12-25T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Educational Inquiry and Prospects",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
       "id": "fc6787889fa9",
       "title": "Teachers’ Perceptions of Student Misbehavior and Disciplinary Measures in Philippine Basic Education Classroom",
       "slug": "teachers-perceptions-of-student-misbehavior-and-disciplinary-measures-in-philippine-basic-",
@@ -801,6 +891,31 @@
         "AI"
       ],
       "topic_key": "ai"
+    },
+    {
+      "id": "f331be93013b",
+      "title": "Leveraging machine learning for enhanced crop production predictions amidst climate change in Quebec",
+      "slug": "leveraging-machine-learning-for-enhanced-crop-production-predictions-amidst-climate-change",
+      "abstract": "Machine learning (ML) has emerged as a promising tool for agricultural prediction, yet its application to long-term crop production forecasting under climate change remains limited in Québec. This study evaluated the performance of four ML algorithms – Extreme Gradient Boosting (XGBoost), Gradient Boosting Regression (GBR), Support Vector Regression (SVR), and Random Forest (RF)—for predicting the production of maple syrup, barley, and soybean under future climate scenarios. Annual crop production data (1970–2024) were obtained from Statistics Canada, while historical and projected annual and seasonal temperature and precipitation data were obtained from Ouranos based on CMIP6 climate projec",
+      "summary": "Machine learning (ML) has emerged as a promising tool for agricultural prediction, yet its application to long-term crop production forecasting under climate change remains limited in Québec. This study evaluated the performance of four ML algorithms – Extreme Gradient Boosting (",
+      "authors": [
+        "Marco Alberto Nanfouet",
+        "Terence Épule Épule",
+        "Cokou Patrice Kpadé",
+        "C. H. Peng"
+      ],
+      "author_line": "Marco Alberto Nanfouet, Terence Épule Épule, Cokou Patrice Kpadé, C. H. Peng",
+      "url": "https://doi.org/10.2166/wcc.2026.310",
+      "pdf_url": "https://iwaponline.com/jwcc/article-pdf/doi/10.2166/wcc.2026.310/1652486/jwc2026310.pdf",
+      "category": "Climate change impacts on agriculture",
+      "published_at": "2027-12-21T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Journal of Water and Climate Change",
+      "topic": "Machine Learning",
+      "topics": [
+        "Machine Learning"
+      ],
+      "topic_key": "machine-learning"
     },
     {
       "id": "155081c4b921",
@@ -826,6 +941,28 @@
         "AI"
       ],
       "topic_key": "ai"
+    },
+    {
+      "id": "c3d7c712b063",
+      "title": "The Role of Nuclear Energy in Sustainable Development and Energy Security: A Review",
+      "slug": "the-role-of-nuclear-energy-in-sustainable-development-and-energy-security-a-review",
+      "abstract": "Nuclear energy is increasingly discussed as a source of low-carbon electricity and a contributor to sustainable development and energy security. However, concerns about safety, radioactive waste, accidents, public acceptance, and long-term management remain significant. This study conducted a systematic literature review guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) framework. Literature was collected from Scopus in August 2026, covering English-language research articles and book chapters. Of the 82 references examined, 43 were classified as core studies, 22 as supporting studies, and 17 were excluded based on predefined inclusion and exclusion cr",
+      "summary": "Nuclear energy is increasingly discussed as a source of low-carbon electricity and a contributor to sustainable development and energy security. However, concerns about safety, radioactive waste, accidents, public acceptance, and long-term management remain significant. This stud",
+      "authors": [
+        "Sajal Kumar Mondal"
+      ],
+      "author_line": "Sajal Kumar Mondal",
+      "url": "https://doi.org/10.51244/ijrsi.2026.1311000203",
+      "pdf_url": "https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss11-pg2693-2706-202712_pdf.pdf",
+      "category": "Global Energy Security and Policy",
+      "published_at": "2027-12-10T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "International journal of research and scientific innovation",
+      "topic": "Cybersecurity",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "topic_key": "cybersecurity"
     },
     {
       "id": "e51bae3afee8",
@@ -880,6 +1017,54 @@
       "topic_key": "ai"
     },
     {
+      "id": "1a1731752a13",
+      "title": "Plasma and Salivary C-Reactive Protein Responses to Marathon Running: A Systematic Review and Meta-Analysis of Moderating Factors",
+      "slug": "plasma-and-salivary-c-reactive-protein-responses-to-marathon-running-a-systematic-review-a",
+      "abstract": "",
+      "summary": "",
+      "authors": [
+        "Mohammed Jaber Kadhim Alhamdani",
+        "Roghayeh Afroundeh",
+        "Reza Farzizadeh"
+      ],
+      "author_line": "Mohammed Jaber Kadhim Alhamdani, Roghayeh Afroundeh, Reza Farzizadeh",
+      "url": "https://doi.org/10.22054/nass.2026.95314.1252",
+      "pdf_url": null,
+      "category": "Exercise and Physiological Responses",
+      "published_at": "2027-12-01T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "New Approaches in Exercise Physiology",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "18efdeebb44c",
+      "title": "Magnetic Poly(carbazole-co-luminol)@GO@ZnO@Fe₃O₄ Nanocomposite for Synergistic Adsorption and Visible-Light Photocatalytic Degradation of Methylene Blue",
+      "slug": "magnetic-poly-carbazole-co-luminol-go-zno-fe-o-nanocomposite-for-synergistic-adsorption-an",
+      "abstract": "",
+      "summary": "",
+      "authors": [
+        "Ali Fahim Katran Kazaali",
+        "Moslem Mansour Lakouraj",
+        "Shahram Ghasemi"
+      ],
+      "author_line": "Ali Fahim Katran Kazaali, Moslem Mansour Lakouraj, Shahram Ghasemi",
+      "url": "https://doi.org/10.48309/chemm.2027.592194.2190",
+      "pdf_url": "https://www.chemmethod.com/article_246459_82d35f196434ba1a0ee78d017d366d18.pdf",
+      "category": "Advanced Photocatalysis Techniques",
+      "published_at": "2027-12-01T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Chemical Methodologies",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
       "id": "f2ecf8926c76",
       "title": "تحلیل و بررسی استصناع با رویکرد انتقادی بر مبانی آیت‌الله هاشمی شاهرودی و آیت‌الله مومن",
       "slug": "",
@@ -897,6 +1082,28 @@
       "published_at": "2027-12-01T00:00:00.000Z",
       "source": "OpenAlex",
       "venue": "مطالعات فقه اسلامی و مبانی حقوق",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "e55d2b087606",
+      "title": "SBiRM: meeting the challenge of artificial intelligence in science and medicine.",
+      "slug": "sbirm-meeting-the-challenge-of-artificial-intelligence-in-science-and-medicine",
+      "abstract": "",
+      "summary": "SBiRM: meeting the challenge of artificial intelligence in science and medicine.",
+      "authors": [
+        "Krawetz SA"
+      ],
+      "author_line": "Krawetz SA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241976/",
+      "pdf_url": null,
+      "category": "Editorial",
+      "published_at": "2027-12-01T00:00:00.000Z",
+      "source": "PubMed",
+      "venue": "Systems biology in reproductive medicine",
       "topic": "AI",
       "topics": [
         "AI"
@@ -1157,6 +1364,59 @@
       "topic_key": "ai"
     },
     {
+      "id": "d7672b501a50",
+      "title": "At the End of the World: A Transdisciplinary Approach to the Apocalyptic Imaginary in the Past and Present",
+      "slug": "at-the-end-of-the-world-a-transdisciplinary-approach-to-the-apocalyptic-imaginary-in-the-p",
+      "abstract": "At the End of the World offers a multifaceted effort to unfurl the biblical apocalyptic imaginary as it has played out in Western history. By troubling disciplinary boundaries, it unites leading voices to interrogate continuities between apocalyptic motifs of the past and present, thereby providing unique tools for critically understanding the shapes that apocalypse and apocalypticism take in today’s cultural, social, and political spheres.",
+      "summary": "At the End of the World offers a multifaceted effort to unfurl the biblical apocalyptic imaginary as it has played out in Western history. By troubling disciplinary boundaries, it unites leading voices to interrogate continuities between apocalyptic motifs of the past and present",
+      "authors": [
+        "Jayne Svenungsson",
+        "Aaron James Goldman",
+        "David Dunér",
+        "Johannes Stripple"
+      ],
+      "author_line": "Jayne Svenungsson, Aaron James Goldman, David Dunér, Johannes Stripple",
+      "url": "https://doi.org/10.1515/9783112236635",
+      "pdf_url": "https://doi.org/10.1515/9783112236635",
+      "category": "Biblical Studies and Interpretation",
+      "published_at": "2027-11-30T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "De Gruyter eBooks",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "ef68275e7afc",
+      "title": "New spirostane-type steroidal saponins from Aletris spicata and pancreatic lipase inhibitory activity",
+      "slug": "new-spirostane-type-steroidal-saponins-from-aletris-spicata-and-pancreatic-lipase-inhibito",
+      "abstract": "Phytochemical investigation of Aletris spicata (Thunb.) Franch. resulted in the isolation of three steroidal saponins, including a new steroidal saponin, spicatasteroidaloside A (1) and two known analogues (2–3). In addition, compounds 2 were isolated from A. spicata for the first time. Their structures were unambiguously established by comprehensive spectroscopic analyses, including NMR, IR, and HR-ESI-MS. Compound 3 exhibited moderate pancreatic lipase inhibitory activity (IC50 = 0.21 ± 0.045 mg/mL). The binding of compound 3 with pancreatic lipase was mainly maintained by van der waals forces and hydrogen-bond interactions, with a binding energy of −4.3 kcal/mol.",
+      "summary": "Phytochemical investigation of Aletris spicata (Thunb.) Franch. resulted in the isolation of three steroidal saponins, including a new steroidal saponin, spicatasteroidaloside A (1) and two known analogues (2–3). In addition, compounds 2 were isolated from A. spicata for the firs",
+      "authors": [
+        "Kai-xu Long",
+        "Shuang Zhang",
+        "Qi-Mao Wang",
+        "Qun-ying Long",
+        "Yi-rui Liu",
+        "Ying Zhou",
+        "Xin Yin"
+      ],
+      "author_line": "Kai-xu Long, Shuang Zhang, Qi-Mao Wang, Qun-ying Long et al.",
+      "url": "https://doi.org/10.25135/rnp.2610.4048",
+      "pdf_url": "https://doi.org/10.25135/rnp.2610.4048",
+      "category": "Phytochemical Studies and Bioactivities",
+      "published_at": "2027-11-26T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Records of Natural Products",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
       "id": "40562c4d9cad",
       "title": "A survey of macroeconomic nowcasting applications",
       "slug": "a-survey-of-macroeconomic-nowcasting-applications",
@@ -1178,6 +1438,61 @@
         "Machine Learning"
       ],
       "topic_key": "machine-learning"
+    },
+    {
+      "id": "e9fd32443da9",
+      "title": "GC×GC–MS analysis of volatile components extracted by spinning cone column from Forsythia suspensa and its antimicrobial assessment",
+      "slug": "gc-gc-ms-analysis-of-volatile-components-extracted-by-spinning-cone-column-from-forsythia-",
+      "abstract": "Forsythia suspensa is a traditional medicinal plant rich in volatile bioactive compounds with important pharmacological and application value. In this study, volatile compounds from F. suspensa were extracted using spinning cone column (SCC) technology for the first time. The compounds were qualitatively characterized using gas chromatography–mass spectrometry (GC–MS) and comprehensive two-dimensional gas chromatography–mass spectrometry (GC×GC–MS), as well as quantified using the area normalization method. The antibacterial activity of the resulting essential oil against six pathogenic microorganisms was evaluated using the broth microdilution method. The essential oil yield obtained throug",
+      "summary": "Forsythia suspensa is a traditional medicinal plant rich in volatile bioactive compounds with important pharmacological and application value. In this study, volatile compounds from F. suspensa were extracted using spinning cone column (SCC) technology for the first time. The com",
+      "authors": [
+        "Zheng-Guang Sun",
+        "Li He",
+        "Shuai Zhang",
+        "Haijian Su"
+      ],
+      "author_line": "Zheng-Guang Sun, Li He, Shuai Zhang, Haijian Su",
+      "url": "https://doi.org/10.25135/rnp.2609.4018",
+      "pdf_url": "https://doi.org/10.25135/rnp.2609.4018",
+      "category": "Essential Oils and Antimicrobial Activity",
+      "published_at": "2027-11-16T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Records of Natural Products",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "11eeed01fb69",
+      "title": "Aromatic polyketides from the marine-derived fungus Aspergillus unguis PM03: α-glucosidase inhibitory activity, structure-activity relationship, molecular docking and ADMET evaluation",
+      "slug": "aromatic-polyketides-from-the-marine-derived-fungus-aspergillus-unguis-pm03-glucosidase-in",
+      "abstract": "Chemical investigation of Aspergillus unguis PM03 yielded eight known aromatic polyketides, including unguinol (1), nidulin (2), 2,4-dichlorounguinol (3), 2-chlorounguinol (4), emeguisin B (5), aspergillusether A (6), guisinol (7), and isosclerone (8). Their structures were established by spectroscopic analysis and comparison with published data. All isolated compounds were evaluated for cytotoxicity against four human cancer cell lines (KB, Hep-G2, A549, and MCF-7) and for α-glucosidase inhibitory activity. None of the compounds exhibited significant cytotoxicity (IC50 > 128 μM). Compounds 1, 3, 5, 7, and 8 inhibited α-glucosidase, with guisinol (7) showing the strongest activity (IC50 = 4.",
+      "summary": "Chemical investigation of Aspergillus unguis PM03 yielded eight known aromatic polyketides, including unguinol (1), nidulin (2), 2,4-dichlorounguinol (3), 2-chlorounguinol (4), emeguisin B (5), aspergillusether A (6), guisinol (7), and isosclerone (8). Their structures were estab",
+      "authors": [
+        "Thùy Linh Nguyễn",
+        "Phí Thị Đào",
+        "Văn Hiếu Trần",
+        "Linh Tran",
+        "Timofey V. Malyarenko",
+        "Vũ Thị Thu Huyền",
+        "Hoang Thi Hong Lien",
+        "Van Cuong Pham",
+        "Đoàn Thị Mai Hương"
+      ],
+      "author_line": "Thùy Linh Nguyễn, Phí Thị Đào, Văn Hiếu Trần, Linh Tran et al.",
+      "url": "https://doi.org/10.25135/rnp.2609.4014",
+      "pdf_url": "https://doi.org/10.25135/rnp.2609.4014",
+      "category": "Microbial Natural Products and Biosynthesis",
+      "published_at": "2027-11-09T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Records of Natural Products",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
     },
     {
       "id": "9f4a5f7027ce",
@@ -1203,6 +1518,50 @@
       "published_at": "2027-11-07T00:00:00.000Z",
       "source": "OpenAlex",
       "venue": "Records of Natural Products",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "81ab9ec4547f",
+      "title": "MAGNIFICA HUMANITAS AND THE DIGITAL REVOLUTION: TOWARD GLOBAL GOVERNANCE OF AI AND LETHAL AUTONOMOUS WEAPONS SYSTEMS (LAWS)",
+      "slug": "magnifica-humanitas-and-the-digital-revolution-toward-global-governance-of-ai-and-lethal-a",
+      "abstract": "The encyclical Magnifica humanitas , issued by Pope Leo XIV in 2025, addresses the social, ethical, political, and international consequences of the digital revolution. Its central message is that artificial intelligence must remain at the service of the human person, peace, justice, and the common good. It calls for the disarmament of artificial intelligence and for global regulation capable of preventing its use against human dignity and international peace.[1] The encyclical emphasizes human creativity and dignity as the foundations of any legitimate technological development. Artificial intelligence may extend human capacities, but it cannot replace the moral freedom, responsibility, and",
+      "summary": "The encyclical Magnifica humanitas , issued by Pope Leo XIV in 2025, addresses the social, ethical, political, and international consequences of the digital revolution. Its central message is that artificial intelligence must remain at the service of the human person, peace, just",
+      "authors": [
+        "Juliana Miranda Martins"
+      ],
+      "author_line": "Juliana Miranda Martins",
+      "url": "https://doi.org/10.5281/zenodo.24464137",
+      "pdf_url": "https://zenodo.org/records/24464138/files/pb011127en.pdf",
+      "category": "Ethics and Social Impacts of AI",
+      "published_at": "2027-11-05T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "6bd4e75ca436",
+      "title": "Mn-Based Antiferromagnetic Thin Films: Diffusion-Controlled Ordering, Thermal Stability, and Exchange Coupling in Multilayer Systems",
+      "slug": "mn-based-antiferromagnetic-thin-films-diffusion-controlled-ordering-thermal-stability-and-",
+      "abstract": "This review examines the role of thin-film antiferromagnetic (AFM) materials and AFM/FM compositions in the development of modern antiferromagnetic-spintronics technologies. Information regarding the crystalline and electronic structures, as well as the magnetic ordering of L 1 0 - and L 1 2 -type Mn– Me intermetallic phases, is systematized. The specific features of forming Mn-containing AFM films via magnetron sputtering and molecular-beam epitaxy are described, along with the influence of various deposition parameters on microstructure and magnetic properties. The problems related to diffusion, phase metastability, and microstructure control in thin films of Mn-based (Mn–Pd, Mn–Pt, Mn–Ir)",
+      "summary": "This review examines the role of thin-film antiferromagnetic (AFM) materials and AFM/FM compositions in the development of modern antiferromagnetic-spintronics technologies. Information regarding the crystalline and electronic structures, as well as the magnetic ordering of L 1 0",
+      "authors": [
+        "T.I. Verbytska and Yu.M. Makogon"
+      ],
+      "author_line": "T.I. Verbytska and Yu.M. Makogon",
+      "url": "https://doi.org/10.15407/ufm.27.04.698",
+      "pdf_url": "https://ufm.imp.kiev.ua/article/v27/i04/Usp.Fiz.Met.27.698.pdf",
+      "category": "Magnetic properties of thin films",
+      "published_at": "2027-11-01T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Progress in Physics of Metals",
       "topic": "AI",
       "topics": [
         "AI"
@@ -1262,6 +1621,37 @@
       "topic_key": "ai"
     },
     {
+      "id": "27b050a3d37d",
+      "title": "Extraction and purification, pharmacological effects, and product development of oridonin: a review",
+      "slug": "extraction-and-purification-pharmacological-effects-and-product-development-of-oridonin-a-",
+      "abstract": "Isodon rubescens (I. rubescens), a plant of the family Lamiaceae, is the dried aerial part of I. rubescens (Hemsl.) Hara. It has the effects of clearing heat and detoxifying, relieving pain, promoting blood circulation, and reducing swelling. As a highly valued traditional Chinese medicine, it contains a variety of chemical components. Among them, oridonin (ORI) exhibits antibacterial, anti-inflammatory, and anticancer properties, garnering significant attention in pharmacological research. Furthermore, ORI serves as a crucial quality control marker for I. rubescens. It can exert biological effects on the nervous, cardiovascular, and visceral organ systems via multiple signaling pathways, th",
+      "summary": "Isodon rubescens (I. rubescens), a plant of the family Lamiaceae, is the dried aerial part of I. rubescens (Hemsl.) Hara. It has the effects of clearing heat and detoxifying, relieving pain, promoting blood circulation, and reducing swelling. As a highly valued traditional Chines",
+      "authors": [
+        "Mingfang Gao",
+        "Xin Liao",
+        "Meng Li",
+        "Yezi Ma",
+        "Longzhu Yang",
+        "Dongdong Zhang",
+        "Hao Fan",
+        "Xiaomei Song",
+        "Yuze Li",
+        "Chong Deng"
+      ],
+      "author_line": "Mingfang Gao, Xin Liao, Meng Li, Yezi Ma et al.",
+      "url": "https://doi.org/10.25135/rnp.2606.3965",
+      "pdf_url": "https://doi.org/10.25135/rnp.2606.3965",
+      "category": "Phytochemistry and Biological Activities",
+      "published_at": "2027-10-08T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Records of Natural Products",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
       "id": "5acfe632a7b5",
       "title": "From Feedback to Feedforward: AI-Enhanced Formative Assessment for Self-Evaluation in EFL Non-English Majorsand’ Listeningand–Speaking Development",
       "slug": "from-feedback-to-feedforward-ai-enhanced-formative-assessment-for-self-evaluation-in-efl-n",
@@ -1307,6 +1697,59 @@
         "Machine Learning"
       ],
       "topic_key": "machine-learning"
+    },
+    {
+      "id": "e3754f36cacf",
+      "title": "Chemical constituents from the roots of Polygala fallax Hemsl",
+      "slug": "chemical-constituents-from-the-roots-of-polygala-fallax-hemsl",
+      "abstract": "A new oligosaccharide ester, namely 3′-O-(Z)-3,4,5-trimethoxy-cinnamoyl-sucrose (1) along with nine known compounds (2–10), were isolated from the roots of Polygala fallax Hemsl. The structure of new compound was elucidated using 1D, 2D NMR, and HRESIMS methods. Furthermore, compounds 2–10 were isolated from the roots of Polygala fallax Hemsl for the first time. And the class of Lignan (8 and 10) were firstly reported in this species. Additionally, the antitumor activities of all compounds were evaluated.",
+      "summary": "A new oligosaccharide ester, namely 3′-O-(Z)-3,4,5-trimethoxy-cinnamoyl-sucrose (1) along with nine known compounds (2–10), were isolated from the roots of Polygala fallax Hemsl. The structure of new compound was elucidated using 1D, 2D NMR, and HRESIMS methods. Furthermore, comp",
+      "authors": [
+        "Ping Luo",
+        "Shanhui Yi",
+        "Can Liu",
+        "Hui Zou"
+      ],
+      "author_line": "Ping Luo, Shanhui Yi, Can Liu, Hui Zou",
+      "url": "https://doi.org/10.25135/rnp.2607.3971",
+      "pdf_url": "https://doi.org/10.25135/rnp.2607.3971",
+      "category": "Phytochemistry and Biological Activities",
+      "published_at": "2027-09-19T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Records of Natural Products",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "2745880c58e1",
+      "title": "Peroneutone A, a new highly oxygenated diterpenoid with diverse biological activities from Peroneutypa scoparia",
+      "slug": "peroneutone-a-a-new-highly-oxygenated-diterpenoid-with-diverse-biological-activities-from-",
+      "abstract": "A chemical investigation of the endophytic fungus Peroneutypa scoparia RJHH-3 led to the isolation of a new highly oxygenated pimarane diterpenoid, peroneutone A (1), together with three known analogues, scopararane C (2), libertellenone A (3), and 9α-hydroxyisopimara-8(14),15-dien-7-one (4). The structure of 1 was established by HRESIMS and extensive NMR analyses, while its stereochemistry was determined by NOESY, NMR calculations, DP4+ analysis, and ECD calculations. Compounds 1–4 showed antifungal and anti-inflammatory activities, and 1 exhibited the strongest inhibition against Candida albicans (MIC = 0.6 μM) together with selective cytotoxicity toward A549 cells (IC50 = 6.9 μM). These f",
+      "summary": "A chemical investigation of the endophytic fungus Peroneutypa scoparia RJHH-3 led to the isolation of a new highly oxygenated pimarane diterpenoid, peroneutone A (1), together with three known analogues, scopararane C (2), libertellenone A (3), and 9α-hydroxyisopimara-8(14),15-di",
+      "authors": [
+        "Dongsheng Ma",
+        "Xingyue Lu",
+        "Lili Meng",
+        "Wenbin Xia",
+        "Wenya Xu",
+        "Xuejing Ma",
+        "Wenbin Gao"
+      ],
+      "author_line": "Dongsheng Ma, Xingyue Lu, Lili Meng, Wenbin Xia et al.",
+      "url": "https://doi.org/10.25135/rnp.2608.4001",
+      "pdf_url": "https://doi.org/10.25135/rnp.2608.4001",
+      "category": "Bioactive Natural Diterpenoids Research",
+      "published_at": "2027-09-15T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Records of Natural Products",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
     },
     {
       "id": "e9fb7753ebe9",
@@ -1361,6 +1804,31 @@
         "AI"
       ],
       "topic_key": "ai"
+    },
+    {
+      "id": "a207bb3c7b57",
+      "title": "The Contribution of Multimodal AI Tools to Multilingual Teachers’ GenAI Literacy: An Interventional Latent Growth Curve Modeling (LGCM) Analysis",
+      "slug": "the-contribution-of-multimodal-ai-tools-to-multilingual-teachers-genai-literacy-an-interve",
+      "abstract": "",
+      "summary": "",
+      "authors": [
+        "Ali Derakhshan",
+        "Mehdi Solhi",
+        "Farzaneh Shakki"
+      ],
+      "author_line": "Ali Derakhshan, Mehdi Solhi, Farzaneh Shakki",
+      "url": "https://doi.org/10.48311/lrr.2026.124276.83400",
+      "pdf_url": "https://lrr.modares.ac.ir/article_29491_7b81c4f46d031aa280f8293efa226a9b.pdf",
+      "category": "Artificial Intelligence in Education",
+      "published_at": "2027-09-01T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "Language Related Research",
+      "topic": "Multimodal",
+      "topics": [
+        "Multimodal",
+        "AI"
+      ],
+      "topic_key": "multimodal"
     },
     {
       "id": "d3b8bc996259",
@@ -1539,32 +2007,150 @@
       "topic_key": "ai"
     },
     {
-      "id": "a6a33980c46d",
-      "title": "Next-generation anti-obesity drugs: emerging molecular targets and translational opportunities.",
-      "slug": "next-generation-anti-obesity-drugs-emerging-molecular-targets-and-translational-opportunit",
-      "abstract": "",
-      "summary": "Next-generation anti-obesity drugs: emerging molecular targets and translational opportunities.",
+      "id": "74bdcd9c1b75",
+      "title": "SparseDVFS: Sparsity-aware DVFS for Energy-Efficient Edge Inference",
+      "slug": "sparsedvfs-sparsity-aware-dvfs-for-energy-efficient-edge-inference",
+      "abstract": "We present SparseDVFS, a sparsity-aware DVFS technique operating at fine-grain for energy-efficient edge inference. Our key insight is that operator sparsity is a primary metric for hardware frequency modulation. Traditional model-level DVFS, on the other hand, is often too coarse-grained to capture intra-inference variations in sparsity and computational intensity, whereas fine-grained operator-level scaling suffers from prohibitive performance degradation due to significant hardware switching latency. By distinguishing between compute-bound dense operators and memory-bound sparse operators, SparseDVFS applies specialized frequency configurations to maximize energy efficiency. We achieve th",
+      "summary": "We present SparseDVFS, a sparsity-aware DVFS technique operating at fine-grain for energy-efficient edge inference. Our key insight is that operator sparsity is a primary metric for hardware frequency modulation. Traditional model-level DVFS, on the other hand, is often too coars",
       "authors": [
-        "Shetty S",
-        "Rangle A",
-        "Mukherjee AG",
-        "Bharti AK",
-        "Jena SP",
-        "Prince SE",
-        "Gopalakrishnan AV"
+        "Ziyang Zhang",
+        "Luca Mottola",
+        "Zheshun Wu",
+        "Jianxing Liu",
+        "Tian Wang"
       ],
-      "author_line": "Shetty S, Rangle A, Mukherjee AG, Bharti AK et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43065563/",
-      "pdf_url": null,
-      "category": "Journal Article",
-      "published_at": "2027-06-01T00:00:00.000Z",
-      "source": "PubMed",
-      "venue": "Journal of diabetes and metabolic disorders",
+      "author_line": "Ziyang Zhang, Luca Mottola, Zheshun Wu, Jianxing Liu et al.",
+      "url": "https://doi.org/10.1145/3845814.3850057",
+      "pdf_url": "https://doi.org/10.1145/3845814.3850057",
+      "category": "Parallel Computing and Optimization Techniques",
+      "published_at": "2027-04-10T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
       "topic": "AI",
       "topics": [
         "AI"
       ],
       "topic_key": "ai"
+    },
+    {
+      "id": "f76c0be77228",
+      "title": "NanoCP: Taming Load Imbalance in Data-Expert Parallel Decoding under Variable-Length Workloads",
+      "slug": "nanocp-taming-load-imbalance-in-data-expert-parallel-decoding-under-variable-length-worklo",
+      "abstract": "Modern serving systems for Mixture-of-Experts (MoE) models adopt hybrid data-expert parallelism: expert parallelism (EP) shards experts across GPUs to scale capacity, while data parallelism (DP) replicates attention layers across instances to process independent requests. Existing systems bind each request's attention, MoE communication, and KV cache to a single instance. Because attention latency scales with KV cache size while MoE communication latency scales with batch size, this binding cannot balance both simultaneously, producing EP stragglers; it also fragments KV memory across instances, inflating tail latency under long contexts. While existing context parallelism (CP) mitigates the",
+      "summary": "Modern serving systems for Mixture-of-Experts (MoE) models adopt hybrid data-expert parallelism: expert parallelism (EP) shards experts across GPUs to scale capacity, while data parallelism (DP) replicates attention layers across instances to process independent requests. Existin",
+      "authors": [
+        "Jiefei Chen",
+        "Binbin Lin",
+        "Jinming Ma",
+        "Jiangfei Duan",
+        "Haojie Duanmu",
+        "Hao Liu",
+        "Qinxiu Cheng",
+        "Xiuhong Li",
+        "Zhilin Pei",
+        "Hui Wang",
+        "Xingcheng Zhang",
+        "Dahua Lin"
+      ],
+      "author_line": "Jiefei Chen, Binbin Lin, Jinming Ma, Jiangfei Duan et al.",
+      "url": "https://doi.org/10.1145/3845814.3850079",
+      "pdf_url": "https://doi.org/10.1145/3845814.3850079",
+      "category": "Parallel Computing and Optimization Techniques",
+      "published_at": "2027-04-10T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+      "topic": "AI",
+      "topics": [
+        "AI"
+      ],
+      "topic_key": "ai"
+    },
+    {
+      "id": "ca1f923ff5d1",
+      "title": "Vortex: Bridging Extreme Compression and Efficient LLM Inference",
+      "slug": "vortex-bridging-extreme-compression-and-efficient-llm-inference",
+      "abstract": "Artifact for Vortex: Bridging Extreme Compression and Efficient LLM Inference.",
+      "summary": "Artifact for Vortex: Bridging Extreme Compression and Efficient LLM Inference.",
+      "authors": [
+        "Haoxuan Shan",
+        "Cong Guo",
+        "Bowen Duan",
+        "Chiyue Wei",
+        "Feng Cheng",
+        "Yuzhe Fu",
+        "Yintao He",
+        "Hai Helen Li",
+        "Yiran Chen"
+      ],
+      "author_line": "Haoxuan Shan, Cong Guo, Bowen Duan, Chiyue Wei et al.",
+      "url": "https://doi.org/10.1145/3845814.3850063",
+      "pdf_url": "https://doi.org/10.1145/3845814.3850063",
+      "category": "Advanced Neural Network Applications",
+      "published_at": "2027-04-10T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+      "topic": "LLM",
+      "topics": [
+        "LLM",
+        "Machine Learning"
+      ],
+      "topic_key": "llm"
+    },
+    {
+      "id": "51e6900dbc4b",
+      "title": "Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design",
+      "slug": "beyond-llm-serving-characterizing-vision-language-action-workloads-for-embodied-ai-system-",
+      "abstract": "Vision-language-action (VLA) models translate multimodal observations into low-level robot actions. During robot operation, each control period sets an inference deadline, and overruns leave the robot acting on stale observations, reducing task success. Meeting this deadline motivates on-device or nearby edge execution, where a single robot requires batch-1 inference outside the design point of LLM serving systems. Although VLA architectures combine familiar vision-language, autoregressive, and diffusion-style components, their runtime behavior in this batch-1 control setting remains uncharacterized. We characterize four representative VLA models on an edge GPU server and two onboard SoCs, u",
+      "summary": "Vision-language-action (VLA) models translate multimodal observations into low-level robot actions. During robot operation, each control period sets an inference deadline, and overruns leave the robot acting on stale observations, reducing task success. Meeting this deadline moti",
+      "authors": [
+        "SeongHun Jung",
+        "Sieun Moon",
+        "Jiyoung Jeong",
+        "Jimin Lee",
+        "Jaehyuk Huh"
+      ],
+      "author_line": "SeongHun Jung, Sieun Moon, Jiyoung Jeong, Jimin Lee et al.",
+      "url": "https://doi.org/10.1145/3845814.3850089",
+      "pdf_url": "https://doi.org/10.1145/3845814.3850089",
+      "category": "Parallel Computing and Optimization Techniques",
+      "published_at": "2027-04-10T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+      "topic": "LLM",
+      "topics": [
+        "LLM",
+        "Multimodal",
+        "Robotics",
+        "AI"
+      ],
+      "topic_key": "llm"
+    },
+    {
+      "id": "7b5a0361875b",
+      "title": "TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models",
+      "slug": "transage-automating-spatial-accelerator-generation-for-large-scale-transformer-models",
+      "abstract": "Large-scale Transformers have achieved remarkable success across NLP, computer vision, and robotics, but their growing computational and memory demands challenge efficient inference. Spatial accelerators offer advantages in on-chip bandwidth and energy efficiency, yet designing them for large models remains costly and time-consuming. Existing accelerator generators typically focus on single-operation support, overlooking the benefits of multi-operation pipelining, which limits throughput and energy efficiency. We propose TranSAGE, a compiler-based framework that jointly optimizes scheduling for large-scale transformers under multi-operation pipelining and generates corresponding accelerator ",
+      "summary": "Large-scale Transformers have achieved remarkable success across NLP, computer vision, and robotics, but their growing computational and memory demands challenge efficient inference. Spatial accelerators offer advantages in on-chip bandwidth and energy efficiency, yet designing t",
+      "authors": [
+        "Chi Zhang",
+        "Yi Sun",
+        "Weichuang Zhang",
+        "Quan Chen",
+        "Jieru Zhao"
+      ],
+      "author_line": "Chi Zhang, Yi Sun, Weichuang Zhang, Quan Chen et al.",
+      "url": "https://dl.acm.org/doi/10.1145/3845814.3850039",
+      "pdf_url": "https://dl.acm.org/doi/10.1145/3845814.3850039",
+      "category": "Parallel Computing and Optimization Techniques",
+      "published_at": "2027-04-10T00:00:00.000Z",
+      "source": "OpenAlex",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+      "topic": "Computer Vision",
+      "topics": [
+        "Computer Vision",
+        "NLP"
+      ],
+      "topic_key": "computer-vision"
     },
     {
       "id": "1ff389b91859",
@@ -4113,6 +4699,57 @@
       "topic_key": "world-models"
     },
     {
+      "id": "f188a83a5c1d",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "slug": "physbarrier-wm-division-free-polytope-control-barriers-stateless-antithetic-dithering-and-",
+      "abstract": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than to",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when c",
+      "authors": [
+        "Lngel Kyo"
+      ],
+      "author_line": "Lngel Kyo",
+      "url": "https://huggingface.co/papers/2612.41052",
+      "pdf_url": "https://arxiv.org/pdf/2612.41052.pdf",
+      "category": null,
+      "published_at": "2026-12-23T19:00:00.000Z",
+      "source": "Hugging Face",
+      "venue": "Hugging Face Papers",
+      "topic": "World Models",
+      "topics": [
+        "World Models",
+        "Robotics"
+      ],
+      "topic_key": "world-models"
+    },
+    {
+      "id": "36f27f406169",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "slug": "knowledge-distillation-as-conditional-generation",
+      "abstract": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lac",
+      "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditi",
+      "authors": [
+        "Jiequan Cui",
+        "Beier Zhu",
+        "Qingshan Xu",
+        "Pengguang Chen",
+        "Bei Yu",
+        "Hanwang Zhang",
+        "Richang Hong"
+      ],
+      "author_line": "Jiequan Cui, Beier Zhu, Qingshan Xu, Pengguang Chen et al.",
+      "url": "https://huggingface.co/papers/2507.14503",
+      "pdf_url": "https://arxiv.org/pdf/2507.14503.pdf",
+      "category": null,
+      "published_at": "2026-12-23T19:00:00.000Z",
+      "source": "Hugging Face",
+      "venue": "Hugging Face Papers",
+      "topic": "NLP",
+      "topics": [
+        "NLP"
+      ],
+      "topic_key": "nlp"
+    },
+    {
       "id": "244b965e10f1",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "slug": "rsibench-can-ai-agents-improve-their-own-harnesses",
@@ -4803,66 +5440,6 @@
         "AI"
       ],
       "topic_key": "llm"
-    },
-    {
-      "id": "8a540d301e78",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "slug": "multivac-rsi-enabling-general-recursive-self-improvement-with-a-unified-loop-and-gate",
-      "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate Multivac-",
-      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gat",
-      "authors": [
-        "Guanxu Chen",
-        "Qihao Lin",
-        "Jingyi Yang",
-        "Xiaoya Lu",
-        "Xuhao Hu",
-        "Bo Zhang",
-        "Xia Hu",
-        "Zhuan Shi",
-        "Jing Shao"
-      ],
-      "author_line": "Guanxu Chen, Qihao Lin, Jingyi Yang, Xiaoya Lu et al.",
-      "url": "https://huggingface.co/papers/2612.39353",
-      "pdf_url": "https://arxiv.org/pdf/2612.39353.pdf",
-      "category": null,
-      "published_at": "2026-12-22T19:00:00.000Z",
-      "source": "Hugging Face",
-      "venue": "Hugging Face Papers",
-      "topic": "Multimodal",
-      "topics": [
-        "Multimodal",
-        "Robotics"
-      ],
-      "topic_key": "multimodal"
-    },
-    {
-      "id": "a06a731a5084",
-      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
-      "slug": "calibflow-self-calibrated-spectral-flow-for-training-free-model-merging",
-      "abstract": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy with prompt activations to identify where to match each specialist through alignment-adaptive mixing, and can include the pretrained model (Base) as a zero-target boundary domain on unlabeled general prompts. Width-normalized finite-time spectral flow preserves Base on the joint kernel and bounds drif",
-      "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activ",
-      "authors": [
-        "Yan Hong",
-        "Ziheng Peng",
-        "Yujie Zhou",
-        "Zhihao Chen",
-        "Jun Lan",
-        "Huijia Zhu",
-        "Weiqiang Wang",
-        "Jianfu Zhang"
-      ],
-      "author_line": "Yan Hong, Ziheng Peng, Yujie Zhou, Zhihao Chen et al.",
-      "url": "https://huggingface.co/papers/2612.38977",
-      "pdf_url": "https://arxiv.org/pdf/2612.38977.pdf",
-      "category": null,
-      "published_at": "2026-12-22T19:00:00.000Z",
-      "source": "Hugging Face",
-      "venue": "Hugging Face Papers",
-      "topic": "AI",
-      "topics": [
-        "AI"
-      ],
-      "topic_key": "ai"
     },
     {
       "id": "703e89924c4a",
